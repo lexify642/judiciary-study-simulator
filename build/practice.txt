@@ -1,0 +1,97 @@
+bnss|Overview|S.1|The BNSS, 2023 came into force on:|1 January 2024|1 April 2024|1 July 2024|26 January 2025|c|All three new criminal laws came into force on 1 July 2024.
+bnss|Overview|BNSS|How many sections does the BNSS, 2023 contain?|484|511|531|358|c|BNSS has 531 sections; CrPC had 484.
+bnss|Corresponding sections|S.528|Inherent powers of the High Court under CrPC S.482 are now in BNSS:|S.528|S.530|S.482|S.531|a|S.528 BNSS = S.482 CrPC.
+bnss|Corresponding sections|S.173|First Information Report under BNSS is governed by:|S.154|S.173|S.175|S.180|b|S.173 BNSS = S.154 CrPC; includes Zero FIR and e-FIR.
+bnss|Corresponding sections|S.144|Maintenance of wives, children and parents is provided in BNSS:|S.125|S.144|S.163|S.164|b|S.144 BNSS = S.125 CrPC. S.163 BNSS = S.144 CrPC.
+bnss|Corresponding sections|S.482|Anticipatory bail under BNSS is in:|S.438|S.480|S.482|S.483|c|S.482 BNSS = S.438 CrPC; S.480 = 437; S.483 = 439.
+bnss|Corresponding sections|S.187|Remand of accused when investigation cannot be completed in 24 hours is in BNSS:|S.167|S.183|S.187|S.193|c|S.187 BNSS = S.167 CrPC.
+bnss|Remand|S.187|Under BNSS, police custody of 15 days may be taken:|only in the first 15 days|in whole or in parts during the first 40 or 60 days|only after charge-sheet|at any time during trial|b|15 days police custody can be split within the initial 40 days (offences up to 10 years) or 60 days (more serious).
+bnss|FIR|S.173(3)|Preliminary enquiry before registering FIR under S.173(3) BNSS is permitted for offences punishable with:|less than 3 years|3 years or more but less than 7 years|7 years or more|death only|b|Preliminary enquiry within 14 days with permission of DSP-rank officer for offences of 3 to 7 years.
+bnss|FIR|S.173|An FIR given by electronic communication must be signed by the informant within:|24 hours|3 days|7 days|15 days|b|e-FIR to be signed within 3 days.
+bnss|Arrest|S.35(7)|No arrest without prior permission of an officer not below DSP rank for an offence punishable with less than 3 years where the accused is:|a woman|infirm or above 60 years of age|a public servant|a first offender|b|S.35(7) BNSS.
+bnss|Investigation|S.176(3)|Visit of a forensic expert to the crime scene is mandatory for offences punishable with:|3 years or more|5 years or more|7 years or more|death only|c|S.176(3) BNSS.
+bnss|Sentencing|S.23|Under BNSS, a Judicial Magistrate of First Class may impose fine up to:|₹10,000|₹20,000|₹50,000|₹1,00,000|c|S.23(2) BNSS: JMFC up to 3 years, fine up to ₹50,000 or community service.
+bnss|Courts|S.6|Which court is NOT a class of criminal court under S.6 BNSS?|Court of Session|Judicial Magistrate of First Class|Metropolitan Magistrate|Executive Magistrate|c|Metropolitan Magistrates were dropped in BNSS.
+bnss|Summary trial|S.283|Under BNSS, theft can be tried summarily where the value of property does not exceed:|₹2,000|₹5,000|₹20,000|₹50,000|c|S.283(1)(ii) BNSS raised the limit to ₹20,000.
+bnss|Cognizance|S.223|The proviso to S.223 BNSS requires the Magistrate, before taking cognizance on a complaint, to:|refer to police|give the accused an opportunity of being heard|record statements of all witnesses|obtain sanction|b|New pre-cognizance hearing of accused.
+bnss|Sanction|S.218|If the Government does not decide a request for sanction to prosecute a public servant, sanction is deemed after:|60 days|90 days|120 days|180 days|c|S.218 BNSS: deemed sanction after 120 days.
+bnss|Judgment|S.258|In a Sessions trial, judgment shall be given within ____ of conclusion of arguments (extendable to 45 days):|15 days|30 days|60 days|90 days|b|S.258 BNSS.
+bnss|Plea bargaining|S.290|Application for plea bargaining under BNSS must be filed within:|15 days of charge|30 days of framing of charge|60 days of cognizance|any time before judgment|b|S.290 BNSS.
+bnss|Bail|S.479|An undertrial who is a first-time offender shall be released on bond after detention for:|one-fourth of maximum sentence|one-third of maximum sentence|half of maximum sentence|two-thirds of maximum sentence|b|S.479 BNSS (CrPC 436A).
+bnss|Trial in absentia|S.356|Trial in absentia of a proclaimed offender under BNSS is provided in:|S.84|S.335|S.356|S.398|c|S.356 BNSS (new).
+bnss|Victim and witness|S.398|Witness Protection Scheme is provided under BNSS:|S.396|S.397|S.398|S.400|c|S.396 victim compensation; S.397 free treatment; S.398 witness protection scheme.
+bnss|Limitation|S.514|Period of limitation for cognizance of an offence punishable with imprisonment up to 1 year:|6 months|1 year|3 years|no limitation|b|S.514 BNSS (CrPC 468).
+bnss|Proclamation|S.84|Under S.84 BNSS, a proclaimed person must appear at a specified time not less than ____ from publication:|15 days|30 days|60 days|90 days|b|Same as CrPC S.82.
+bnss|Search|S.105|Audio-video recording of search and seizure is mandated by BNSS:|S.94|S.103|S.105|S.107|c|S.105 BNSS. S.107 is attachment of proceeds of crime.
+bsa|Overview|BSA|The Bharatiya Sakshya Adhiniyam, 2023 contains:|167 sections|170 sections|175 sections|358 sections|b|BSA has 170 sections in 12 chapters.
+bsa|Corresponding sections|S.23|Confession to a police officer (IEA S.25) is now dealt with in BSA:|S.22|S.23|S.24|S.26|b|S.23 BSA merges IEA 25 and 26; proviso covers IEA 27.
+bsa|Corresponding sections|S.26|Dying declaration (IEA S.32(1)) is in BSA:|S.24|S.26|S.27|S.39|b|S.26(a) BSA.
+bsa|Corresponding sections|S.63|Certificate for admissibility of electronic record (IEA S.65B) is now in BSA:|S.57|S.61|S.62|S.63|d|S.63 BSA with certificate in the Schedule.
+bsa|Confession|S.22|S.22 BSA makes a confession irrelevant if caused by inducement, threat, promise or:|coercion|fraud|mistake|undue influence|a|"Coercion" was newly added.
+bsa|Confession|S.24|Confession of a co-accused is covered by BSA:|S.22|S.23|S.24|S.25|c|S.24 BSA = IEA S.30.
+bsa|Documentary evidence|S.57|Under S.57 BSA, a video recording stored simultaneously in electronic form is:|secondary evidence|primary evidence|hearsay|inadmissible|b|Explanations to S.57 expand primary evidence.
+bsa|Documentary evidence|S.58|Which is now included in secondary evidence under S.58 BSA?|Oral admissions|Original document|Electronic record in proper custody|Counterpart against party executing it|a|S.58 adds oral and written admissions and evidence of skilled person.
+bsa|Presumptions|S.118|Presumption as to dowry death is in BSA:|S.116|S.117|S.118|S.120|c|S.118 BSA = IEA 113B. S.117 = 113A.
+bsa|Presumptions|S.116|Birth during valid marriage is conclusive proof of legitimacy (BSA):|S.112|S.116|S.119|S.121|b|S.116 BSA = IEA 112.
+bsa|Witness|S.138|An accomplice is a competent witness under BSA:|S.133|S.138|S.139|S.146|b|S.138 BSA = IEA 133.
+bsa|Witness|S.168|Judge's power to put questions or order production is in BSA:|S.165|S.166|S.168|S.170|c|S.168 BSA = IEA 165.
+bsa|Burden|S.109|Burden of proving a fact especially within knowledge of a person (IEA S.106) is BSA:|S.104|S.106|S.108|S.109|d|S.109 BSA.
+bsa|Expert|S.39|Examiner of Electronic Evidence as an expert is recognised under BSA:|S.39(2)|S.45A|S.63(4)|S.79A|a|S.39(2) BSA = IEA 45A.
+bsa|Estoppel|S.121|Estoppel (IEA S.115) is in BSA:|S.115|S.119|S.121|S.124|c|S.121 BSA.
+bns|Overview|BNS|The Bharatiya Nyaya Sanhita, 2023 contains:|358 sections|511 sections|356 sections|531 sections|a|BNS has 358 sections in 20 chapters.
+bns|Corresponding sections|S.103|Punishment for murder under BNS is in:|S.101|S.103|S.105|S.302|b|S.101 defines murder; S.103 punishment (IPC 302).
+bns|Corresponding sections|S.64|Punishment for rape under BNS is in:|S.63|S.64|S.70|S.376|b|S.63 defines rape; S.64 punishment.
+bns|Punishments|S.4|Which punishment is newly added under S.4 BNS?|Forfeiture of property|Community service|Simple imprisonment|Fine|b|S.4(f) community service.
+bns|Organised crime|S.111|Organised crime is defined and punished under BNS:|S.109|S.111|S.112|S.113|b|S.111 organised crime; S.112 petty organised crime; S.113 terrorist act.
+bns|Mob lynching|S.103(2)|Murder by a group of five or more on grounds of race, caste, community, etc. is punishable under:|S.101(2)|S.103(2)|S.105|S.117|b|Mob lynching: death or life.
+bns|Snatching|S.304|Snatching is a separate offence under BNS:|S.303|S.304|S.309|S.317|b|S.303 theft; S.304 snatching.
+bns|Corresponding sections|S.318|Cheating under BNS is in:|S.316|S.318|S.319|S.420|b|S.316 criminal breach of trust; S.318 cheating.
+bns|Corresponding sections|S.85|Cruelty by husband or relatives (IPC 498A) is in BNS:|S.80|S.84|S.85|S.86|c|S.85 punishment; S.86 defines cruelty; S.80 dowry death.
+bns|Child|S.2(3)|Under BNS, "child" means a person below:|14 years|16 years|18 years|21 years|c|S.2(3) BNS.
+bns|Sedition|S.152|Acts endangering sovereignty, unity and integrity of India are punishable under:|S.124A|S.150|S.152|S.197|c|S.152 BNS replaces sedition (IPC 124A).
+women|POCSO|S.4|Minimum punishment for penetrative sexual assault on a child below 16 years under POCSO (after 2019):|7 years|10 years|20 years|life|c|S.4(2) POCSO.
+women|POCSO|S.24|Statement of a child victim under POCSO is to be recorded by a woman police officer not below the rank of:|Constable|Head Constable|Sub-Inspector|Inspector|c|S.24(1) POCSO.
+women|POCSO|S.35|Under POCSO, the Special Court shall complete the trial, as far as possible, within:|6 months|1 year|2 years|3 years|b|S.35(2): 1 year from cognizance; child's evidence within 30 days.
+women|POCSO|S.32|A Special Public Prosecutor under POCSO must have practised as an advocate for at least:|5 years|7 years|10 years|3 years|b|S.32(2).
+women|POCSO|S.21|Failure to report commission of an offence under POCSO is punishable with imprisonment up to:|3 months|6 months|1 year|2 years|b|S.21(1).
+women|JJ Act|S.15|Preliminary assessment of a child aged 16 to 18 for a heinous offence must be completed within:|1 month|2 months|3 months|6 months|c|S.14(3) / S.15 JJ Act.
+women|JJ Act|S.2(33)|A "heinous offence" under the JJ Act is one with minimum punishment of:|3 years|5 years|7 years or more|10 years|c|S.2(33).
+women|JJ Act|S.4|The Juvenile Justice Board consists of a Metropolitan or Judicial Magistrate and:|one social worker|two social workers, at least one a woman|three social workers|two psychologists|b|S.4(2).
+women|JJ Act|S.94|For age determination under S.94 JJ Act, the first preference is given to:|ossification test|birth certificate from municipality|date of birth certificate from school or matriculation|affidavit of parents|c|Order: school certificate, then birth certificate, then medical test.
+women|DV Act|S.12|Under the DV Act, the Magistrate shall endeavour to dispose of an application under S.12 within:|30 days|60 days|90 days|6 months|b|S.12(5): 60 days from first hearing.
+women|DV Act|S.31|Breach of protection order under the DV Act is:|non-cognizable and bailable|cognizable and non-bailable|compoundable|civil wrong only|b|S.32(1).
+women|DV Act|S.2(q)|The words "adult male" in S.2(q) DV Act were struck down in:|Indra Sarma v. V.K.V. Sarma|Hiral P. Harsora v. Kusum Harsora|Satish Chander Ahuja v. Sneha Ahuja|D. Velusamy v. D. Patchaiammal|b|Hiral P. Harsora (2016).
+women|Dowry|S.3|Minimum punishment for giving or taking dowry under S.3 Dowry Prohibition Act:|6 months|2 years|5 years|7 years|c|Min 5 years and fine ≥ ₹15,000 or value of dowry.
+women|Dowry|S.8|Offences under the Dowry Prohibition Act are:|cognizable, bailable, compoundable|cognizable, non-bailable, non-compoundable|non-cognizable, bailable|non-cognizable, non-bailable|b|S.8.
+women|Child marriage|S.2(a)|Under the Prohibition of Child Marriage Act, a male is a child if below:|18 years|19 years|21 years|25 years|c|Male below 21, female below 18.
+women|Child marriage|S.3|A child marriage is voidable; the petition must be filed before the child party attains:|18 years|2 years after majority|5 years after majority|25 years|b|S.3(3).
+women|POSH|S.9|Complaint of sexual harassment under the POSH Act must be made within:|1 month|3 months|6 months|1 year|b|Extendable by another 3 months.
+women|PCPNDT|S.23|Punishment for a medical practitioner for a first offence under S.23 PCPNDT:|1 year and ₹5,000|3 years and ₹10,000|5 years and ₹50,000|7 years and ₹1 lakh|b|Subsequent: 5 years and ₹50,000.
+women|Young persons|S.2|Under the Young Persons (Harmful Publications) Act, 1956, "young person" means a person below:|16 years|18 years|20 years|21 years|c|S.2(b).
+spl|NDPS|S.50|Right of a person to be searched before a Gazetted Officer or Magistrate is under NDPS:|S.42|S.43|S.50|S.67|c|Baldev Singh (1999): mandatory for personal search.
+spl|NDPS|S.67|In Tofan Singh v. State of Tamil Nadu (2020), statements under S.67 NDPS were held:|admissible as confession|inadmissible, as officers are police officers|admissible only if corroborated|admissible with Magistrate certificate|b|Tofan Singh (2020).
+spl|NDPS|S.37|Twin conditions for bail under NDPS apply to offences involving:|small quantity|any quantity|commercial quantity|consumption|c|S.37(1)(b).
+spl|SC/ST Act|S.18|Anticipatory bail under the SC/ST (PoA) Act is:|freely available|barred by S.18|available only from HC|available after 60 days|b|S.18 and S.18A; upheld in Prithvi Raj Chauhan (2020).
+spl|Arms Act|S.3|After the 2019 amendment, maximum number of firearms one person may hold under licence:|1|2|3|5|b|Reduced from 3 to 2.
+spl|Motor Vehicles|S.164|Compensation on no-fault basis for death under S.164 MV Act (2019):|₹50,000|₹2 lakh|₹5 lakh|₹10 lakh|c|₹5 lakh death; ₹2.5 lakh grievous hurt.
+spl|Motor Vehicles|S.166|After the 2019 amendment, a claim for compensation must be filed within ____ of the accident:|3 months|6 months|1 year|3 years|b|S.166(3).
+spl|Motor Vehicles|S.199A|For an offence by a juvenile under S.199A MV Act, the juvenile is not eligible for a licence until:|18 years|21 years|25 years|30 years|c|S.199A(5).
+spl|PC Act|S.7|Punishment for public servant taking undue advantage under S.7 PC Act (2018):|6 months to 5 years|3 to 7 years|4 to 10 years|7 to 10 years|b|S.13 criminal misconduct: 4 to 10 years.
+spl|PC Act|S.17A|Prior approval for enquiry into decisions of public servants in official functions is under:|S.17|S.17A|S.19|S.20|b|Inserted in 2018.
+spl|RTI|S.7|Information concerning life or liberty of a person must be provided under RTI within:|24 hours|48 hours|7 days|30 days|b|S.7(1) proviso.
+spl|RTI|S.20|Maximum penalty on a PIO under S.20 RTI Act:|₹10,000|₹25,000|₹50,000|₹1 lakh|b|₹250 per day up to ₹25,000.
+spl|RTI|S.19|Second appeal under RTI Act lies to the Information Commission within:|30 days|60 days|90 days|120 days|c|S.19(3).
+spl|IT Act|S.66A|S.66A IT Act was struck down in:|K.S. Puttaswamy|Shreya Singhal v. UOI|Anuradha Bhasin|Kharak Singh|b|Shreya Singhal (2015).
+spl|IT Act|S.66F|Punishment for cyber terrorism under S.66F IT Act:|3 years|7 years|10 years|life imprisonment|d|S.66F(2).
+spl|IT Act|S.78|Offences under the IT Act are investigated by a police officer not below the rank of:|Sub-Inspector|Inspector|DSP|SP|b|S.78 (after 2008 amendment).
+spl|NIA|S.21|Appeal against judgment of NIA Special Court lies to High Court within:|15 days|30 days|60 days|90 days|b|S.21(5); delay beyond 90 days not condonable.
+spl|Public property|S.4|Mischief to public property by fire or explosive substance under the PDPP Act, 1984:|up to 5 years|1 to 10 years|life|up to 2 years|b|S.4.
+gk|MP|Formation|Madhya Pradesh was formed on:|26 January 1950|1 November 1956|1 May 1960|1 November 2000|b|Chhattisgarh was carved out on 1 November 2000.
+gk|MP|High Court|Principal seat of the High Court of Madhya Pradesh:|Bhopal|Indore|Gwalior|Jabalpur|d|Benches at Indore and Gwalior.
+gk|MP|Wildlife|African cheetahs were reintroduced in September 2022 at:|Kanha|Kuno|Panna|Bandhavgarh|b|Kuno National Park, Sheopur.
+gk|MP|Rivers|River Narmada originates from:|Multai|Janapav|Amarkantak|Pachmarhi|c|Tapti from Multai; Chambal from Janapav.
+gk|MP|Heritage|Which city in MP was designated a UNESCO Creative City of Music in 2023?|Ujjain|Gwalior|Indore|Orchha|b|Gwalior, home of Tansen Samaroh.
+gk|MP|Polity|Number of seats in the MP Legislative Assembly:|200|230|243|288|b|Lok Sabha 29, Rajya Sabha 11.
+comp|Basics|Units|1 kilobyte equals:|1000 bytes|1024 bytes|1024 bits|8 bits|b|1 KB = 1024 bytes.
+comp|Shortcuts|Ctrl+Z|Keyboard shortcut to undo the last action:|Ctrl+Y|Ctrl+U|Ctrl+Z|Ctrl+X|c|Ctrl+Y redoes.
+comp|e-Courts|NJDG|NJDG in the Indian judiciary stands for:|National Judicial Data Grid|National Justice Delivery Gateway|National Judicial Digital Group|New Judicial Data Gateway|a|Tracks case pendency.

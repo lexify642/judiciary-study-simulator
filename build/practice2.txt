@@ -1,0 +1,127 @@
+women|POCSO|S.2(1)(d)|Under POCSO, a "child" means any person below the age of:|16 years|18 years|14 years|21 years|b|S.2(1)(d) POCSO.
+women|POCSO|S.6|Maximum punishment for aggravated penetrative sexual assault under S.6 POCSO:|life imprisonment|20 years|death|10 years|c|Min 20 years, up to remainder of natural life, or death.
+women|POCSO|S.8|Punishment for sexual assault under S.8 POCSO:|1 to 3 years|3 to 5 years|5 to 7 years|7 to 10 years|b|Aggravated sexual assault (S.10): 5 to 7 years.
+women|POCSO|S.29|S.29 POCSO raises a presumption regarding:|age of the child|commission of certain offences by the accused|consent|false complaint|b|Presumption for Ss.3, 5, 7 and 9.
+women|POCSO|S.27|Medical examination of a girl child victim under POCSO is to be done by:|any registered doctor|a woman doctor|a forensic expert only|a Magistrate-appointed doctor|b|S.27(2).
+women|POCSO|S.22|Under POCSO, punishment for a false complaint is NOT applicable when the false complaint is made by:|a parent|a teacher|the child|a police officer|c|S.22(2).
+women|POCSO|S.42A|Which section of POCSO gives it overriding effect over inconsistent laws?|S.41|S.42|S.42A|S.45|c|S.42A.
+women|JJ Act|S.21|Under S.21 JJ Act, a child in conflict with law cannot be sentenced to:|community service|death or life imprisonment without possibility of release|stay in special home|fine|b|S.21.
+women|JJ Act|S.27|A Child Welfare Committee under the JJ Act consists of a Chairperson and:|2 members|3 members|4 members|6 members|c|S.27(2): at least one woman.
+women|JJ Act|S.2(45)|A "petty offence" under the JJ Act is one punishable with maximum imprisonment up to:|1 year|2 years|3 years|7 years|c|Serious: 3 to 7 years; heinous: minimum 7 years.
+women|JJ Act|S.75|Cruelty to a child under S.75 JJ Act is punishable with imprisonment up to:|1 year|3 years|5 years|7 years|b|And fine up to ₹1 lakh.
+women|JJ Act|S.10|A child in conflict with law apprehended by police must be produced before the Board within:|12 hours|24 hours|48 hours|3 days|b|Excluding journey time.
+women|JJ Act|S.68|The statutory body that regulates adoption under the JJ Act is:|NCPCR|CARA|CWC|SARA|b|Central Adoption Resource Authority.
+women|DV Act|S.12|First hearing of an application under S.12 DV Act shall ordinarily be fixed within:|3 days|7 days|15 days|30 days|a|S.12(4).
+women|DV Act|S.8|Who appoints Protection Officers under the DV Act?|Central Government|State Government|High Court|District Magistrate|b|S.8(1).
+women|DV Act|S.19|A residence order under the DV Act is passed under:|S.17|S.18|S.19|S.20|c|S.18 protection, S.20 monetary, S.21 custody, S.22 compensation.
+women|DV Act|S.3|Which is NOT a form of domestic violence under S.3 DV Act?|economic abuse|verbal and emotional abuse|sexual abuse|breach of contract|d|Physical, sexual, verbal and emotional, economic.
+women|DV Act|S.31|Punishment for breach of a protection order under S.31 DV Act:|6 months or ₹10,000|1 year or ₹20,000 or both|2 years or ₹50,000|3 years|b|S.31(1).
+women|Dowry|S.4|Punishment for demanding dowry under S.4 Dowry Prohibition Act:|up to 6 months|6 months to 2 years and fine up to ₹10,000|minimum 5 years|up to 7 years|b|S.4.
+women|Dowry|S.2|Which of the following is NOT dowry under S.2 Dowry Prohibition Act?|cash given in connection with marriage|car demanded before marriage|dower or mahr under Muslim personal law|gold given after marriage in connection with it|c|Dower/mahr excluded.
+women|Dowry|S.6|Dowry received by a person other than the woman must be transferred to her within:|1 month|3 months|6 months|1 year|b|S.6(1).
+women|Dowry|S.8A|Under S.8A Dowry Prohibition Act, the burden of proving that he has not committed an offence lies on:|the prosecution|the accused|the woman|the Dowry Prohibition Officer|b|S.8A.
+women|Child marriage|S.13|Who may issue an injunction to prevent a child marriage under S.13 PCMA?|District Magistrate|Judicial Magistrate First Class|Child Marriage Prohibition Officer|High Court only|b|JMFC or MM; marriage in violation is void.
+women|Child marriage|S.12|A child marriage is void when:|the boy is 20|the minor was taken by force, enticement or trafficking|parents consented|it was registered|b|S.12.
+women|Child marriage|S.11|Under S.11 PCMA, which person cannot be punished with imprisonment?|male guardian|a woman|priest|organiser|b|No woman shall be punished with imprisonment.
+women|POSH|S.4|Under the POSH Act, the Presiding Officer of the Internal Committee must be:|a male senior officer|a senior woman employee|an external NGO member|the employer|b|S.4(2)(a).
+women|POSH|S.6|The Local Committee under the POSH Act is constituted by the:|Employer|District Officer|State Women Commission|High Court|b|S.6.
+women|POSH|S.11|Inquiry by the Internal Committee under the POSH Act must be completed within:|30 days|60 days|90 days|6 months|c|S.11(4).
+women|POSH|Vishaka|The POSH Act gives statutory form to guidelines laid down in:|Vishaka v. State of Rajasthan|Apparel Export Promotion Council v. A.K. Chopra|Medha Kotwal Lele v. UOI|Aurelia v. State|a|Vishaka (1997).
+women|PCPNDT|S.6|Determination of sex of a foetus is prohibited by:|S.3|S.4|S.6|S.22|c|S.6 PCPNDT.
+women|PCPNDT|S.17|Authority to grant, suspend and cancel registration under PCPNDT Act:|Central Supervisory Board|Appropriate Authority|State Medical Council|Chief Medical Officer only|b|S.17.
+women|PCPNDT|S.27|Offences under PCPNDT Act are:|cognizable, bailable, compoundable|cognizable, non-bailable, non-compoundable|non-cognizable, bailable|non-cognizable, non-bailable|b|S.27.
+women|PCPNDT|S.24|Under S.24 PCPNDT, the pregnant woman is presumed to have been:|willing|compelled by husband or relatives|negligent|ignorant|b|Unless proved otherwise.
+women|Indecent Representation|S.6|First conviction under the Indecent Representation of Women Act is punishable with imprisonment up to:|6 months|1 year|2 years|5 years|c|And fine up to ₹2,000.
+women|Young Persons Act|S.3|Punishment under S.3 Young Persons (Harmful Publications) Act:|up to 6 months, or fine, or both|1 to 3 years|up to 2 years|fine only|a|S.3.
+spl|PC Act|S.8|Under S.8 PC Act, a person compelled to give a bribe is not liable if he reports to police or investigating agency within:|24 hours|7 days|15 days|30 days|b|Proviso to S.8.
+spl|PC Act|S.13|Punishment for criminal misconduct under S.13 PC Act (2018):|3 to 7 years|4 to 10 years|5 to 10 years|7 years to life|b|S.13(2).
+spl|PC Act|S.4|Trial under PC Act should, as far as practicable, be completed within:|1 year|2 years|3 years|6 months|b|S.4(4).
+spl|PC Act|S.3|Who tries offences under the PC Act?|JMFC|Chief Judicial Magistrate|Special Judge|High Court|c|S.3: Special Judge of Sessions rank.
+spl|NSA|S.13|Maximum period of detention under the National Security Act:|3 months|6 months|12 months|24 months|c|S.13.
+spl|NSA|S.3(4)|A detention order by a District Magistrate under NSA lapses unless approved by the State Government within:|7 days|12 days|15 days|30 days|b|S.3(4).
+spl|NSA|S.8|Grounds of detention under NSA must ordinarily be communicated within:|24 hours|5 days|10 days|15 days|b|Exceptional cases: 10 days.
+spl|NSA|S.10|Under NSA, the case must be placed before the Advisory Board within:|1 week|2 weeks|3 weeks|7 weeks|c|Board reports within 7 weeks from detention (S.11).
+spl|NDPS|S.42|Under S.42 NDPS, copy of grounds of belief for search without warrant must be sent to the immediate superior within:|24 hours|48 hours|72 hours|7 days|c|S.42(2).
+spl|NDPS|S.64A|Immunity under S.64A NDPS is available to an addict who:|pleads guilty|volunteers for de-addiction treatment|pays fine|becomes approver|b|S.64A.
+spl|NDPS|S.52A|Sampling and inventory of seized drugs before a Magistrate is provided in:|S.50|S.52A|S.55|S.57|b|S.52A.
+spl|NDPS|S.27|Maximum punishment for consumption of cocaine or heroin under S.27 NDPS:|6 months|1 year|3 years|10 years|b|Other drugs: 6 months.
+spl|SC/ST Act|S.4|Wilful neglect of duty by a non-SC/ST public servant under S.4 SC/ST Act is punishable with:|up to 3 months|6 months to 1 year|1 to 3 years|up to 5 years|b|S.4.
+spl|SC/ST Act|S.10|Externment under S.10 SC/ST Act can be for a period up to:|6 months|1 year|2 years|3 years|d|S.10(1).
+spl|SC/ST Act|S.14|Under S.14 SC/ST Act, the charge-sheet should be filed within:|30 days|60 days|90 days|120 days|b|And trial within 2 months of charge-sheet as far as possible.
+spl|SC/ST Act|S.18A|S.18A of the SC/ST Act, upheld in Prithvi Raj Chauhan (2020), provides that:|anticipatory bail is freely available|no preliminary enquiry is required before FIR|arrest needs SP's approval|cognizance only on complaint|b|Also no approval needed for arrest.
+spl|Arms Act|S.9|Licence under the Arms Act cannot be granted to a person below the age of:|18 years|21 years|25 years|16 years|b|S.9(1)(a)(i).
+spl|Arms Act|S.39|Prosecution for an offence under S.3 Arms Act requires previous sanction of:|State Government|District Magistrate|Superintendent of Police|Sessions Judge|b|S.39.
+spl|Arms Act|S.25(9)|Celebratory gunfire endangering life is punishable under the Arms Act (2019) with:|up to 6 months|up to 2 years or fine up to ₹1 lakh or both|3 to 7 years|life|b|S.25(9).
+spl|Motor Vehicles|S.4|Minimum age to drive a motorcycle with engine capacity not exceeding 50 cc:|14 years|16 years|18 years|20 years|b|S.4(1) proviso.
+spl|Motor Vehicles|S.185|Under S.185 MV Act, drunk driving means blood alcohol exceeding:|10 mg per 100 ml|30 mg per 100 ml|50 mg per 100 ml|80 mg per 100 ml|b|Detected by breath analyser.
+spl|Motor Vehicles|S.134A|The Good Samaritan provision is in MV Act:|S.134|S.134A|S.140|S.161|b|Inserted in 2019.
+spl|Motor Vehicles|S.161|Compensation for death in a hit-and-run accident under S.161 MV Act:|₹25,000|₹50,000|₹2 lakh|₹5 lakh|c|Grievous hurt: ₹50,000.
+spl|IT Act|S.66C|Identity theft (fraudulent use of password or electronic signature) is punishable under IT Act:|S.66B|S.66C|S.66D|S.66E|b|S.66D cheating by personation.
+spl|IT Act|S.67B|Publishing material depicting children in sexually explicit acts is punishable under:|S.67|S.67A|S.67B|S.69|c|5 years first conviction; 7 years subsequent.
+spl|IT Act|S.77B|Offences under the IT Act punishable with three years imprisonment are:|non-cognizable and bailable|cognizable and bailable|cognizable and non-bailable|non-cognizable and non-bailable|b|S.77B.
+spl|IT Act|S.46|Adjudicating Officer under S.46 IT Act can decide claims for damages not exceeding:|₹1 crore|₹5 crore|₹10 crore|no limit|b|Above ₹5 crore: civil court.
+spl|RTI|S.2(h)|Which is NOT a "public authority" under S.2(h) RTI Act?|body constituted by Parliament|NGO substantially financed by Government|private company with no government funding|body constituted by State law|c|S.2(h).
+spl|RTI|S.6|Under the RTI Act, an applicant is required to give reasons for seeking information:|always|never|only for third-party information|only for Cabinet papers|b|S.6(2).
+spl|RTI|S.8(3)|Information relating to an event that occurred how many years before the request must generally be provided?|10 years|15 years|20 years|25 years|c|S.8(3), subject to exceptions.
+spl|RTI|S.11|Under S.11 RTI Act, notice to a third party must be given within:|3 days|5 days|10 days|30 days|b|Third party may object within 10 days.
+spl|NIA|S.6|After receiving a report of a scheduled offence, the Central Government decides whether NIA should investigate within:|7 days|15 days|30 days|60 days|b|S.6(3).
+spl|NIA|2019 amendment|The 2019 amendment to the NIA Act allows NIA to investigate scheduled offences:|only in Union Territories|committed outside India|only after HC permission|only under UAPA|b|Also added human trafficking, cyber terrorism, prohibited arms.
+spl|NIA|S.11|Special Courts under the NIA Act are constituted by:|State Government only|Central Government|Supreme Court|NIA Director-General|b|S.11; States may also designate under S.22.
+spl|Public property|S.3|Mischief causing damage to public property (general) under S.3 PDPP Act is punishable with imprisonment up to:|2 years|3 years|5 years|7 years|c|S.3(1).
+spl|Public property|S.5|Under the PDPP Act, an accused under S.3 or 4 cannot be released on bail without:|surety of ₹1 lakh|giving the prosecution an opportunity to oppose|HC permission|depositing damages|b|S.5.
+spl|Wild Life Act|S.5A|National Board for Wild Life is chaired by:|Union Environment Minister|Prime Minister|President|Chief Wildlife Warden|b|S.5A.
+spl|Wild Life Act|S.39|Under S.39 Wild Life Act, a wild animal hunted in contravention of the Act becomes:|property of the hunter|Government property|property of the landowner|res nullius|b|S.39.
+spl|Wild Life Act|Schedules|After the 2022 amendment, the Wild Life (Protection) Act has how many Schedules?|4|6|7|2|a|I and II animals, III plants, IV CITES specimens.
+spl|Wild Life Act|S.51|Minimum fine for an offence relating to a Schedule I animal under S.51 (first offence):|₹10,000|₹25,000|₹50,000|₹1 lakh|b|3 to 7 years imprisonment as well.
+spl|BUDS Act|Object|The Banning of Unregulated Deposit Schemes Act was enacted in:|2016|2018|2019|2021|c|BUDS Act, 2019.
+spl|BUDS Act|Authorities|Under the BUDS Act, provisional attachment of property is ordered by the:|Designated Court|Competent Authority appointed by the State|RBI|SEBI|b|Confirmed by the Designated Court.
+spl|Food Safety|S.4|FSSAI is established under the Food Safety and Standards Act by:|S.4|S.16|S.30|S.59|a|S.4.
+spl|Food Safety|S.77|Under S.77 FSSA, cognizance of an offence cannot ordinarily be taken after ____ from the date of offence:|6 months|1 year|3 years|5 years|b|Extendable up to 3 years with Commissioner's approval.
+spl|Food Safety|S.59|Unsafe food resulting in death is punishable under S.59 FSSA with:|up to 6 years|7 years to life and fine not less than ₹10 lakh|death|up to 3 years|b|S.59(iv).
+spl|Food Safety|S.68|The Adjudicating Officer under FSSA shall be an officer not below the rank of:|Tahsildar|Additional District Magistrate|Collector|Sub-Divisional Magistrate|b|S.68.
+spl|Probation|S.4|Release on probation of good conduct under S.4 Probation of Offenders Act is NOT available for offences punishable with:|2 years|7 years|death or life imprisonment|fine only|c|S.4(1).
+spl|Probation|S.4|Maximum period of the bond for good conduct under S.4 Probation of Offenders Act:|1 year|2 years|3 years|5 years|c|S.4(1).
+spl|Probation|S.6|S.6 Probation of Offenders Act restricts imprisonment of offenders below the age of:|18 years|21 years|25 years|16 years|b|S.6(1).
+spl|Probation|S.12|Under S.12 Probation of Offenders Act, a person released under S.3 or S.4:|suffers disqualification|suffers no disqualification attaching to conviction|loses voting rights|cannot hold public office|b|S.12.
+spl|Explosives|Authority|The Explosives Act, 1884 is administered by:|NIA|PESO (Chief Controller of Explosives)|Bureau of Indian Standards|DGCA|b|PESO, headquartered at Nagpur.
+spl|Essential Commodities|S.7|Punishment for contravening an order under S.3 Essential Commodities Act:|up to 1 year|3 months to 7 years and fine|life|fine only|b|S.7.
+spl|Essential Commodities|S.6A|Confiscation of essential commodities under S.6A ECA is ordered by:|Sessions Judge|Collector|Police Superintendent|Food Inspector|b|Appeal to judicial authority under S.6C.
+spl|Senior Citizens|S.2(h)|A "senior citizen" under the Maintenance and Welfare of Parents and Senior Citizens Act is a person aged:|58 or above|60 or above|62 or above|65 or above|b|S.2(h).
+spl|Senior Citizens|S.9|Maximum monthly maintenance a Tribunal may order under the Senior Citizens Act:|₹5,000|₹10,000|₹15,000|₹20,000|b|S.9(2).
+spl|Senior Citizens|S.17|Before the Maintenance Tribunal under the Senior Citizens Act:|advocates must appear|no legal practitioner shall represent a party|only government pleaders appear|parties need leave of Collector|b|S.17.
+spl|Senior Citizens|S.24|Abandonment of a senior citizen is punishable under S.24 with:|up to 3 months or ₹5,000 or both|1 year|2 years|fine only|a|S.24.
+spl|Senior Citizens|S.23|Under S.23, a transfer of property by a senior citizen conditioned on basic amenities can be declared:|valid always|void at the option of the transferor if amenities not provided|voidable at the option of transferee|illegal and punishable|b|S.23(1).
+mpacts|MP Excise Act|S.49A|After the 2021 amendment, mixing noxious substance in liquor causing death is punishable under MP Excise Act with:|7 years|10 years|life imprisonment or death|fine only|c|S.49A.
+mpacts|MP Excise Act|Year|The MP Excise Act was enacted in:|1872|1915|1950|1961|b|MP Excise Act, 1915.
+mpacts|MP Rajya Suraksha|Externment|Under MP Rajya Suraksha Adhiniyam, 1990, an externment order is passed by the:|Superintendent of Police|District Magistrate|Sessions Judge|Home Minister|b|Period up to one year at a time.
+mpacts|MP Rajya Suraksha|Appeal|An appeal against an externment order under MP Rajya Suraksha Adhiniyam lies to:|High Court|State Government|Divisional Commissioner|Sessions Court|b|Within 30 days.
+mpacts|Lok Seva Guarantee|First State|The first State in India to enact a law guaranteeing time-bound delivery of public services was:|Bihar|Madhya Pradesh|Rajasthan|Kerala|b|MP Lok Sevaon ke Pradan ki Guarantee Adhiniyam, 2010.
+mpacts|Lok Seva Guarantee|Appeal|Under the MP Lok Seva Guarantee Act, the first appeal must be filed within:|15 days|30 days|60 days|90 days|b|To the First Appellate Authority.
+mpacts|Govansh Vadh|Burden|Under the MP Govansh Vadh Pratishedh Adhiniyam, burden of proving lawful possession or transport lies on:|the State|the accused|the veterinary officer|the complainant|b|Reverse burden.
+mpacts|Govansh Vadh|Year|The MP Govansh Vadh Pratishedh Adhiniyam was enacted in:|1959|1976|2004|2012|c|Amended in 2012 to make punishment stricter.
+mpacts|Vishesh Nyayalaya|Object|The MP Vishesh Nyayalaya Adhiniyam, 2011 provides Special Courts for offences under:|NDPS Act|Prevention of Corruption Act by high public functionaries|SC/ST Act|Arms Act|b|Also confiscation of property acquired by corrupt means.
+mpacts|Vishesh Nyayalaya|Appeal|An appeal against a confiscation order by the Authorised Officer under the MP Vishesh Nyayalaya Adhiniyam lies to:|Sessions Court|High Court|State Government|Supreme Court|b|Within 30 days.
+mpacts|MP ESMA|Object|The MP Essential Services Maintenance Act, 1979 mainly empowers the State to:|fix prices|prohibit strikes in essential services|acquire land|regulate liquor|b|Illegal strikes, instigation and financial aid are punishable.
+gk|MP tribes|Bhil|The largest tribe of Madhya Pradesh by population is:|Gond|Bhil|Baiga|Korku|b|Bhils dominate Jhabua, Alirajpur, Dhar, Barwani.
+gk|MP tribes|PVTG|Which of these is a Particularly Vulnerable Tribal Group (PVTG) of MP?|Bhil|Baiga|Bhilala|Meena|b|MP's PVTGs: Baiga, Bharia, Sahariya.
+gk|MP tribes|Bhagoria|Bhagoria festival is celebrated mainly by:|Gond|Bhil and Bhilala|Sahariya|Korku|b|Held before Holi in Jhabua and Alirajpur.
+gk|MP history|Freedom struggle|Tantia Tope was executed in 1859 at:|Gwalior|Shivpuri|Jhansi|Indore|b|Shivpuri, 18 April 1859.
+gk|MP history|Rani Durgavati|Rani Durgavati was the queen of:|Gondwana (Garha-Mandla)|Malwa|Orchha|Bundelkhand|a|She fought Mughal general Asaf Khan in 1564.
+gk|MP history|Bhimbetka|Bhimbetka rock shelters are in which district?|Raisen|Sagar|Vidisha|Bhopal|a|UNESCO World Heritage Site since 2003.
+gk|MP history|Sanchi|The Great Stupa at Sanchi was originally commissioned by:|Kanishka|Ashoka|Harsha|Chandragupta Maurya|b|3rd century BCE.
+gk|MP geography|Dhupgarh|The highest peak of Madhya Pradesh is:|Amarkantak|Dhupgarh|Mahendragiri|Guru Shikhar|b|In Pachmarhi, Satpura range.
+gk|MP geography|Tapti|River Tapti originates at:|Amarkantak|Multai|Janapav|Mhow|b|Multai, Betul district.
+gk|MP geography|Diamond|Diamond mining in MP is done in:|Balaghat|Panna|Katni|Chhindwara|b|Majhgawan mine, Panna.
+gk|MP geography|Copper|Malanjkhand in MP is famous for:|coal|copper|manganese|diamond|b|Balaghat district.
+gk|MP economy|Soybean|Madhya Pradesh is known as the "Soya State" because it is a leading producer of:|wheat|soybean|cotton|rice|b|Also major producer of pulses.
+gk|MP polity|Rajya Sabha|Number of Rajya Sabha seats from Madhya Pradesh:|9|10|11|12|c|Lok Sabha: 29.
+gk|MP culture|Tansen|Tansen Samaroh is held annually at:|Ujjain|Gwalior|Indore|Orchha|b|Gwalior.
+gk|MP culture|Kalidas Samman|Kalidas Samman is awarded by the Government of:|Maharashtra|Madhya Pradesh|Uttar Pradesh|Rajasthan|b|Since 1980.
+gk|MP culture|Simhastha|The next Simhastha Kumbh at Ujjain is due in:|2026|2028|2030|2033|b|Held on the banks of Shipra.
+gk|MP wildlife|State animal|The State animal of Madhya Pradesh is:|Tiger|Barasingha|Blackbuck|Nilgai|b|Swamp deer; Kanha.
+gk|MP wildlife|Kanha|Kanha National Park lies in the districts of:|Mandla and Balaghat|Umaria and Katni|Seoni and Chhindwara|Panna and Chhatarpur|a|Famous for Barasingha.
+comp|ICT|AI|ChatGPT, Gemini and Claude are examples of:|operating systems|large language model based AI assistants|web browsers|antivirus software|b|Generative AI.
+comp|ICT|e-Governance|MP's online portal for time-bound public services is linked to:|Lok Seva Kendras|NJDG|CCTNS|GeM|a|Under the Lok Seva Guarantee Act.
+comp|ICT|CCTNS|CCTNS in policing stands for:|Crime and Criminal Tracking Network and Systems|Central Crime Tracking National Server|Criminal Case Transfer Network System|Cyber Crime Tracking and Notification System|a|Links police stations nationally.
+comp|ICT|ICJS|ICJS, which links police, courts, prisons, forensics and prosecution, stands for:|Inter-operable Criminal Justice System|Integrated Court Judicial Service|Indian Criminal Justice Software|Internal Case Justice System|a|Key for prosecutors.
+comp|ICT|Phishing|Fraudulent emails that trick users into revealing passwords are called:|spamming|phishing|hacking|spoofing|b|Common in cyber crime cases.
