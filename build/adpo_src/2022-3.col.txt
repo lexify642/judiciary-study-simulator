@@ -1,0 +1,2164 @@
+                                                  MP ADPO PRE
+
+                          GK Paper
+1.      The full name of SSL, the technique used for
+        keeping data transmission of the Internet safe is
+        / इंटरनेट पर डेटा के आदान-प्रदान को सुरक्षित रखने के लिए
+        प्रयुक्त तकनीक एस. एस. एि. का पूरा नाम है?
+        (A)       Safe Socket Layer
+        (B)       Socket Security Layer
+        (C)       Secure Sockets Layer
+        (D)       Secure Safe Layer
+                                                       Ans. (C)
+
+2.      Which of the following is not an example of cyber
+        crime? / ननम्नलिखखत में से क्या साइबर क्राइम का उदाहरण
+        नहीं है?
+        (A)      Denial of Service
+        (B)      Phishing
+        (C)      Spamming
+        (D)      Cryptography
+                                                       Ans. (D)
+
+3.      A programme initiated by the Government of
+        India to achieve three main principles of
+        Education Policy access, equity and quality is - /
+        लििा नीनत के तीन प्रमुख लसद्ांतों - पहुँच, समानता एवं गुणवत्ता
+        को प्राप्त करने के लिए, भारत सरकार प्रारंभ नकए गए काययक्रम
+        का नाम है।
+        (A)      National Knowledge Network
+        (B)      Digisystem
+        (C)      SWAYAM
+        (D)      DARPAN
+                                                           Ans. (C)
+
+4.      The spectrum frequency range in 5G network
+        that supports high data rate is - / 5G नेटवकय में उच्च
+        डेटा दर को सपोटय करने वािी स्पेक्रम निक्वेंसी रेंज है-
+        (A)     Below 1 GHz
+        (B)     Between 1 GHz to 6 GHz
+        (C)     Above 6 GHz
+        (D)     None of the above
+                                                               Ans. (C)
+
+5.      An example of Microblogging platform is /
+        माइक्रोब्िॉगगिंग प्िेटफॉमय का एक उदाहरण है
+        (A)      Facebook
+        (B)      Quora
+        (C)      Instagram
+        (D)      Twitter
+                                                   Ans. (A,C,D)
+
+
+
+
+     Click to Buy MPADPO Live + Recorded course                           Pag
+
+
+                                                www.LinkingLaws.com
+                                                Linking Laws Tansukh S
+                                                 Get Subscription Now
+
+E EXAM – 2022
+
+       6.    A unit of the Ministry of Electronics and
+             Information Technology (Government of India)
+             that is working in the area of Research and
+             Development of Information Technology,
+             Electronics and related areas is – /
+               इिेक्रॉननक्स एवं सूचना प्रौद्योनगकी मंत्रािय (भारत सरकार)
+             की सूचना प्रौद्योनगकी, इिेक्रॉननकी एवं संबंधित िेत्रों में िोि एवं
+             नवकास कायय करने हेतु एक प्रमुख इकाई है?
+             (A)    C-DAC
+             (B)    C-CAD
+             (C)    C-ACD
+             (D)    C-CAT
+                                                                     Ans. (A)
+
+       7.    Which of these is not related directly with
+             Artificial Intelligence? / इनमें से क्या आर्टिंनफलियि
+             इंटेलिजेंस से सीिे संबंधित नहीं है?
+             (A)      Supervised Learning
+             (B)      Unsupervised Learning
+             (C)      Computer Networking
+             (D)      Neural Network
+                                                          Ans. (C)
+
+       8.    Pegasus is an example of / पेगासस एक उदाहरण है?
+             (A)  Mobile Operating System
+             (B)  Brute Force Attack
+             (C)  Spyware
+             (D)  Denial of Service Attack
+                                                      Ans. (C)
+
+       9.    Name of the initiative by the Indian Government
+             to fulfil the government needs of cloud
+             computing is / भारत सरकार द्वारा क्िाउड कम्प्यूटटिंग की
+             सरकारी आवश्यकताओं को पूणय करने के लिए नकए जा रहे प्रयास
+             का नाम है?
+             (A)   MeghRaj
+             (B)   Erawat
+             (C)   Badal
+             (D)   Meghdoot
+                                                          Ans. (A)
+
+       10.   Legal recognition to the digital signature is
+             given by which Act? / धडजजटि हस्तािर को वैिाननक
+             स्वीकृनत नकस एक्ट के द्वारा दी गई है?
+             (A)     Indian Evidence Act
+             (B)     Information Technology Act
+             (C)     Reserve Bank of India Act
+             (D)     Bankers' Books Evidence Act
+                                                    Ans. (B)
+
+
+ge-1                 Click Here to By Linking Publications
+
+
+Sir
+
+11.   Per capita income of Madhya Pradesh in the year
+      2021-22 (on the basis of advance estimates) at
+      constant prices (base year 2011-12) is / वर्य 2021 -
+      22 (अनिम अनुमानों के आिार पर) और मध्य प्रदे ि की स्स्िर
+      भावों के आिार पर (2011-12 के आिार वर्य) प्रनत व्यलक्त आय
+      है?
+      (A)     ₹ 58,421
+      (B)     ₹ 63,345
+      (C)     ₹ 98,418
+      (D)     ₹ 90,487
+                                                      Ans. (B)
+
+12.   In which year was the Aspirational Blocks
+      Programme (ABP) launched in Madhya Pradesh?
+      / आकांिी नवसकासखण्ड प्रोिाम (ABP) मध्य प्रदे ि नकस वर्य
+      िुरू नकया गया िा?
+      (A)    2022
+      (B)    2018
+      (C)    2019
+      (D)    2021
+                                                     Ans. (B)
+
+13.   What is the contribution of food processing
+      industries in Madhya Pradesh's industrial
+      output in terms of value? / मध्य प्रदे ि के औद्योनगक
+      उत्पादन में मूल्य' के आिार खाद्य प्रसंस्करण उद्योगों का नकतना
+      नहस्सा है?
+      (A)     22 percent
+      (B)     42 percent
+      (C)     32 percent
+      (D)     52 percent
+                                                            Ans. (C)
+
+14.   Which grain is often referred to as superfood? /
+      नकस अनाज को सामान्यतः सुपरफूड (उत्तम खाघ रूप में दे खा
+      जाता है?
+      (A)    Wheat
+      (B)    Rice
+      (C)    Millets
+      (D)    Both (A) and (B)
+                                                 Ans. (C)
+
+15.   According to the 2011 Census, the population
+      growth rate of Madhya Pradesh in the last
+      decade (2001-2011) has been / वर्य 2011 की जनगणना
+      के अनुसार, नपछिे दिक (2001-2011) में मध्य प्रदे ि की
+      जनसंख्या वृजद् रही?
+      (A)   25.6 percent
+      (B)   20.3 percent
+      (C)   17-7 percent
+      (D)   26-7 percent
+                                                 Ans. (B)
+
+
+
+ Click to Buy MPADPO Live + Recorded course                            Pag
+
+
+                                              www.LinkingLaws.com
+                                              Linking Laws Tansukh S
+                                              Get Subscription Now
+
+       16.   Which Article of the Constitution has the
+             provision of State legislature for every State of
+             India? / संनविान के नकस अनुच्छे द में भारत के प्रत्येक राज्य के
+             लिए राज्य नविानमंडि का प्राविान नकया गया है?
+             (A)    Article 158
+             (B)    Article 178
+             (C)    Article 148
+             (D)    Article 168
+                                                                  Ans. (D)
+
+       17.   When is Panchayati Raj Day celebrated? / पंचायती
+             राज ददवस कब मनाया जाता है?
+             (A)    15th August
+             (B)    26th January
+             (C).   24th April
+             (D)    14th November
+                                                     Ans. (C)
+
+       18.   Democratic Decentralization means: / िोकतांनत्रक
+             नवकेन्रीकरण का अिय है।
+             (A)     Increasing     the  powers   of   Central
+                     Government
+             (B)     Devolution of powers in favour of Local
+                     bodies
+             (C)     Ensuring Autonomy of State Governments
+             (D)     Establishment of Gram Panchayats
+                                                       Ans. (B)
+
+       19.   "Uzban" tribal rite is related to / "उज़्बान" जातीय
+             संस्कार संबंधित है?
+             (A)     Birth rites
+             (B)     Marriage rites
+             (C)     Naming ceremony
+             (D)     Cremation
+                                                         Ans. (D)
+
+       20.   Who appoints the Governor? / राज्यपाि की ननयुलक्त
+             कौन करता है?
+             (A)  The Prime Minister
+             (B)  The Vice President
+             (C)  The President
+             (D)  The Chief Justice of the Supreme Court
+                                                      Ans. (C)
+
+       21.   Which of the following is the major coal area of
+             Madhya Pradesh? / ननम्नलिखखत में से कौन-सा मध्य प्रदे ि
+             का प्रमुख कोयिा िेत्र है?
+             (A)     Johila
+             (B)     Sohagpur
+             (C)     Gurumunda
+             (D)     Pathakheda
+                                                        Ans. (B)
+
+
+
+ge-2                Click Here to By Linking Publications
+
+
+Sir
+
+22.   Bansagar Hydroelectric Project is located on
+      which river? / बाणसागर जि-नवद्युत पररयोजना नकस नदी
+      पर अवस्स्ित है?
+      (A)    Tons river
+      (B)    Bargi river
+      (C)    Tawa river
+      (D)    Pench river
+                                                 Ans. (*)
+
+23.   Which of the following is not a renewable energy
+      resource? / ननम्नलिखखत में से कौन-सा नवीकरणीय ऊजाय
+      संसािन नहीं है?
+      (A)   Tidal energy
+      (B)   Solar energy
+      (C)   Dolomite
+      (D)   Wind energy
+                                                 Ans. (C)
+
+24.   Where is the Satpura Thermal Power Station
+      located? / सतपुडा तापीय नवद्युत केन्र कहाुँ स्स्ित है?
+      (A)   Chachai
+      (B)   Sarni
+      (C)   Birsinghpur
+      (D)   Dongalia
+                                                          Ans. (B)
+
+25.   Which of the following pair is no correctly
+      matched? / ननम्नलिखखत में से कौन-सा युग्म सही सुमेलित
+      नहीं है?
+      Mineral                                       Place
+      (District)
+      (A)      Manganese                            -
+               Damoh
+      (B)      Bauxite
+                  - Anuppur
+      (C)      Copper
+                  - Balaghat
+      (D)      Diamond
+                  - Panna
+                                                  Ans. (A)
+
+26.   Dhasan and Bina are tributaries of which of the
+      following river? / िसान एवं बीना ननम्नलिखखत में से
+      नकसकी सहायक नददयाुँ हैं?
+      (A)   Mahi river
+      (B)   Tapti river
+      (C)   Son river
+      (D)   Betwa river
+                                               Ans. (D)
+
+27.   The lowest average rainfall district of Madhya
+      Pradesh is - / मध्य प्रदे ि का सबसे कम औसत वर्ाय वािा
+      जजिा है।
+      (A)    Bhind
+ Click to Buy MPADPO Live + Recorded course                          Pag
+
+
+                                            www.LinkingLaws.com
+                                            Linking Laws Tansukh S
+                                             Get Subscription Now
+
+             (B)    Seoni
+             (C)    Indore
+             (D)    Sagar
+                                                                Ans. (A)
+
+       28.   According to the climate, which of the following
+             period is known as "second summer season"? /
+             जिवायु के अनुसार, ननम्नलिखखत में से कौन-सी अवधि “नद्वतीय
+             िीष्म ऋतु" कहिाती है?
+             (A)    July-August
+             (B)    September - October
+             (C)    October - November
+             (D)    November-December
+                                                            Ans. (B)
+
+       29.   Which of the following region is known for the
+             black soil?           / ननम्नलिखखत में से कौन-सा प्रदे ि कािी
+             धमट्टी के लिए जाना जाता है?
+             (A)       Baghelkhand plateau
+             (B)       Rewa plateau
+             (C)       Vindhyan scarplands
+             (D)       Malwa plateau
+                                                                 Ans. (D)
+
+       30.   Which of the following range is located on the
+             eastern boundary of the Satpura range? / सतपुडा
+             श्रेणी की पूवी सीमा पर ननम्नलिखखत में से 'कौन-सी श्रेणी
+             अवस्स्ित है?
+             (A)     Bhander range
+             (B)     Kaimur range
+             (C)     Maikal range
+             (D)     Vindhyachal range
+                                                           Ans. (C)
+
+       31.   Mikhail Gorbachev, the last leader of the Soviet
+             Union, recently passed away at the age of
+             सोनवयत यूननयन के अन्न्तम नेता धमखाइि गोबायधचव, का हाि ही
+             में नकस आयु पर ननिन हआ है?
+             (A)     91 years
+             (B)     93 years
+             (C)     95 years
+             (D)     97 years
+                                                             Ans. (A)
+
+       32.   Former UGC Chairman Prof. D.P. Singh has been
+             appointed as Education Advisor to which State
+             Government? / यू.जी.सी. के पूवय अध्यि प्रो. डी. पी. ससिंह
+             को लििा सिाहकार के पद पर ननयुलक्त नकस राज्य सरकार ने दी
+             है?
+             (A)   Andhra Pradesh
+             (B)   Arunachal Pradesh
+             (C)   Madhya Pradesh
+             (D)   Uttar Pradesh
+                                                           Ans. (D)
+ge-3                Click Here to By Linking Publications
+
+
+Sir
+
+33.   Maasai Mara' National Reserve is located in
+      which country? / 'मसाई मारा' राष्ट्रीय अभयारण्य नकस दे ि
+      में स्स्ित है?
+      (A)       Kenya
+      (B)       Somalia
+      (C)       Uganda
+      (D)       Tanzania
+                                                     Ans. (A)
+
+34.   Mukhya Mantri Shramik Seva Prasuti Sahayata
+      Yojana' 2022, gives the support to the
+      beneficiaries for the delivery of / 'मुख्यमंत्री श्रधमक
+      सेवा प्रसूनत सहायता योजना' 2022 के अन्तगयत िाभान्न्वतों को
+      नकतनी प्रसूनत हेतु सहायता दी जाती है?
+      (A)      Maximum of one live birth
+      (B)      Maximum of two live births
+      (C)      Maximum of three live births
+      (D)      No limit of live births
+                                                     Ans. (B)
+
+35.   The aim of Madhya Pradesh Sickle Cell Mission is
+      to spread awareness among Tribal Communities
+      about / मध्य प्रदे ि लसकि सेि अक्षभयान का उद्दे श्य
+      जनजातीय समुदायों में नकसकी जागरूकता का प्रसार करना है?
+      (A)   Sickle Cell Anaemia
+      (B)   Thalassemia
+      (C)   Hemoglobinopathies
+      (D)   All of the above
+                                                    Ans. (D)
+
+36.   Where is the Headquarters of the International
+      Olympic Committee? / अन्तरायष्ट्रीय ओिन्म्पक सधमनत का
+      मुख्यािय कहाुँ है?
+      (A)    Bern
+      (B)    Lausanne
+      (C)    Geneva
+      (D)    Zurich
+                                                   Ans. (B)
+
+37.   Who is the first ever Indian Woman Cricketer to
+      be awarded Major Dhyan Chand Khel Ratna
+      Award for 2021 ? / नकस भारतीय मनहिा नक्रकेटर को पहिी
+      बार मेजर ध्यान चंद खेि रत्न पुरस्कार 2021 से सम्माननत नकया
+      गया?
+      (A)    Smriti Mandhana
+      (B)    Harmanpreet Kaur
+      (C)    Mithali Raj
+      (D)    Jhulan Goswami
+                                                         Ans. (C)
+
+38.   National Sports Day in India is celebrated on the
+      birthday of which player? / भारत में राष्ट्रीय खेि ददवस
+      नकस खखिाडी के जन्म ददवस पर मनाया जाता है?
+ Click to Buy MPADPO Live + Recorded course                         Pag
+
+
+                                            www.LinkingLaws.com
+                                            Linking Laws Tansukh S
+                                            Get Subscription Now
+
+             (A)    P.T. Usha
+             (B)    Milkha Singh
+             (C).   Major Dhyan Chand
+             (D)    Sunil Gavaskar
+                                                              Ans. (C)
+
+       39.   Where is the 'Sangai' festival celebrated? / ‘संगाई'
+             त्योहार कहाुँ मनाया जाता है।
+             (A)     Assam
+             (B)     Manipur
+             (C)     Nagaland
+             (D)     Mizoram
+                                                       Ans. (B)
+
+       40.   What is the revised age group for Agnipath
+             scheme for hiring Agniveers in the Indian Army?
+             / भारतीय सेना की अन्ग्नपि योजना के अन्तगयत अन्ग्नवीरो की
+             ननयुलक्त के लिए संिोधित आयु वगय क्या है ?
+             (A)      17-22 years
+             (B)      17-5-23-5 years
+             (C)      17-5-23 years
+             (D)      17-23-5 years
+                                                             Ans. (C)
+
+       41.   Which of the following work is not associated
+             with Sharad Joshi ? / ननम्नलिखखत में से कौन-सी रचना
+             िरद जोिी संबधित नहीं है ?
+             (A)   Parikrama
+             (B)   Tilism
+             (C)   Dusari Satah
+             (D)   Yugcharan
+                                                        Ans. (D)
+
+       42.   Which of the following tribe is considered to be
+             skilled in iron craft? / ननम्नलिखखत में से कौन-सी
+             जनजानत िौह ननपुण मानी जाती है ?
+             (A)    Agaria
+             (B)    Korku
+             (C)    Baiga
+             (D)    Sahariya
+                                                       Ans. (A)
+
+       43.   What is the name of the Community Radio which
+             telecasts the information and communication in
+             tribal dialect? / आददवालसयों की बोलियों में संवाद करने एवं
+             संचार प्रसाररत करने वािे सामुदाधयक रेधडयो का नाम क्या िा ?
+             (A)      Arunima
+             (B)      Vanya
+             (C)      Sanvedana
+             (D)      Navjeevan
+                                                               Ans. (B)
+
+
+
+
+ge-4                Click Here to By Linking Publications
+
+
+Sir
+
+44.   Which of the following field is Avadh Kishore
+      Jadia associated with? / अवि नकिोर जधडया का संबंि
+      ननम्नलिखखत में से कौन-से िेत्र से है ?
+      (A)    Medical
+      (B)    Literature and education
+      (C)    Science and technology
+      (D)    Sports
+                                               Ans. (B)
+
+45.   Which of the following folk dance is mentioned
+      in Padmavat? / पद्मावत िन्ि में ननम्नलिखखत में से नकस
+      िोकनृत्य का वणयन है ?
+      (A)    Saira
+      (B)    Jwara
+      (C)    Karma
+      (D)    Rai
+                                                  Ans. (D)
+
+46.   Which of the following writer has mentioned the
+      loot of Chauragarh, capital of Rani Durgavati? /
+      ननम्नलिखखत में से नकस िेखक ने रानी दुगायवती की राजिानी
+      चौरागढ़ की िूट का वणयन नकया है ?
+      (A)    Barani
+      (B)    Abul Fazal
+      (C)    Faizi
+      (D)    Firdausi
+                                                     Ans. (B)
+
+47.   Who was the first President of Indian National
+      Congress Indore branch? / भारतीय राष्ट्रीय काुँिेस इन्दौर
+      िाखा के प्रिम अध्यि कौन िे ?
+      (A)   Choudhari Dalchand Rai
+      (B)   Seth Govind Das
+      (C)   Pandit Dwarka Prasad Mishra
+      (D)   Arjun Lal Sethi
+                                                     Ans. (D)
+
+48.   Which of the following fair is organised on the
+      banks of Jam river? / ननम्नलिखखत में से नकस मेिे का
+      आयोजन जाम नदी के तट पर नकया जाता है ?
+      (A)  Hingot War
+      (B)  Asmai
+      (C)  Chetrapune
+      (D)  Gotmar
+                                                 Ans. (D)
+
+49.   Mandar and Dafda are related with / माुँदर और
+      दफडा का संबंि नकससे है ?
+      (A)  Singing styles
+      (B)  Musical instruments
+      (C)  Dance styles
+      (D)  Food
+                                           Ans. (B)
+
+
+ Click to Buy MPADPO Live + Recorded course                       Pag
+
+
+                                          www.LinkingLaws.com
+                                          Linking Laws Tansukh S
+                                           Get Subscription Now
+
+       50.   Which of the following ruler had performed a
+             sacrifice named Hiranya-Garbhadan in Ujjain ? /
+             ननम्नलिखखत में से नकस िासक ने उज्जैन में नहरण्य-गभयदान
+             नामक यज्ञ करवाया िा ?
+             (A)    Govinda III
+             (B)    Krishna I
+             (C)    Dantidurga
+             (D)    Amoghavarsha
+                                                           Ans. (C)
+
+
+
+
+ge-5               Click Here to By Linking Publications
+
+
+Sir
+
+Click to Buy MPADPO Live + Recorded course       Pag
+
+
+                                www.LinkingLaws.com
+                                Linking Laws Tansukh S
+                                Get Subscription Now
+
+ge-6   Click Here to By Linking Publications
+
+
+Sir
+
+                       Law Paper
+51.   Who can give a licence for the acquisition and
+      possession of arms of specified description in
+      certain cases? / कनतपय दिाओं में नवननर्दिंष्ट वणयन के
+      आयुिों के अजयन और कब्जे के लिए कौन अनुज्ञन्प्त दे सकता है?
+      (A)    Central Government / केन्द्रीय सरकार
+      (B)    State Government / राज्य सरकार
+      (C)    Municipal Corporation / नगर ननगम
+      (D)    Central or State Government / केन्द्र या राज्य
+             सरकार
+                                                            Ans. [A]
+52.   In granting the licence for arms, the licensing
+      authority calls for the report of the Officer-in-
+      Charge of the nearest Police Station under /
+      आयुिों के लिए अनुज्ञन्प्त प्रदान करने हेतु, अनुज्ञापन प्राधिकारी
+      नकस िारा के अन्तगयत नजदीकी िाना प्रभारी से ररपोटय तिब
+      करता है ?
+      (A)    Section 13 (1) / धारा 13 (1)
+      (B)    Section 13 (2) / धारा 13 (2)
+      (C)    Section 13 (2A) / धारा 13 (2A)
+      (D)    Section 13 (3) / धारा 13 (3)
+                                                            Ans. [B]
+
+53.   The minimum imprisonment for converting an
+      imitation firearm into a firearm is / नक़िी अग्न्यायुि
+      को अग्न्यायुि में संपररवर्तिंत करने के लिए न्यूनतम कारावास की
+      अवधि है
+      (A)     3 years /3 वर्ष
+      (B)     5 years /5 वर्ष
+      (C)     6 years /6 वर्ष
+      (D)     7 years /7 वर्ष
+                                                           Ans. [D]
+
+54.   The imprisonment for using a child for
+      pornographic purposes shall not be less than /
+      अश्लीि प्रयोजनों के लिए बािक का उपयोग करने के लिए -----
+      ---- से कम नहीं कारावास हो सकता है ।
+      (A)     3 years /3 वर्ष
+      (B)     5 years /5 वर्ष
+      (C)     8 years /8 वर्ष
+      (D)     10 years /10 वर्ष
+                                                    Ans. [B]
+
+55.   According to Section 61 of the Indian Evidence
+      Act, 1872, the contents of documents may be
+      proved / भारतीय साक्ष्य अधिननयम, 1872 की िारा 61 के
+      अनुसार दस्तावेजों की अन्तवयस्तु को सानबत नकया जा संकेगा
+      (A)   By Primary Evidence / प्राथममक साक्ष्य द्वारा
+      (B)   By Secondary Evidence, / नद्वतीयक साक्ष्य द्वारा
+      (C)   By both Primary and Secondary Evidence /
+            प्राथममक एवं नद्वतीयक दोनों साक्ष्य द्वारा
+      (D)   Either by Primary or by Secondary Evidence /
+            प्राथममक या नद्वतीयक नकसी भी साक्ष्य द्वारा
+
+ Click to Buy MPADPO Live + Recorded course                              Pag
+
+
+                                               www.LinkingLaws.com
+                                               Linking Laws Tansukh S
+                                               Get Subscription Now
+
+                                                                Ans. [D]
+
+       56.   The Protection of Children from Sexual Offences
+             Act, 2012 came into force with effect from / िैंनगक
+             अपरािों से बािकों का संरिण अधिननयम, 2012 नकस तारीख
+             से प्रभाव में आया ?
+             (A)      2nd October, 2012 /02 अक्टू बर, 2012
+             (B)      14th November, 2012 /14 नवम्बर, 2012
+             (C)      14th December, 2012 /14 ददसम्बर, 2012
+             (D)      16th December, 2013 /16 ददसम्बर, 2013
+                                                           Ans. [B]
+
+       57.   A    penetrative          sexual      assault       becomes
+             aggravated penetrative sexual assault in case of
+             child below the age of / नकस आयु से कम बच्चों के
+             मामिों में प्रवेिन िैंनगक हमिा, गुरुतर प्रवेिन िैंनगक हमिा हो
+             जाता है ?
+             (A)     10 years/ 10 वर्ष
+             (B)     12 years /12 वर्ष
+             (C)     14 years /14 वर्ष
+             (D)     16 years /16 वर्ष
+                                                                  Ans. [B]
+
+       58.   On which of the following subject, the opinion of
+             experts is not relevant under Section 45 of the
+             Indian Evidence Act, 1872 ? / भारतीय साक्ष्य अधिननयम,
+             1872 की िारा 45 के अन्तगयत, ननम्नलिखखत में से नकस नवर्य पर
+             नविेर्ज्ञों की राय सुसंगत नहीं है ?
+             (A)      Foreign Law / नवदे शी कानून
+             (B)      Science / नवज्ञान
+             (C)      Commerce / वाणिज्य
+             (D)      Art / कला
+                                                              Ans. [C]
+
+       59.   According to the Dowry Prohibition Act, 1961,
+             agreement for giving or taking dowry is a --------
+             -./ दहेज प्रनतर्ेि अधिननयम, 1961 के अनुसार, दहेज दे ने या िेने
+             का करार एक ------------- है ।
+             (A)     Legal Agreement / कानूनी करार
+             (B)     Voidable Agreement / शून्द्यकरिीय करार
+             (C)     Void Agreement / शून्द्य करार
+             (D)     Enforceable Agreement / प्रवतषनीय करार
+                                                              Ans. [C]
+
+       60.   If a person has been prosecuted for taking or
+             abetting the taking of any dowry or demanding
+             of dowry, the burden of proof lies on / यदद नकसी
+             व्यलक्त का अक्षभयोजन दहेज िेने या दहेज िेने के लिए उत्प्रेररत
+             करने या दहेज की माुँग करने के लिए नकया गया है, तो सबूत का
+             भार ---------- पर है।
+             (A)      Accused / अणभयुक्त.
+             (B)      Complainant / शशकायतकताष
+             (C)      Both Accused and Complainant / अणभयुक्त और
+                      शशकायतकताष दोनों
+ge-7                Click Here to By Linking Publications
+
+
+Sir
+
+      (D)     None of the above / उपयुषक्त में से कोई नहीं
+                                                         Ans. [A]
+
+61.   In which of the following cases has the :
+      Supreme Court of India held that the wife is only
+      entitled to claim a right to residence in a shared
+      household, and a 'shared household' would only
+      mean the house belonging to husband or the
+      house which belongs to joint family of which
+      husband is a member? / ननम्नलिखखत में से नकस मामिे
+      में भारत के सवोच्च न्यायािय ने माना नक पत्त्न केवि एक साझा
+      घर में ननवास के अधिकार का दावा करने की क़दार है और एक
+      'साझा घर' का अिय केवि पनत का घर या संयुक्त पररवार, जजसका
+      एक सदस्य पनत है, का घर होगा ?'
+      (A)      S.R. Singh vs Mrs. R. Singh AİR 2007 SC 1500 /
+               एस. आर. ससिंह बनाम श्रीमंनत आर. ससिंह ए आई आर 2007
+               एस सी 1500
+      (B)      Mahendra vs Rupa AIR 2008 SC 1600 / महेन्द्र
+               बनाम रूपा ए आइ आर 2008 एस सी 1600
+      (C)      S.R. Batra vs Smt. Taruna Batra 2007 (03) SCC
+               169 / एस. आर. बत्रा' बनाम श्रीमनत तरं िा बत्रा 2007 (03)
+               एस सी सी 169
+      (D)      S.R. Ramesh vs Sulochana 2008 (03) SCC 379
+               / एस. आर. रमेश बनाम सुलोचना 2008 (03) एस सी सी
+               379
+                                                               Ans. [C]
+
+62.   In which of the following cases has the Supreme
+      Court of India declared that words 'adult male'
+      in Section 2 (q) of the Protection of Women From
+      Domestic Violence Act, 2005 stands deleted? /
+      ननम्नलिखखत में से नकस मामिे में भारत के सवोच्च न्यायािय ने
+      घोर्णा की नक घरेिू गहिंसा से मनहिाओं के संरिण अधिननयम,
+      2005 की िारा 2 (ि) [Section 2 (q)] में 'वयस्क पुरुर्' िब्दों
+      को हटा ददया गया है ?
+      (A)    Punit Verma vs Ramakant Vermȧ AIR 2016 SC
+             4441 / पुननत वमाष बनाम रमाकान्द्त वमाष ए आइ आर 2016
+             एस सी 4441
+      (B)    Hiral P. Harsora VS Kusum Narottam Das
+             Harsora AIR. 2016 SC 4774 / नहरल पी. हरसोरा बनाम
+             कुसुम नरोत्तम दास हरसोरा ए आइ आर 2016 एस सी 4774
+      (C)    Vijay Singh vs Laxmi Singh AIR 2015 SC 4442 /
+             नवजय ससिंह बनाम लक्ष्मी ससिंह ए आइ आर 2015 एस सी
+             4442
+      (D)    Vikas Vikas Dutta vs Suresh Dutta AIR 2017 SC
+             2091 / नवकास दत्ता बनाम सुरेश दत्ता ए आइ आर 2017 एस
+             सी 2091
+                                                         Ans. [B]
+
+63.   The Protection of Women From Domestic
+      Violence Act, 2005 protects the Protection
+      Officer for action taken in good faith / घरेिू गहिंसा से
+      मनहिाओं का संरिण अधिननयम, 2005, 'संरिण अधिकारी को
+      सद्भावनापूवयक की गई कारयवाई के लिए संरिा प्रदान करता है
+ Click to Buy MPADPO Live + Recorded course                               Pag
+
+
+                                                www.LinkingLaws.com
+                                                Linking Laws Tansukh S
+                                                Get Subscription Now
+
+             (A)    Under Section 31 / धारा 31 के अन्द्तगषत
+             (B)    Under Section 35 / धारा 35 के अन्द्तगषत
+             (C)    Under Section 36 / धारा 36 के अन्द्तगषत
+             (D)    Under Section 37/ धारा 37 के अन्द्तगषत
+                                                                  Ans. [B]
+
+       64.   The Protection of Women From Domestic
+             Violence Act, 2005 is now applicable to the whole
+             of India from ------- / घरेिू गहिंसा से मनहिाओं का संरिण
+             अधिननयम, 2005 अब पूरे दे ि में िागू है ----------- से ।
+             (A)   13th October, 2019 /13 अक्टू बर, 2019
+             (B)   15th October, 2019 /15 अक्टू बर, 2019
+             (C)   27th October, 2019 /27 अक्टू बर, 2019
+             (D)   31st October, 2019 /31 अक्टू बर, 2019
+                                                                 Ans. [D]
+
+       65.   An order of a general nature or affecting a class
+             of persons made under Section 3 of the Essential
+             Commodities Act, 1955 shall be notified in the /
+             आवश्यक वस्तु अधिननयम, 1955 की िारा 3 के अंतगयत नकए गए
+             सामान्य प्रकृनत या व्यलक्तयों के वगय को प्रभानवत करने वािे आदे ि
+             को ननम्नलिखखत से अधिसूधचत नकया जाएगा
+             (A)     Official Gazette / सरकारी राजपत्र
+             (B)     Two vernacular newspapers in the area / क्षेत्र
+                     में दो स्थानीय समाचार-पत्र
+             (C)     News Channels and Social Media / समाचार चैनल
+                     एवं सामाजजक मीमिया
+             (D)     Pamphlets pasted on walls / दीवारों पर पचे
+                     मचपकाना
+                                                                    Ans. [A]
+
+       66.   If any person when required by any order made
+             under Section 3 of the Essential Commodities
+             Act, 1955 makes any false statement or furnishes
+             any false information it shall be punishable with
+             / यदद कोई व्यलक्त जब आवश्यक वस्तु अधिननयम, 1955 की िारा
+             3 के अंतगयत नकए गए नकसी भी आदे ि द्वारा आवश्यक होने पर
+             कोई ग़ित बयान दे ता है या कोई ग़ित जानकारी प्रस्तुत करता है,
+             तो वह दं डनीय होगा
+             (A)    Imprisonment for a term which may extend
+                    to five years, or with fine, or with both. / एक
+                    अवमध के शलए कारावास से जो पााँच वर्ष तक हो सकता है , या
+                    जुमाषने से, या दोनों से ।
+             (B)    Imprisonment for a term which may extend
+                    to seven years, or with fine, or with both. / एक
+                    अवमध के शलए कारावास से जो सात वर्ष तक हो सकता है, या
+                    जुमाषने से, या दोनों से ।
+             (C)    Imprisonment for a term which may extend
+                    to ten years, or with fine of one lac rupees, or
+                    with both.. / एक अवमध के शलए कारावास से जो दस वर्ष
+                    तक हो सकता हैं, या एक लाख रपए का जुमाषना, या दोनों से
+                    ।
+             (D)    None of the above / उपयुषक्त में से कोई नहीं
+                                                                Ans. [A]
+ge-8                 Click Here to By Linking Publications
+
+
+Sir
+
+67.   Power to notify the essential commodity is
+      vested in / आवश्यक वस्तु को अधिसूधचत करने की िलक्त
+      ननम्न में से नकसमें नननहत है ?
+      (A)       The State Government / राज्य सरकार
+      (B)       The Central Government / केन्द्रीय सरकार
+      (C)       The Local Government / स्थानीय सरकार
+      (D)       All of the above / उपयुषक्त सभी
+                                                       Ans. [B]
+
+68.   Presiding Officer and every member of the
+      Internal Committee shall hold their office for a
+      period of ------ from the date of nomination./
+      आंतररक सधमनत का पीठासीन अधिकारी और प्रत्येक सदस्य
+      अपने नामननदे िन की तारीख से ----------- की अवधि के लिए
+      पद िारण करेगा ।
+      (A)   Two years / दो वर्ष
+      (B)   Three years and three months / तीन वर्ष तीन
+            महीने
+      (C)   Five years / पााँच वर्ष
+      (D)   Not exceeding three years / तीन वर्ष से अमधक नहीं
+                                                    Ans. [D]
+
+69.   Section 15 of the Sexual Harassment of Women
+      at Workplace (Prevention, Prohibition and
+      Redressal) Act, 2013 deals with / कायय स्िि पर
+      मनहिाओं का यौन उत्पीडन ( रोकिाम, ननर्ेि और ननवारण)
+      अधिननयम, 2013 की िारा 15, ननम्न में से नकससे सम्बन्न्ित है ?
+      (A)   Complaint of Sexual Harassment / यौन उत्पीड़न
+            की शशकायत
+      (B)   Inquiry into Complaint / शशकायत की जााँच
+      (C)   Determination of Compensation / प्रनतकर का
+            अवधारि
+      (D)   Constitution of Internal Committee / आंतररक
+            सममनत का गठन
+                                                       Ans. [C]
+
+70.   The Sexual Harassment of Women at Workplace
+      (Prevention, Prohibition and Redressal) Act, 2013
+      received the assent of the President on / कायय स्िि
+      पर मनहिाओं का यौन उत्पीडन ( रोकिाम, ननर्ेि और ननवारण)
+      अधिननयम, 2013 को राष्ट्रपनत की सहमनत कब प्राप्त हई ?
+      (A)   8th March, 2013 /        8 माचष, 2013
+      (B)   22nd April, 2013 /22 अप्रैल, 2013
+      (C)   8th December, 2013 /8 ददसम्बर, 2013
+      (D)   22nd March, 2013 /22 माचष, 2013
+                                                       Ans. [B]
+
+71.   "Employee" under the Sexual Harassment of
+      Women at Workplace (Prevention, Prohibition
+      and Redressal) Act, 2013 means / कायय स्िि पर
+      मनहिाओं का यौन उत्पीडन ( रोकिाम, ननर्ेि और ननवारण)
+      अधिननयम, 2013 के अंतगयत " कमयचारी" का अिय है
+      (A)   Regular Employee / ननयममतं कमषचारी
+ Click to Buy MPADPO Live + Recorded course                          Pag
+
+
+                                            www.LinkingLaws.com
+                                            Linking Laws Tansukh S
+                                             Get Subscription Now
+
+             (B)    Temporary Employee / अस्थायी कमषचारी
+             (C)    Adhoc/Daily Wage Employee / तदथष / दै ननक वेतन
+                    भोगी
+             (D)    All of the above / उपयुषक्त सभी
+                                                         Ans. [D]
+
+       72.   The Madhya Pradesh Vishesh Nyayalaya
+             Adhiniyam, 2011 allows appeal against the
+             orders of Special Courts to the ------------./ मध्य
+             प्रदे ि नविेर् न्यायािय अधिननयम, 2011 के अनुसार नविेर्
+             न्यायाियों के आदे िों के नवरुद् अपीि ----------- में की जा
+             सकती है ।
+             (A)      Supreme Court / सवोच्च न्द्यायालय
+             (B)      High Court / उच्च न्द्यायालय
+             (C)      Sessions Court / सत्र न्द्यायालय
+             (D)      Tribunal / दिब्यूनल
+                                                              Ans. [B]
+
+       73.   As per the Madhya Pradesh Vishesh Nyayalaya
+             Adhiniyam, 2011 a Special Court shall not
+             adjourn any trial for any purpose unless such
+             adjournment is in its opinion necessary / मध्य प्रदे ि
+             नविेर् न्यायािय अधिननयम, 2011 के अनुसार स्िानपत नविेर्
+             अदाित नकसी भी उद्दे श्य के लिए नकसी भी मुक़दमे को तब तक
+             स्िनगत नहीं करेगा जब तक ऐसा स्िगन उसकी राय में ----------
+             --- के लिए आवश्यक न हो ।
+             (A)      in the interest of justice / न्द्याय के नहत
+             (B)      for the maintenance of law and order / कानून
+                      और व्यवस्था बनाए रखने
+             (C)      in the interest of accused / अणभयुक्त के नहत
+             (D)      in the interest of petitioner / यामचकाकताष के नहत
+                                                                  Ans. [A]
+
+       74.   The Madhya Pradesh Govansh Vadh Pratishedh
+             Adhiniyam, 2004 prescribes that the -----------
+             shall take necessary steps for strengthening of
+             institutions which are engaged in welfare
+             activities of cow progeny. / मध्य प्रदे ि गोवंि वि
+             प्रनतर्ेि अधिननयम, 2004 में यह प्राविान है नक --------------
+             उन संस्िाओं को मजबूत करने के लिए आवश्यक कदम उठाएुँ जो
+             गोवंि कल्याण के कायों में िगे हए हैं ।
+             (A)      District Collector / जजला कलेक्टर
+             (B)      Chief Veterinary Officer / मुख्य पशु मचनकत्सा
+                      अमधकारी
+             (C)      State Government / राज्य सरकार
+             (D)      District Judge / जजला न्द्यायाधीश
+                                                               Ans. [C]
+
+       75.   The Madhya Pradesh Lok Sewaon Ke Pradan Ki
+             Guarantee Adhiniyam, 2010 is an Act to provide
+             for the ------- of the State within stipulated time
+             limit and for matters connected therewith and
+             incidental thereto. / मध्य प्रदे ि िोक सेवाओं के प्रदान की
+             गारंटी अधिननयम, 2010 राज्य के ------------ के लिए ननिायररत
+ge-9                Click Here to By Linking Publications
+
+
+Sir
+
+      समय-सीमा के भीतर तिा उससे जुडे और प्रासंनगक मामिों से
+      संबंधित एक अधिननयम है ।
+      (A)    Delivery of services to the people / लोगों को
+             सेवाओं के नवतरि
+      (B)    Delivery of services to the officers / अमधकाररयों
+             को सेवाओं के नवतरि
+      (C)    Delivery of services to certain special classes
+             of people / कुछ नवशेर् वगष के लोगों को सेवाओं के नवतरि
+      (D)    Delivery of services to the underprivileged /
+             वंमचतों को सेवाओं के नवतरि
+                                                          Ans. [A]
+
+76.   The Madhya Pradesh Govansh Vadh Pratishedh
+      Adhiniyam, 2004 provides that not withstanding
+      anything contained in the Code of Criminal
+      Procedure, 1973 all the offences under this Act
+      shall be ----------- and ---------- ./ मध्य प्रदे ि गोवंि वि
+      प्रनतर्ेि अधिननयम, 2004 के अनुसार, दण्ड प्रनक्रया संनहता,
+      1973 में अंतर्विंष्ट नकसी बात के होते हए भी, इस अधिननयम के
+      समस्त अपराि ---------- तिा --------------होंगे ।
+      (A)      Cognizable, Compoundable / संज्ञेय, शमनीय
+      (B)      Bailable, Non-cognizable / ज़मानतीय, असंज्ञेय
+      (C)      Cognizable, Non-bailable / संज्ञेय, गैर-ज़मानतीय
+      (D)      Non-compoundable, Bailable / अशमनीय,
+               ज़मानतीय
+                                                          Ans. [C]
+
+77.   As per the Madhya Pradesh Lok Sewaon Ke
+      Pradan Ki Guarantee Adhiniyam, 2010 stipulated
+      time means / मध्य प्रदे ि िोक सेवाओं के प्रदान की गारंटी
+      अधिननयम, 2010 के अनुसार ननिायररत समय का अिय है
+      (A)  The maximum time to provide the service by
+           the designated officer / नाममत अमधकारी द्वारा सेवा
+           प्रदान करने के शलए अमधकतम समय
+      (B)  The minimum time to provide the service by
+           the designated officer / नाममत अमधकारी द्वारा सेवा
+           प्रदान करने के शलए न्द्यूनतम समय
+      (C)  Five months from the date of an application /
+           आवेदन की तारीख से पााँच महीने
+      (D)  Three months from the date of an application
+           / आवेदन की तारीख से तीन महीने
+                                                    Ans. [A]
+
+78.   The Juvenile Justice (Care and Protection of
+      Children) Act, 2015 settled few principles for
+      implementation of provisions of the Act. These
+      are / नकिोर न्याय (बािकों की दे खभाि एवं संरिण )
+      अधिननयम, 2015 ने इस अधिननयम के प्राविानों के कायायन्वयन
+      के लिए कुछ लसद्ान्तों को तय नकया है । ये हैं
+      (A)    Fundamental principle of equality and non-
+             discrimination / समानता एवं गैर-भेदभाव का मूल
+             शसद्ांत
+      (B)    Fundamental principle of financial help /
+             नवत्तीय सहायता का मूल शसद्ांत
+ Click to Buy MPADPO Live + Recorded course                       Page
+
+
+                                             www.LinkingLaws.com
+                                             Linking Laws Tansukh S
+                                             Get Subscription Now
+
+            (C)    Both of the above / उपयुषक्त दोनों
+            (D)    None of the above / उपयुषक्त में से कोई नहीं
+                                                              Ans. [A]
+
+      79.   Under the Juvenile Justice (Care and Protection
+            of Children) Act, 2015 who may establish and
+            maintain a 'children's home? / नकिोर न्याय (बािकों
+            की दे खभाि एवं संरिण ) अधिननयम, 2015 के अिीन बाि गृह
+            की स्िापना एवं रखरखाव, ननम्नलिखखत में से नकसके द्वारा नकया
+            जा सकता है ?
+            (A)    Gram Panchayat itself or through NGO / स्वयं
+                   ग्राम पंचायत या NGO के माध्यम से
+            (B)    Central Government itself / स्वयं केन्द्रीय सरकार
+                   द्वारा
+            (C)    State Government itself or through NGO / स्वयं
+                   राज्य सरकार या NGO के माध्यम से
+            (D)    All of the above / उपयुषक्त सभी
+                                                            Ans. [C]
+
+      80.   According to Section 2 (12) of the Juvenile Justice
+            (Care and Protection of Children) Act, 2015,
+            "Child" means one who / नकिोर न्याय (बािकों की
+            दे खभाि एवं संरिण) अधिननयम, 2015 की िारा 2 ( 12 ) के
+            अनुसार "बच्चे" से अक्षभप्राय है
+            (A)    has completed the age of 16 years. / जजसने 16
+                   वर्ष की आयु पूरी कर ली है ।
+            (B)    has not completed the age of 18 years. / जजसने
+                   अभी 18 वर्ष की आयु पूरी नहीं की है ।
+            (C)    is below the age of 18 years. / जो 18 वर्ष की आयु
+                   से कम है ।
+            (D)    is below the age of 16 years. / जो 16 वर्ष की आयु
+                   से कम है ।
+                                                          Ans. [B]
+
+      81.   Is the Juvenile Justice (Care and Protection of
+            Children) Act, 2015 applicable to inter-country
+            relative adoption?' / क्या नकिोर न्याय (बािकों की
+            दे खभाि एवं संरिण) अधिननयम, 2015, अन्तदे िीय नातेदार
+            दत्तक िहण पर िागू होता है ?
+            (A)    No / नहीं
+            (B)    Yes, according to the procedure given under
+                   Section 60 / हााँ, धारा 60 के अधीन प्रनिया के अनुसार
+            (C)    No, CARA guidelines apply on inter-country
+                   adoption / नहीं, अंतदे शीय दत्तक ग्रहि पर CARA ददशा-
+                   ननदे श लागू होते हैं
+            (D)    None of the above / उपयुषक्त में से कोई नहीं
+                                                                 Ans. [B]
+
+      82.   Which Police Officer is authorised to investigate
+            into the offences under the Prevention of
+            Corruption Act, 1988 ? / कौन-सा पुलिस अधिकारी,
+            भ्रष्टाचार ननवारण अधिननयम, 1988 के अिीन दं डनीय मामिों
+            (अपरािों) की जाुँच के लिए प्राधिकृत है ?
+
+
+e-10               Click Here to By Linking Publications
+
+
+Sir
+
+      (A)     Deputy Superintendent of Police / उप पुशलस
+              अधीक्षक
+      (B)     In the case of Delhi Special Police
+              Establishment, an Inspector of Police / ददल्ली
+              नवशेर् पुशलस स्थापन की दशा में, पुशलस ननरीक्षक
+      (C)     Both (A) and (B) /(A) और (B) दोनों
+      (D)     Only (A) / केवल (A)
+                                                             Ans. [C]
+
+83.   Which Section of the Prevention of Corruption
+      Act, 1988 defines criminal. misconduct by a
+      public servant?. / भ्रष्टाचार ननवारण अधिननयम, 1988 की
+      कौन-सी िारा िोक सेवक द्वारा आपराधिक अवचार को
+      पररभानर्त करती है ?
+      (A)    Section 7 / धारा 7
+      (B)    Section 14 / धारा 14
+      (C)    Section 13 / धारा 13
+      (D)    Section 15 / धारा 15
+                                                   Ans. [C]
+
+84.   Whoever convicted of an offence under the
+      Prevention of Corruption Act, 1988 (PCA, 1988)
+      subsequently commits an offence punishable
+      under this Act, shall be punishable under / जो कोई
+      जजसे भ्रष्टाचार ननवारण अधिननयम, 1988 (PCA, 1988) के
+      अिीन नकसी अपराि के लिए लसद्दोर् ठहराया गया है, उसके
+      पश्चात् भी इस अधिननयम के अिीन दं डनीय कोई अपराि करता
+      है, तो वह PCA, 1988 की ननम्नलिखखत िारा के अिीन दं डनीय
+      होगा
+      (A)      Section 18 / धारा 18
+      (B)      Section 14 / धारा 14
+      (C)      Section 11 / धारा 11
+      (D)      Section 15 / धारा 15
+                                                   Ans. [B]
+
+85.   Which of the following statement is true with
+      regard to communicating the grounds of
+      detention to a person detained under the
+      National Security Act, 1980? / राष्ट्रीय सुरिा अधिननयम,
+      1980 के अन्तगयत नहरासत में लिए गए व्यलक्त को ननरोि के आिार
+      के बारे में बताने के संबंि में ननम्नलिखखत में से कौन-सा किन सही
+      हैं ?
+      (A)      Detained person has to be informed as soon
+               as possible. / नहरासत में शलए गए व्यशक्त को शीघ्र सूमचत
+               नकया जाना चानहए ।
+      (B)      Detained person has to be informed
+               ordinarily not later than 5 days. / नहरासत में शलए
+               गए व्यशक्त को सामान्द्यतः 5 ददनों के भीतर सूमचत नकया जाना
+               चानहए ।
+      (C)      Detained person has to be informed in
+               exceptional circumstances, not later than 15
+               days. / नहरासत में शलए गए व्यशक्त को असाधारि
+               पररस्स्थनतयों में 15 ददनों के भीतर सूमचत करना होगा ।
+
+
+ Click to Buy MPADPO Live + Recorded course                            Page
+
+
+                                                www.LinkingLaws.com
+                                                Linking Laws Tansukh S
+                                                Get Subscription Now
+
+            (D)     Detained person has to be informed not later
+                    than 30 days. / नहरासत में शलए गए व्यशक्त को 30 ददनों
+                    के भीतर सूमचत करना होगा ।
+                                                               Ans. [*]
+
+      86.   Who constitutes the 'Special Court' under the
+            Scheduled Castes and Scheduled Tribes
+            (Prevention of Atrocities) Act, 1989 ? / अनुसूधचत
+            जानत और अनुसूधचत जनजानत (अत्याचार ननवारण) अधिननयम,
+            1989 के अन्तगयत "नविेर् न्यायािय' का गठन कौन करता है ?
+            (A)   Central Government / केन्द्रीय सरकार
+            (B)   Central Government in consultation with the
+                  Chief Justice of India · / भारत के मुख्य न्द्यायाधीश की
+                  परामशष से केन्द्रीय सरकार
+            (C)   State Government with the concurrence of
+                  the Chief Justice of High Court / उच्च न्द्यायालय के
+                  मुख्य न्द्यायाधीश की सहमनत से राज्य सरकार
+            (D)   State Government with the concurrence of
+                  the Governor / राज्यपाल की सहमनत से राज्य सरकार
+                                                                Ans. [C]
+
+      87.   A detention order is not invalid or in-operative
+            under the National Security Act, 1980, because /
+            राष्ट्रीय सुरिा अधिननयम, 1980 के अन्तगयत ननरोि आदे ि
+            अनवधिमान्य या अप्रवतयनिीि नहीं है, क्योंनक
+            (A)       The person is outside the limits of territorial
+                      jurisdiction of the appropriate government /
+                      व्यशक्त उपयुक्त सरकार के क्षेत्रीय अमधकार - क्षेत्र की सीमाओं
+                      से बाहर है
+            (B)       The person is already under detention
+                      outside the limits of territorial jurisdiction of
+                      appropriate government / व्यशक्त उपयुक्त सरकार के
+                      क्षेत्रीय अमधकार क्षेत्र की सीमाओं के बाहरं पहले से नज़रबंद है
+            (C)       Both of the above / उपयुषक्त दोनों
+            (D)       None of the above / उपयुषक्त में से कोई नहीं .
+                                                                          Ans. [C]
+
+      88.   Under Pre-conception and Pre-Natal Diagnostic
+            Techniques (Prohibition of Sex Selection) Act,
+            1994, which court shall try any offence
+            punishable under this Act? / गभयिारणं-पूवय और प्रसव-
+            पूवय ननदान-तकनीक (सििंग चयन प्रनतर्ेि) अधिननयम, 1994 के
+            अन्तगयत.. कौन-सा न्यायािय इस अधिननयम के अिीन दं डनीय
+            नकसी अपराि का नवचारण कर सकता है ?
+            (A)     The Metropolitan Magistrate or a Judicial
+                    Magistrate of First Class / मेिोपोशलटन मजजस्िे ट या
+                    प्रथम श्रेिी के न्द्यानयक मजजस्िे ट
+            (B)     High Court / उच्च न्द्यायालय
+            (C)     Chief Judicial Magistrate / मुख्य न्द्यानयक मजजस्िे ट
+            (D)     Sessions Court / सत्र न्द्यायालय
+                                                                Ans. [A]
+
+      89.   The Advisory Board constituted under the
+            National Security Act, 1980 is to be headed as
+e-11                 Click Here to By Linking Publications
+
+
+Sir
+
+      Chairman by / राष्ट्रीय सुरिा अधिननयम, 1980 के अन्तगयत
+      गदठत सिाहकार बोडय की अध्यिता नकसके द्वारा की जाती है ?-
+      (A)   A Judge of the Supreme Court / सवोच्च न्द्यायालय
+            के न्द्यायाधीश द्वारा
+      (B)   Chief Justice of a High Court / नकसी उच्च न्द्यायालय
+            के मुख्य न्द्यायाधीशं द्वारा
+      (C)   A Judge of a High Court / नकसी उच्च न्द्यायालय के
+            न्द्यायाधीश द्वारा
+      (D)   A 'retired Judge of the Supreme Court / सवोच्च
+            न्द्यायालय के नकसी सेवाननवृत्त न्द्यायाधीश द्वारा
+                                                              Ans. [C]
+
+90.   Under PCPNDT Act, 1994, Section, 21, with whom
+      may the appeal be preferred against the order of
+      the State Appropriate Authority by the Genetic
+      Counselling centre, laboratory or clinic? /
+      आनुवंलिकी काउन्ससििंग सेन्टर, प्रयोगिािा अिवा परामिय केन्र
+      (स्क्िंननक), राज्य के समुधचत प्राधिकारी के नवरुद्, पी सी पी एन
+      डी टी अधिननयम, 1994 की िारा 21 के अन्तगयत, नकसे अपीि
+      कर सकते हैं ?
+      (A)      State Government / राज्य सरकार
+      (B)      Central Government / केन्द्रीय सरकार
+      (C)      State Supervisory Board / राज्य पयषवेक्षि बोिष
+      (D)      Central Supervisory Board / केन्द्रीय पयषवेक्षि बोिष
+                                                           Ans. [A]
+
+91.   Offences under the Maintenance and Welfare of
+      Parents and Senior Citizens Act, 2007 are / माता-
+      नपतां और वररष्ठ नागररकों का भरण-पोर्ण तिा कल्याण
+      अधिननयम, 2007 के अन्तगयत अपराि है
+      (A)   Non-cognizable and Bailable / गैर-संज्ञेय और
+            ज़मानतीय
+      (B)   Cognizable and Non-bailable / संज्ञेय और गैर-
+            जमानतीय
+      (C)   Cognizable and Bailable / संज्ञेय और ज़मानतीय
+      (D)   Non-cognizable and Non-bailable / गैर-संज्ञेय
+            और गैर-ज़मानतीय
+                                                    Ans. [C]
+
+92.   Which one of the following is not a Court under
+      the Indian Evidence Act, 1872 ? / ननम्नलिखखत में से
+      कौन-सा भारतीय साक्ष्य अधिननयम, 1872 के अन्तगयत न्यायािय
+      नहीं है ?
+      (A)      Judge / जज
+      (B)      Magistrate / मजजस्िे ट
+      (C)      Any person legally authorised to take
+               evidence / साक्ष्य लेने के शलए कानूनी रूप से अमधकृत कोई
+               भी व्यशक्त
+      (D)      Arbitrator / मध्यस्थ
+                                                             Ans. [D]
+
+93.   Entries made under birth and death register is a
+      relevant fact under which Section of the Indian
+      Evidence Act, 1872 ? / भारतीय 'साक्ष्य अधिननयम, 1872
+ Click to Buy MPADPO Live + Recorded course                          Page
+
+
+                                               www.LinkingLaws.com
+                                               Linking Laws Tansukh S
+                                               Get Subscription Now
+
+            की नकस िारा के अन्तगयत जन्म और मृत्यु रजजस्टर में की गई
+            प्रनवनष्टयाुँ सुसंगत तथ्य हैं ?
+            (A)       Section 33 / धारा 33
+            (B)       Section 35. / धारा 35
+            (C)       Section 39 / धारा 39
+            (D)       Section 46 / धारा 46
+                                                          Ans. [B]
+
+      94.   The maximum maintenance allowance under
+            the Maintenance and Welfare of Parents and
+            Senior Citizens Act, 2007 / माता-नपता और वररष्ठ
+            नागररकों का भरण-पोर्ण तिा कल्याण अधिननयम, 2007 के
+            अन्तगयत अधिकतम भरण-पोर्ण भत्ता
+            (A)    Shall not exceed Five thousand rupees per
+                   month / पााँच हजार रपए प्रनत माह से अमधक नहीं होगा
+            (B)    Shall not exceed Seven thousand rupees per
+                   month / सात हजार रपए प्रनत माह से अमधक नहीं होगा.
+            (C)    Shall not exceed Ten thousand rupees per
+                   month / दस हजार रपए प्रनत माह से अमधक नहीं होगा
+            (D)    Shall not exceed Twelve thousand rupees per
+                   month / बारह हजार रपए प्रनत माह से अमधक नहीं होगा
+                                                             Ans. [C]
+
+      95.   Offence of drunk driving is caused when alcohol
+            in blood exceeds / निे में गाडी चिाने से अपराि तब होता
+            है जब रक्त में ऐल्कोहॉि अनुमेय ननम्न सीमा से अधिक हो जाता
+            है :
+            (A)    10 ml per 100 ml /10 ममली प्रनत 100 ममली
+            (B)    10 mg per 100 ml. /10 ममशलग्राम प्रनत 100 ममली
+            (C)    30 ml per 100 ml · /30 ममली प्रनत 100 ममली
+            (D)    30 mg per 100 ml /30 ममशलग्राम प्रनत 100 ममली
+                                                             Ans. [D]
+
+      96.   The Maintenance Tribunal constituted under
+            Section 7 under the Maintenance and Welfare of
+            Parents and Senior Citizens Act, 2007, shall be
+            presided over by an officer ------------- / माता-नपता
+            और वररष्ठ नागररकों का भरण-पोर्ण तिा कल्याण अधिननयम,
+            2007 के अन्तगयत गदठत भरण-पोर्ण अधिकरण ( िारा 7) की
+            अध्यिता ------------ एक अधिकारी द्वारा की जाएगी।
+            (A)   Not below the rank of Sub-Divisional Officer
+                  of a State / नकसी राज्य के उप-मंिल अमधकारी के पद से
+                  नीचे नहीं
+            (B)   Not below the rank of District Magistrate of a
+                  State. / नकसी राज्य के जजला मजजस्िे ट के पंद से नीचे नहीं
+            (C)   Not below the rank of District Judge of a State
+                  / नकसी राज्य के जजला न्द्यायालय के न्द्यायाधीश के पद से नीचे
+                  नहीं
+            (D)   Not below the rank of Civil Judge Senior
+                  Division of a State / नकसी राज्य के शसनवल जज
+                  सीननयर मिनवजन के पद से नीचे नहीं
+                                                                    Ans. [A]
+
+
+
+e-12                Click Here to By Linking Publications
+
+
+Sir
+
+97.    No person shall be granted a learner's licence to
+       drive a transport vehicle unless he has held a
+       driving licence to drive a light motor vehicle for
+       at least ---------------. / नकसी भी व्यलक्त को पररवहन वाहन
+       चिाने के लिए तब तक िनयर िाइसेंस नहीं ददया जाएगा जब तक
+       नक उसके पास कम-से-कम ----------- के लिए हल्के मोटर वाहन
+       चिाने का ड्राइगविंग िाइसेंस न हो ।
+       (A)    Six months / छः महीने
+       (B)    Eighteen months / अठारह महीने
+       (C)    Two years / दो वर्ष
+       (D)    One year / एक वर्ष
+                                                         Ans. [D]
+
+98.    Necessity for conductor's licence is required for
+       which type of motor vehicle. under Section 29 of
+       the Motor Vehicles Act, 1988 ? / मोटर वाहन
+       अधिननयम, 1988 की िारा 29 के अन्तगयत नकस प्रकार के मोटर
+       वाहन के लिए कंडक्टर के िाइसेंस की आवश्यकता होती है ?
+       (A)    Invalid Carriage / अशक्त गाड़ी
+       (B)    Stage Carriage / मंजज़ली गाड़ी
+       (C)    Maxicab / बड़ी टै क्सी..
+       (D)    Omnibus / बस
+                                                    Ans. [B]
+
+99.    Which one of the following punishment is not
+       prescribed under Section 53 of the Indian Penal
+       Code, 1860 ? / भारतीय दण्ड संनहता, 1860 की िारा 53 के
+       अन्तगयत ननम्नलिखखत में से कौन-सी सजा ननिायररत नहीं है ?
+       (A)    Death / मृत्यु
+       (B)    Imprisonment for Life / आजीवन कारावास
+       (C)    Forfeiture of Property / सम्पशत्त की ज़ब्ती
+       (D)    Branding. / ननशान दागना
+                                                          Ans. [D]
+
+100.   The Probation of Offenders Act, 1958 is
+       registered in the Statute Book as /'अपरािी पररवीिा
+       अधिननयम, 1958 को स्टे ट्यूट बुक में इस प्रकार दजय नकया गया है
+       ?
+       (A)   Act No. 10 of 1958 /1958 की अमधननयम संख्या 10
+       (B)   Act No. 15 of 1958 /1958 की अमधननयम संख्या 15.
+       (C)   Act No. 20 of 1958 /1958 की अमधननयम संख्या 20
+       (D)   Act No. 21 of 1958 /1958 की अमधननयम संख्या 21
+                                                           Ans. [C]
+
+101.   According to. Section 7 of the Probation of
+       Offenders Act, 1958, the report of a probation
+       officer referred in sub-section (2) of Section 4 or
+       sub-section (2) of Section 6 shall be treated as /
+       अपरािी पररवीिा अधिननयम, 1958 की िारा 7 के अनुसार, िारा
+       4 की उपिारा (2) या िारा 6 की उपिारा (2) में संदर्भिंत पररवीिा
+       अधिकारी की ररपोटय को नकस प्रकार माना जाएगा ?
+       (A)    Confidential / गोपनीय
+       (B)    Non-Confidential / गैर-गोपनीय
+       (C)    Optional / वैकस्ल्पक
+ Click to Buy MPADPO Live + Recorded course                        Page
+
+
+                                              www.LinkingLaws.com
+                                              Linking Laws Tansukh S
+                                              Get Subscription Now
+
+             (D)    Optional but not Confidential / वैकस्ल्पक लेनकन
+                    गैर-गोपनीय
+                                                           Ans. [A]
+
+      102.   The word "Person" includes any Company or
+             Association or body of persons, whether
+             incorporated or not is defined under which
+             Section of the Indian Penal Code, 1860 ? / िब्द "
+             व्यलक्त " में कोई भी कम्पनी या एसोलसएिन या व्यलक्तयों का
+             ननकाय िाधमि है, चाहे वह ननगधमत हो या नहीं, भारतीय दण्ड
+             संनहता, 1860 की नकस िारा के अन्तगयत पररभानर्त नकया गया है
+             ?
+             (A)      Section 11 / धारा 11
+             (B)      Section 12 / धारा 12
+             (C)      Section 13 / धारा 13
+             (D)      Section 14 / धारा 14
+                                                             Ans. [A]
+
+      103.   Articles 5, 6, 7, 8 and 9 of the Indian Constitution
+             came into force on / भारतीय संनविान के अनुच्छे द 5, 6,
+             7, 8 और 9 कब से िागू हए ?
+             (A)   4th November, 1948 /4 नवम्बर, 1948
+             (B)   5th November, 1948 /5 नवम्बर, 1948
+             (C)   26th November, 1949 /26 नवम्बर, 1949
+             (D)   26th January, 1950 /26 जनवरी, 1950
+                                                         Ans. [C]
+
+      104.   The Indian Penal Code was drafted by / भारतीय
+             दण्ड संनहता का ड्राफ्ट नकसके द्वारा तैयार नकया गया िा ?
+             (A)     Lord William Bentinck / लॉिष नवशलयम बैंटटिंक
+             (B)     Thomas Babington Macaulay / थॉमस बबबिंगटन
+                     मैकाले
+             (C)     Louis Mountbatten / लुईस माउंटबेटन
+             (D)     George Nathaniel Curzon / जॉजष नथाननएल कज़षन
+                                                                 Ans. [B]
+
+      105.   The Constitutional (105th Amendment) Act, 2021
+             came into force on / संनविान ( 105वाुँ संिोिन)
+             अधिननयम, 2021 कब से िागू हआ ?
+             (A)  10th September, 2021 /10 शसतम्बर, 2021 से
+             (B)  13th September, 2021 /13 शसतम्बर, 2021 से
+             (C)  15th September, 2021 /15 शसतम्बर, 2021 से
+             (D)  18th September, 2021 /18 शसतम्बर, 2021 से
+                                                       Ans. [C]
+
+      106.   The Constitutional (86th Amendment) Act was
+             passed.in / संनविान ( 86वाुँ संिोिन) अधिननयम कब पाररत
+             नकया गया िा ?
+             (A)   2000
+             (B)   2002
+             (C)   2009
+             (D)   2010
+                                                          Ans. [B]
+
+
+e-13                Click Here to By Linking Publications
+
+
+Sir
+
+107.   According to Article 120 of the Indian
+       Constitution, the business in Parliament shall be
+       transacted in which language?· / भारतीय संनविान के
+       अनुच्छे द 120 के अनुसार, संसद में कायय नकस भार्ा में नकया
+       जाएगा ?
+       (A)      In Hindi only / केवल नहन्द्दी में
+       (B)      In English only / केवल अंग्रेज़ी में
+       (C)      Both in Hindi and in English / नहन्द्दी और अंग्रेज़ी
+                दोनों में
+       (D)      In Hindi or in English / नहन्द्दी में या अंग्रेज़ी में
+                                                                  Ans. [D]
+
+108.   A person who has been granted a license to issue
+       an Electronic Signature Certificate is known as -
+       ------------- / एक व्यलक्त जजसे इिेक्रॉननक हस्तािर प्रमाण-पत्र
+       जारी करने की अनुज्ञन्प्त दी गई है उसे ------------- रूप में जाना
+       जाता है ।
+       (A)     Controller / ननयंत्रक
+       (B)     Commissioner / आयुक्त
+       (C)     Central Government / केन्द्रीय सरकार
+       (D)     Certifying Authority / प्रमािकताष प्रामधकारी
+                                                             Ans. [D]
+
+109.   As per the Information Technology Act, 2000, any
+       person who fails to furnish any document,
+       return or report can be penalized up to Rupees -
+       ----------- / सूचना प्रौद्योनगकी अधिननयम, 2000 के अनुसार,
+       कोई भी व्यलक्त जो कोई दस्तावेज, ररटनय या ररपोटय प्रस्तुत करने में
+       नवफि रहता है, उस पर -------- जुमायना िगाया जा सकता है ।
+       (A)     1,50,000
+       (B)     25,000
+       (C)     50,000
+       (D)     5,000 per day /5,000 प्रनतददन
+                                                             Ans. [A]
+
+110.   Under the Information Technology Act, 2000,
+       provision for punishment for publishing or
+       transmitting of material depicting children in
+       sexually explicit acts in electronic form is
+       provided in --------- / सूचना प्रौद्योनगकी अधिननयम, 2000
+       के अन्तगयत इिेक्रॉननक रूप में स्पष्ट यौन कृत्यों में बच्चों को
+       धचनत्रत करने वािी सामिी को प्रकालित करने या संचाररत करने
+       के लिए --------------- में दण्ड का प्राविान है ।
+       (A)     Section 66 / धारा 66
+       (B)     Section 67 A / धारा 67 A
+       (C)     Section 67 B / धारा 67 B
+       (D)     Section 68 / धारा 68
+                                                            Ans. [C]
+
+111.   Which Section of the Explosives Act, 1884 gives
+       power for the Central Government to prohibit
+       the manufacture of specially dangerous
+       explosives? / नवस्फोटक अधिननयम, 1884 की कौन-सी िारा
+
+
+ Click to Buy MPADPO Live + Recorded course                              Page
+
+
+                                                  www.LinkingLaws.com
+                                                  Linking Laws Tansukh S
+                                                  Get Subscription Now
+
+             केन्र सरकार को नविेर् रूप से ख़तरनाक नवस्फोटकों के ननमायण
+             पर रोक िगाने की िलक्त दे ती है?
+             (A)     Section 5. / धारा 5
+             (B)     Section 6 / धारा 6
+             (C)     Section 8 / धारा 8
+             (D)     Section 9 / धारा 9
+                                                             Ans. [B]
+
+      112.   Under the Explosives Act, 1884, who has the
+             power to make rules as to licensing of the
+             possession and sale of explosives? / नवस्फोटक
+             अधिननयम, 1884 के अन्तगयत, नवस्फोटकों के कब्जे और नबक्री के
+             अनुज्ञापन के सम्बन्ि में ननयम बनाने की िलक्त नकसके पास है ?
+             (A)     Ministry of Defence / रक्षा मंत्रालय
+             (B)     Chief Minister / मुख्यमंत्री
+             (C)     Central Government / केन्द्रीय सरकार
+             (D)     District Magistrate / जजला मजजस्िे ट
+                                                                Ans. [C]
+
+      113.   What is the punishment for manufacture,
+             import or export of any explosive in
+             contravention of rules made under Section 5 of
+             the Explosives Act, 1884 ? / नवस्फोटक अधिननयम, 1884
+             की िारा 5 के अन्तगयत बनाए गए ननयमों के उल्िंघन में नकसी भी
+             नवस्फोटक के ननमायण, आयात या ननयायत के लिए क्या सजा है ?
+             (A)    Fine of rupees ten thousand / दस हजार रपए
+                    जुमाषना
+             (B)    Two years imprisonment, or three thousand
+                    rupees fine, or both / दो वर्ष का कारावास, या तीन
+                    हजार रपए जुमाषना, या दोनों
+             (C)    Ten years imprisonment, or ten thousand
+                    rupees fine, or both / दस वर्ष का कारावास, या दस
+                    हजार रपए जुमाषना, या दोनों
+             (D)    Three years imprisonment, or five thousand
+                    rupees fine, or both / तीन वर्ष का कारावास, या पााँच
+                    हजार रपए जुमाषना, या दोनों
+                                                             Ans. [D]
+
+      114.   As per the Wild Life (Protection) Act, 1972, who is
+             the Chairperson of the Steering Committee? /
+             वन्य जीव (संरिण) अधिननयम, 1972 के अन्तगयत गदठत संचािन
+             सधमनत का अध्यि कौन है ?
+             (A)    Chief Minister / मुख्यमंत्री
+             (B)    The Minister-in-Charge of Wild Life / वन्द्य जीव
+                    प्रभारी मंत्री
+             (C)    Prime Minister / प्रधानमंत्री
+             (D)    Governor / राज्यपाल
+                                                          Ans. [A]
+
+      115.   The Right to Information Act, 2005 is enacted to
+             achieve which object? / सूचना का अधिकार अधिननयम,
+             2005 नकस उद्दे श्य की प्रान्प्त के लिए अधिननयधमत नकया गया है
+             ?
+
+
+e-14                Click Here to By Linking Publications
+
+
+Sir
+
+       (A)    To promote transparency and accountability
+              in the working of every public authority /
+              प्रत्येक लोक प्रामधकारी के कायषकरि में पारदर्शिंता और
+              उत्तरदानयत्व के संवधषन के शलए
+       (B)    For the constitution of a Central Information
+              Commission and a State Information
+              Commission / केन्द्रीय सूचना आयोग एवं राज्य सूचना
+              आयोग का गठन करने के शलए
+       (C)    For both (A) and (B) /(A) और (B) दोनों के शलए
+       (D)    None of the above / उपयुषक्त में से कोई नहीं
+                                                          Ans. [C]
+
+116.   Under Section 7 of the Right to Information Act,
+       2005, if information sought concerns the life or
+       liberty of a person, the same shall be provided
+       within how much time of the receipt of the
+       request? / सूचना का अधिकार अधिननयम, 2005 की िारा 7
+       के अन्तगयत, यदद माुँगी गई जानकारी का संबंि नकसी व्यलक्त के
+       जीवन या स्वतंत्रता से है, तो वह सूचना, अनुरोि प्राप्त होने के
+       नकतने समय के भीतर उपिब्ि कराई जाएगी ?
+       (A)    45 days /45 ददन
+       (B)    30 days /30 ददन
+       (C)    48 hours /48 घण्टे
+       (D)    45 hours /45 घण्टे
+                                                          Ans. [C]
+
+117.   Which Section of the Indecent Representation of
+       Women (Prohibition) Act, 1986, provides that the
+       provisions of the Code of Criminal Procedure,
+       1973 shall be applicable to any search and
+       seizure? / स्त्री अलिष्ट रूपण (प्रनतर्ेि) अधिननयम, 1986 की
+       नकस िारा में प्राविान है नक दण्ड प्रनक्रया संनहता, 1973 के
+       प्राविान नकसी भी तिािी और जब्ती पर िागू होंगे ?
+       (A)     Section 5 (1) / धारा 5 (1)
+       (B)     Section 5 (2) / धारा 5 (2)
+       (C)     Section 5 (3) / धारा 5 (3)
+       (D)     None of the above / उपयुषक्त में से कोई नहीं
+                                                          Ans. [B]
+
+118.   Under Section 8 of the Indecent Representation
+       of Women (Prohibition) Act, 1986, the offence is
+       --------- / स्त्री अलिष्ट रूपण (प्रनतर्ेि) अधिननयम, 1986 की
+       िारा 8 के अन्तगयत -------------- अपराि है |
+       (A)     Cognizable and Bailable / संज्ञेय और ज़मानतीय
+       (B)     Cognizable and Non-bailable / संज्ञेय और गैर-
+               जमानतीय
+       (C)     Non-cognizable and Bailable / असंज्ञेय और
+               ज़मानतीय
+       (D)     Non-cognizable and Non-bailable / असंज्ञेय और
+               गैर-जमानतीय
+                                                          Ans. [A]
+
+119.   The meaning of 'Authorised Officer' under the
+       Indecent   Representation      of     Women
+ Click to Buy MPADPO Live + Recorded course                        Page
+
+
+                                              www.LinkingLaws.com
+                                              Linking Laws Tansukh S
+                                              Get Subscription Now
+
+             (Prohibition) Act, 1986 is ------------ / स्त्री अलिष्ट रूपण
+             (प्रनतर्ेि) अधिननयम, 1986 के अन्तगयत ‘अधिकृत अधिकारी'
+             का अिय है ------------ |
+             (A)       Police Officer / पुशलस अमधकारी
+             (B)       District Magistrate / जजला मजजस्िे ट
+             (C)       Any Gazetted Officer authorised by the
+                       Central Government / केन्द्रीय सरकार द्वारा अमधकृत
+                       कोई राजपनत्रत अमधकारी
+             (D)       Any Gazetted Officer authorised by the State
+                       Government / राज्य सरकार द्वारा अमधकृत कोई
+                       राजपनत्रत अमधकारी
+                                                                Ans. [D]
+
+      120.   In which Section of the Dowry Prohibition Act,
+             1961 is the penalty for taking or' giving of dowry
+             provided? / दहेज प्रनतर्ेि अधिननयम, 1961 की कौन-सी
+             िारा में दहेज िेने या दहेज दे ने पर दण्ड का प्राविान है ?
+             (A)      Section 5 / धारा 5
+             (B)      Section 3 / धारा 3
+             (C)      Section 5 and Section 6 / धारा 5 और धारा 6
+             (D)      Section 4 and Section 9 / धारा 4 और धारा 9
+                                                                    Ans. [B]
+
+      121.   The Madhya Pradesh Excise Act, 1915 prohibits
+             the employment of male persons under the age
+             of ---------- years. / मध्य प्रदे ि आबकारी अधिननयम, 1915
+             --------------- वर्य से कम आयु के पुरुर्ों के रोजगार पर रोक
+             िगाता है ।
+             (A)     21
+             (B)     18
+             (C)     24
+             (D)     16
+                                                                Ans. [A]
+
+      122.   The Madhya Pradesh Rajya Suraksha Adhiniyam,
+             1990 gives the power to the -------- to impose
+             restrictions for maintenance of public order. /
+             मध्य प्रदे ि राज्य सुरिा अधिननयम, 1990 सावयजननक व्यवस्िा
+             के रखरखाव के लिए प्रनतबंि िगाने के लिए ------------------ को
+             िलक्त दे ता है ।
+             (A)      Judge of the High Court / उच्च न्द्यायालय के
+                      न्द्यायाधीश
+             (B)      District Magistrate / जजला मजजस्िे ट
+             (C)      Block Development Officer / प्रखंि नवकास
+                      अमधकारी
+             (D)      Chief Minister / मुख्यमंत्री
+                                                               Ans. [B]
+
+      123.   A restriction order passed under Section 3 (1) of
+             the Madhya Pradesh Rajya Suraksha Adhiniyam,
+             1990 shall not exceed ----------------- from the date
+             of order. / मध्य प्रदे ि राज्य सुरिा अधिननयम, 1990 की िारा
+             3 (1) के अन्तगयत पाररत एक प्रनतबंि आदे ि, आदे ि की तारीख
+             ---------- से तक िागू रहेगा ।
+e-15                Click Here to By Linking Publications
+
+
+Sir
+
+       (A)     3 years /3 वर्ष.
+       (B)     2 years /2 वर्ष
+       (C)     1 year /1 वर्ष
+       (D)     6 months /6 माह
+                                                               Ans. [C]
+
+124.   As per the Madhya Pradesh Excise Act, 1915,
+       "tari" means fermented or unfermented juice
+       drawn from any kind of ---------- tree. / मध्य प्रदे ि
+       आबकारी अधिननयम, 1915 के अनुसार " ताडी" का अिय नकसी
+       भी प्रकार के ----------- के वृि से खींचा गया रस, चाहे वह
+       नकस्ण्वत हो या अनकस्ण्वत ।
+       (A)     Dhatura / धतुरा
+       (B)     Neem / नीम
+       (C)     Coconut / नाररयल
+       (D)     Palm / पाम
+                                                      Ans. [D]
+
+125.   Which Section of the Food Safety and Standards
+       Act, 2006 mentions the functions of a Chief
+       Executive Officer ? / खाद्य सुरिा और मानक अधिननयम,
+       2006 की कौन-सी िारा में मुख्य काययपािक अधिकारी के कृत्यों
+       का नववरण ददया है ?
+       (A)   Section 8 / धारा 8
+       (B)   Section 11 / धारा 11
+       (C)   Section 17 / धारा 17
+       (D)   Section 10 / धारा 10
+                                                    Ans. [D]
+
+126.   Food Safety and Standards Authority of India is
+       composed of / भारतीय खाद्य सुरिा और मानक प्राधिकरण
+       (A)  One Chairperson and twenty-two members /
+            एक अध्यक्ष और बाईस सदस्यों से ममलकर बनेगा
+       (B)  One Chairperson, one Vice Chairperson and
+            twenty-two members / एक अध्यक्ष, एक उपाध्यक्ष
+            और बाईस सदस्यों से ममलकर बनेगां
+       (C)  One Chairperson and twenty-two members
+            out of which one-third shall be women / एक
+            अध्यक्ष और बाईस सदस्य, जजनमें एक-नतहाई स्त्स्त्रयााँ होंगी, से
+            ममलकर बनेगा
+       (D)  None of the above / उपयुषक्त में से कोई नहीं
+                                                            Ans. [C]
+
+127.   Food safety audit' means /'खाद्य सुरिा िेखापरीिा' से
+       अक्षभप्राय है
+       (A)      Adoption of good manufacturing practices /
+                अच्छी नवननमाषि प्रथाओं को अपनाना
+       (B)      Examination of food safety measures
+                adopted by manufacturing units / नवननमाषि
+                इकाइयों द्वारा अपनाए गए खाद्य सुरक्षा ,उपायों की जााँच
+       (C)      Measuring the value and import of food /
+                भोजन के मूल्य और आयात को मापना
+       (D)      All of the above / उपयुषक्त सभी
+                                                                Ans. [B]
+ Click to Buy MPADPO Live + Recorded course                              Page
+
+
+                                                  www.LinkingLaws.com
+                                                  Linking Laws Tansukh S
+                                                  Get Subscription Now
+
+      128.   Designated Court for the purpose of the Banning
+             of Unregulated Deposit Schemes Act, 2019 is
+             constituted by / अनवननयधमत ननिेप स्कीम पाबंदी
+             अधिननयम, 2019 के प्रयोजनों के लिए अक्षभनहत न्यायािय का
+             गठन ननम्नं में से नकसके द्वारा नकया जाता है ?
+             (A)   Central Government / केन्द्रीय सरकार द्वारा
+             (B)   Central Government with the concurrence of
+                   the Chief Justice of India / भारत के मुख्य न्द्यायाधीश
+                   की सहमनत से केन्द्रीय सरकार के द्वारां
+             (C)   Appropriate             government      with       the
+                   concurrence of the Chief Justice of the
+                   concerned High Court / संबंमधत उच्च न्द्यायालय के
+                   मुख्य न्द्यायाधीश की सहमनत से समुमचत सरकार द्वारा
+             (D)   Governor of the concerned State / संबंमधत राज्य
+                   के राज्यपाल द्वारा
+                                                                 Ans. [C]
+
+      129.   The Supreme Court has the power to transfer a
+             case under the Banning of Unregulated Deposit
+             Schemes Act, 2019 from one designated court to
+             another designated court on an application filed
+             by / उच्चतम न्यायािय के पास अनवननयधमत ननिेप स्कीम
+             पाबंदी अधिननयम, 2019 के अन्तगयत नकसी मामिे को एक
+             अक्षभनहत न्यायािय से दूसरे अक्षभनहत न्यायािय को अंतररत
+             नकसके द्वारा आवेदन करने पर नकया जाता है ?
+             (A)    Competent Authority / सक्षम प्रामधकारी
+             (B)    Any Interested Party / कोई नहतबद् पक्षकार
+             (C)    Both of the above / उपयुषक्त दोनों
+             (D)    None of the above / उपयुषक्त में से कोई नहीं
+                                                                Ans. [C]
+
+      130.   A "Deposit taker" under the Banning of
+             Unregulated Deposit Schemes Act, 2019 does not
+             mean / अनवननयधमत ननिेप स्कीम पाबंदी अधिननयम, 2019
+             के अन्तगयत "ननिेप िेने वािे" का अिय ननम्न नहीं है
+             (A)    A Proprietorship Concern / कोई एकल स्वाममत्व फमष
+             (B)    An Association of Persons / व्यशक्तयों का एक संघ
+             (C)    A Banking Company / बैंबकिंग कम्पनी
+             (D)     A Cooperative Society / सहकारी सोसाइटी
+                                                               Ans. [C]
+
+      131.   A victim under the Scheduled Castes and
+             Scheduled Tribes (Prevention of Atrocities) Act,
+             1989 is not entitled for / अनुसूधचत जानत और अनुसूधचत
+             जनजानत (अत्याचार ननवारण) अधिननयम, 1989 के अन्तगयत
+             पीधडत व्यलक्त ननम्न में से नकसके लिए हक़दार नहीं है ?
+             (A)    A right to get travelling and maintenance
+                    expenses during investigation, inquiry and
+                    trial / अन्द्वेर्ि, जााँच और नवचारि के दौरान यात्रा तथा
+                    भरि-पोर्ि व्यय का अमधकार
+             (B)    A right to be treated with fairness, respect
+                    and dignity / ननष्पक्षता, सम्मान और गररमा के साथ
+                    व्यवहार पाने का अमधकार
+e-16                Click Here to By Linking Publications
+
+
+Sir
+
+       (C)    A right to be heard separately / अलग से सुनवाई
+              का अमधकार
+       (D)    A right to reasonable, accurate and timely
+              notice of court proceedings / न्द्यायालय की
+              कायषवाही की युशक्तयुक्त, यथाथष और समय पर सूचना पाने का
+              अमधकार
+                                                          Ans. [C]
+
+132.   The Scheduled Castes and Scheduled Tribes
+       (Prevention of Atrocities) Act, 1989 is related to
+       which of the following Article of the
+       Constitution?: / संनविान के ननम्नलिखखत में से नकस
+       अनुच्छे द से अनुसूधचत जानत एवं अनुसूधचत जनजानत (अत्याचार
+       ननवारण) अधिननयम, 1989 संबंधित है ?
+       (A)      Article 15 / अनुच्छे द 15
+       (B)      Article 17 / अनुच्छे द 17
+       (C)      Article 18 / अनुच्छे द 18
+       (D)      Article 23 / अनुच्छे द 23
+                                                      Ans. [B]
+
+133.   Under which Section of the Scheduled Castes
+       and Scheduled Tribes (Prevention of Atrocities)
+       Act, 1989 is the anticipatory bail prohibited? /
+       अनुसूधचत जानत और अनुसूधचत जनजानत (अत्याचार ननवारण)
+       अधिननयम, 1989 की नकस िारा के अन्तगयत अनिम जमानत
+       प्रनतबंधित है ?
+       (A)      Section 17 / धारा 17
+       (B)      Section 18 / धारा 18
+       (C)      Section 19 / धारा 19
+       (D)      Section 20 / धारा 20
+                                                 Ans. [B]
+
+134.   With whose concurrence shall the Judges of the
+       Special Court, established under the NDPS Act,
+       1985 be appointed by the Government? / नकसकी
+       सहमनत से एन डी पी एस अधिननयम, 1985 के अन्तगयत, नविेर्
+       न्यायाियों के न्यायािीि सरकार द्वारा ननयुक्त नकए जाएुँगे ?
+       (A)    District Judge / जजला न्द्यायाधीश
+       (B)    Chief Justice of High Court / उच्च न्द्यायालय के मुख्य
+              न्द्यायाधीश
+       (C)    Chief Justice of High Court and two other
+              seniormost Justices / उच्च न्द्यायालय के मुख्य
+              न्द्यायाधीश तथा दो अन्द्य वररष्ठ न्द्यायाधीश
+       (D)    None of the above / उपयुषक्त में से कोई नहीं
+                                                           Ans. [B]
+
+135.   Under which condition shall Pre-natal diagnostic
+       techniques be conducted under the Pre-
+       conception and Pre-natal Diagnostic Techniques
+       (Prohibition of Sex Selection) Act, 1994 ? / नकन
+       पररस्स्िनतयों में प्रसव पूवय ननदान तकनीकों का संचािन
+       गभयिारण-पूवय और प्रसव पूवय ननदान-तकनीक (सििंग चयन
+       प्रनतर्ेि) अधिननयम, 1994 के अन्तगयत नकया जा सकता है ?
+
+
+ Click to Buy MPADPO Live + Recorded course                        Page
+
+
+                                              www.LinkingLaws.com
+                                              Linking Laws Tansukh S
+                                              Get Subscription Now
+
+             (A)    If the age of pregnant woman is above 18
+                    years of age / यदद गभषवती मनहला की आयु 18 वर्ष से
+                    ज़्यादा है।
+             (B)    If the pregnant woman has undergone two
+                    or more spontaneous abortions or foetal loss
+                    / यदद गभषवती मनहला को दो या दो से अमधक स्वतः गभषपात
+                    हुए हैं या भ्रूि हानन हुई है
+             (C)    If there is no family history of mental
+                    retardation / यदद पररवार में मानशसक मंदता का कोई
+                    पररवार वृत्त नहीं है
+             (D)    Both (A) and (B) /(A) और (B) दोनों
+                                                              Ans. [B]
+
+      136.   Out of the below-mentioned, for what purpose
+             shall the National Fund be applied by the Central
+             Government to meet the expenditure incurred
+             in connection with the measures taken for,
+             under Section 7 A of the NDPS Act, 1985? / स्वापक
+             और्धि और मनःप्रभावी पदािय ( एन डी पी एस ) अधिननयम,
+             1985 की िारा 7 क के अन्तगयत राष्ट्रीय ननधि का उपयोजन केन्रीय
+             सरकार द्वारा ननम्नलिखखत में से नकन अद्युपायों के संबंि में उपगत
+             व्यय की पूर्तिं के लिए नकया जाएगा ?
+             (A)    Identifying, treating, rehabilitating addicts. /
+                    व्यसननयों की पहचान करना, उनका उपचार करना, पुनवाषस
+                    करना
+             (B)    Preventing drug abuse / और्मध के दुरपयोग का
+                    ननवारि करना
+             (C)    Educating public against drug abuse / और्मध
+                    के दुरपयोग के नवरद् जनता को शशणक्षत करना
+             (D)    All of the above / उपयुषक्त सभी
+                                                                  Ans. [D]
+
+      137.   With whom shall the power of general
+             superintendence, direction and management of
+             the affairs of the State Information Commission
+             vest? / राज्य सूचना आयोग के कायों का सािारण अिीिण,
+             ननदे िन और प्रबंि नकसमें नननहत होता है ?
+             (A)     Chief Information Commissioner / मुख्य सूचना
+                     आयुक्त
+             (B)     Information Commissioner / सूचना आयुक्त
+             (C)     State Information Commissioner / राज्य सूचना
+                     आयुक्त
+             (D)     State Chief Information Commissioner / राज्य
+                     मुख्य सूचना आयुक्त
+                                                        Ans. [D]
+
+      138.   How much punishment is prescribed for a
+             person under Section 27 of the Narcotic Drugs
+             and Psychotropic Substances (NDPS) Act, 1985; if
+             he consumed cocaine, morphine, diacetyl
+             morphine or any other narcotic drug or any
+             psychotropic substance as may be specified by
+             the Central Government by notification in
+             official gazette ? / स्वापक और्धि और मनःप्रभावी पदािय
+e-17                Click Here to By Linking Publications
+
+
+Sir
+
+       ( एन डी पी एस ) अधिननयम, 1985 की िारा 27 के अन्तगयत यदद
+       कोई व्यलक्त कोकेन, मॉफीन, डाइऐसीटि मॉफीन या ऐसी कोई
+       अन्य स्वापक और्धि या ऐसा कोई मनः प्रभावी पदािय िेता है, जो
+       नक केन्रीय सरकार द्वारा, राजपत्र में अधिसूचना द्वारा, नवननर्दिंष्ट
+       नकया गया है; तो उसके लिए नकतनी सजा का प्राविान है ?
+       (A)     Rigorous imprisonment for a term which may
+               extend to one year / कठोर कारावास जजसकी अवमध
+               एक वर्ष तक हो सकती है
+       (B)     Simple imprisonment for a term which may
+               extend to one year / साधारि कारावास जजसकी अवमध
+               एक वर्ष तक हो सकती है
+       (C)     Ten years rigorous imprisonment which may
+               extend to twenty years / दस वर्ष का कठोर कारावास
+               जजसकी अवमध बीस वर्ष तक हो सकती है
+       (D)     None of the above / उपयुषक्त में से कोई नहीं
+                                                           Ans. [A]
+
+139.   Which of the following information can be
+       disclosed under Section 8 of the Right to
+       Information Act, 2005?: / सूचना का अधिकार
+       अधिननयम, 2005 की िारा 8 के अन्तगयत ननम्नलिखखत में से कौन-
+       सी सूचना प्रकट नकए जाने की छू ट है ?
+       (A)   Information received in, confidence from
+             foreign government / नकसी नवदे शी सरकार से नवश्वास
+             में प्राप्त सूचना
+       (B)   Records of deliberations of the Council of
+             Ministers / मंनत्रपररर्द् के नवचार-नवमशष के अणभलेख
+       (C)   Decisions of the Council of Ministers, after
+             the decision has been taken, and the matter
+             is complete; or over / मंनत्रपररर्द् के नवननश्चय,
+             नवननश्चय नकए जाने और नवर्य के पूरा और नवर्य के समाप्त
+             होने के पश्चात्
+       (D)   None of the above / उपयुषक्त में से कोई नहीं
+                                                           Ans. [C]
+
+140.   Under Section 94, objectionable articles to which
+       this section applies is / िारा 94 के अन्तगयत,
+       आपत्तीजनक वस्तुएुँ जजन पर यह िारा िागू होती है, हैं
+       1.    Counterfeit coin / कूटकृत लसक्का
+       2.    Counterfeit currency note / कूटकृत करेंसी नोट
+       3.    Forged documents / कूटरधचत दस्तावेज-
+       4.    Obscene objects referred in Section 294 of
+             the Indian Penal Code / भारतीय दण्ड संनहता की
+             िारा 294 से संबंधित अश्लीि वस्तुएुँ.
+       (A)   1 and 2 /1 और 2
+       (B)   1, 2 and 3/ 1, 2 और 3
+       (C)   1, 2, 3 and 4/ 1, 2, 3 और 4
+       (D)   None of the above/ उपयुषक्त में से कोई नहीं
+                                                           Ans. [B]
+
+141.   Under Section 167 of CrPC, 1973, the longest
+       period for which an accused can be remanded in
+       police custody is / सी. आर. पी. सी., 1973 की िारा 167
+
+
+ Click to Buy MPADPO Live + Recorded course                             Page
+
+
+                                                 www.LinkingLaws.com
+                                                 Linking Laws Tansukh S
+                                                 Get Subscription Now
+
+             के अन्तगयत, आरोपी को पुलिस नहरासत में भेजने की सबसे िंबी
+             अवधि है
+             (A)    15 days/ 15 ददन
+             (B)    14 days /14 ददन
+             (C)    30 days /30 ददन
+             (D)    45 days /45 ददन
+                                                            Ans. [A]
+
+      142.   In relation to the commission of which of the
+             following offence, the general public does not
+             have a duty under Section 39 of CrPC to give
+             information to the nearest Magistrate or Police
+             Officer? / ननम्नलिखखत में से नकस अपराि के नकए जाने के
+             संबंि में सी.आर.पी.सी. की िारा 39 के अन्तगयत आम जनता का
+             यह कतयव्य नहीं है नक वह अपने नजदीकी मजजस्रे ट या पुलिस
+             अधिकारी को सूचना दें ?
+             (A)      Criminal breach of trust by public servant /
+                      लोक सेवक द्वारा आपरामधक न्द्यासभंग
+             (B)      Kidnapping for ransom / नफरौती के शलए अपहरि
+             (C)      Mischief by destroying a lighthouse / दीपगृह
+                      (प्रकाश स्तंभ) को नष्ट करके ररनष्ट
+             (D)      H ouse trespass in order to commit offence /
+                      दं िनीय अपराध करने के शलए गृह अनतचार
+                                                                     Ans. [*]
+      143.   Which one of the following is true about Court of
+             Session ? / सत्र न्यायािय के बारे में ननम्नलिखखत में से कौन-
+             सा सही है ?
+             1.       The Central Government shall establish a
+                      Court of Session for every session division.
+                      / केन्र सरकार प्रत्येक सेिन प्रभाग के लिए एक सत्र
+                      न्यायािय स्िानपत करेगी ।
+             2.       Every Court of Session shall be presided
+                      over by a Judge to be appointed by the
+                      High Court. / प्रत्येक सत्र न्यायािय की अध्यिता
+                      उच्च न्यायािय द्वारा ननयुक्त न्यायािीि द्वारा की जाएगी ।
+             3.       The High Court may also appoint
+                      Additional Sessions Judges and Assistant
+                      Session. / उच्च न्यायािय अनतररक्त सत्र न्यायािीि
+                      और सहायक सत्र भी ननयुक्त कर सकता है ।
+             4.       The Session Judge of one session division
+                      may be appointed by the Chief Justice of
+                      India only to be also an Additional Session
+                      Judge of another division. / एक सेिन प्रभाग के
+                      सत्र न्यायािीि को केवि भारत के मुख्य न्यायमूर्तिं द्वारा
+                      दूसरे प्रभाग के अनतररक्त सत्र न्यायािीि के रूप में भी
+                      ननयुक्त नकया जा सकता है ।
+             (A)      1 and 2 /1 और 2
+             (B)      2 and 3 /2 और 3
+             (C)      2 and 4 /2 और 4
+             (D)      3 and 4 /3 और 4
+                                                                     Ans. [B]
+
+      144.   According to Section 13 of the Probation of
+             Offenders Act, 1958, which one is not a probation
+e-18                 Click Here to By Linking Publications
+
+
+Sir
+
+       officer? / अपरािी पररवीिा अधिननयम, 1958 की िारा 13 के
+       अनुसार कौन एक पररवीिा अधिकारी नहीं है ?
+       (A)   A person appointed to be a probation officer
+             by the State Government or recognised as
+             such by the State Government / राज्य सरकार द्वारा
+             पररवीक्षा अमधकारी के रूप में ननयुक्त व्यशक्त या राज्य सरकार
+             द्वारा इस तरह से मान्द्यता प्राप्त अमधकारी
+       (B)   A person provided for this purpose by a
+             society recognised in this behalf by the State
+             Government / इस उद्दे श्य के शलए राज्य सरकार द्वारा
+             पंजीकृत सोसाइटी द्वारा प्रदान नकया गया व्यशक्त
+       (C)   In any exceptional case, any other person
+             who, in the opinion of the court, is fit to act as
+             a probation officer in the special
+             circumstances of the case / नकसी भी असाधारि
+             मामले में, कोई अन्द्य व्यशक्त जो नवशेर् पररस्स्थनतयों में पररवीक्षा
+             अमधकारी के रूप में कायष करने के शलए न्द्यायालय की राय,
+             उपयुक्त है
+       (D)   Any Company or Association or body of
+             persons, whether incorported or not / कोई
+             कम्पनी या एसोशसएशन या व्यशक्तयों का ननकाय, चाहे ननगममत
+             हो या नहीं
+                                                                   Ans. [D]
+
+145.   Which Section of the Wild Life (Protection) Act,
+       1972 deals with the constitution of National
+       Tiger Conservation Authority? / वन्य जीव (संरिण)
+       अधिननयम, 1972 की कौन-सी िारा राष्ट्रीय बाघ संरिण
+       प्राधिकरण के गठन से सम्बन्न्ित है ?
+       (A)     Section 38 L / धारा 38 L
+       (B)     Section 38 U / धारा 38 U
+       (C)     Section 38 X / धारा 38 X
+       (D)     Section 38 V / धारा 38 V
+                                                Ans. [A]
+
+146.   Section 38A of the Wild Life (Protection) Act, 1972
+       deals with ------------ ./ वन्य जीव (संरिण) अधिननयम,
+       1972 की िारा 38क से सम्बन्न्ित है |
+       (A)   Acquisition of animals by a zoo / एक मचमड़याघर
+             द्वारा जानवरों के अमधग्रहि
+       (B)   Power and functions of Tiger Conservation
+             Authority / बाघ संरक्षि प्रामधकरि की शशक्त और कायों
+       (C)   Power of the Central Government to declare
+             areas as Sanctuaries or National Parks / क्षेत्रों
+             को अभयारण्य या राष्ट्रीय उद्यान घोनर्त करने की केन्द्रीय
+             सरकार की शशक्त
+       (D)   Constitution of Central Zoo Authority / केन्द्रीय
+             मचमड़याघर प्रामधकरि के गठन
+                                                         Ans. [D]
+
+147.   Section 5A of the Wild Life (Protection) Act, 1972
+       deals with the -----------./ वन्य जीव (संरिण) अधिननयम,
+       1972 की िारा 5A से सम्बन्न्ित है ।
+
+
+ Click to Buy MPADPO Live + Recorded course                                    Page
+
+
+                                                      www.LinkingLaws.com
+                                                      Linking Laws Tansukh S
+                                                      Get Subscription Now
+
+             (A)    Constitution of the Tiger Conservation
+                    Authority / बाघ संरक्षि प्रामधकरि के गठन
+             (B)    Constitution of the National Board for Wild
+                    Life / राष्ट्रीय वन्द्य जीव बोिष के गठन
+             (C)    Constitution of the Tiger and Other
+                    Endangered Species Crime Control Bureau /
+                    बाघ और अन्द्य संकटापन्द्न प्रजानत अपराध ननयंत्रि ब्यूरो के
+                    गठन
+             (D)    Establishment              of      Tiger Conservation
+                    Foundation / बाघ संरक्षि प्रनतष्ठान की स्थापना
+                                                                   Ans. [B]
+
+      148.   In which case has the Supreme Court of India
+             issued the guidelines on the basis of the
+             recommendation of Justice .K.T. Thomas and Mr.
+             F.S. Nariman Committee? / भारत के सवोच्च न्यायाियं
+             ने, इस केस में न्यायमूर्तिं के. टी. िॉमस और श्री एफ. एस. नरीमन
+             सधमनत की अनुिंसा के आिार पर ददिा-ननदे ि जारी नकए हैं ।
+             (A)     Vishaka vs State of Rajasthan (1997) 6 SCC 241
+                     / नवशाका बनाम राजस्थान राज्य, (1997) 6 SCC 241
+             (B)     Destruction of Public and Private Properties
+                     vs State of Andhra 'Pradesh (2009) 5 SCC 212
+                     / लोक और ननजी सम्पशत्तयों का नवनाश बनाम आंध्र प्रदे श
+                     राज्य, (2009) 5 SCC 212
+             (C)     Union of India vs Association of Democratic
+                     Reforms (2002) 5 SCC 294 / भारत संघ बनाम
+                     लोकतांनत्रक सुधारों के शलए संगठन, (2002) 5 SCC 294
+             (D)     Kanwar Pal Singh vs State of Uttar Pradesh
+                     (2020) 14 SCC 331 / कंवर पाल ससिंह बनाम उत्तर प्रदे श
+                     राज्य, ( 2020 ) 14 SCC 331
+                                                                   Ans. [B]
+
+      149.   The Essential Commodities Act.came into force
+             in which year? / आवश्यक वस्तु अधिननयम नकस वर्य िागू
+             हआ िा ?
+             (A)   1963
+             (B)   1976
+             (C)   1965
+             (D)   1955
+                                                     Ans. [D]
+
+      150.   The Prevention of Damage to Public Property
+             Act, 1984 received assent of the President of
+             India on / िोक सम्पलत्त नुकसान ननवारण अधिननयम, 1984
+             को भारत के राष्ट्रपनत की सहमनत कब प्राप्त हई ?
+             (A)   15th March, 1984 /15 माचष, 1984
+             (B)   16th March, 1984 /16 माचष, 1984
+             (C)   15th August, 1984 /15 अगस्त, 1984
+             (D)   26th March, 1984/26 माचष, 1984
+                                                            Ans. [B]
+
+
+
+
+e-19                Click Here to By Linking Publications
+
+
+Sir
+
+Click to Buy MPADPO Live + Recorded course       Page
+
+
+                                www.LinkingLaws.com
+                                Linking Laws Tansukh S
+                                Get Subscription Now
+
+e-20   Click Here to By Linking Publications
+
+
+Sir
+
+Click to Buy MPADPO Live + Recorded course       Page
+
+
+                                www.LinkingLaws.com
+                                Linking Laws Tansukh S
+                                Get Subscription Now
+
+e-21   Click Here to By Linking Publications
+
+
+Sir
+

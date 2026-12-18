@@ -12,6 +12,7 @@ const hm = m => { m = ((m % 1440) + 1440) % 1440; const h = Math.floor(m / 60), 
 const yt = q => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
 
 // ---------- static meta ----------
+const EXS = { mh: 'MH', mpcj: 'MPCJ', adpo: 'ADPO' }, EXL = { mh: 'MH JMFC', mpcj: 'MPCJ', adpo: 'MP ADPO' };
 const SUBJ = {
  cpc:{n:'Civil Procedure Code, 1908',sh:'CPC',st:'Highest-weight civil subject in every exam. Master S.2 definitions, S.9 to 11 (jurisdiction, res sub judice, res judicata), S.15 to 20 (place of suing), Orders I, V to IX, XXXIX, XXI (execution) and S.96 to 115 (appeal, reference, review, revision). Questions are mostly "which Order/Rule" and time limits.'},
  bns:{n:'Bharatiya Nyaya Sanhita, 2023 (IPC)',sh:'BNS / IPC',st:'Old PYQs use IPC numbers; the next papers will use BNS. Learn both numbers for general exceptions, private defence, murder vs culpable homicide, hurt, kidnapping, theft to dacoity, cheating and the new offences (organised crime, mob lynching, snatching, terrorist act).'},
@@ -23,6 +24,7 @@ const SUBJ = {
  sra:{n:'Specific Relief Act, 1963',sh:'SRA',st:'Post-2018 position: specific performance is the rule (S.10). Recovery of possession (S.5, 6), personal bars (S.16), substituted performance (S.20), declaration (S.34), injunctions (S.36 to 42).'},
  lim:{n:'Limitation Act, 1963',sh:'Limitation',st:'Sections 3 to 27 plus the Articles table: learn periods as a chart (1 year torts, 3 years contracts and declarations, 12 years possession and execution, 30 years Government, mortgage) and the application periods (30/60/90 days).'},
  ni:{n:'Negotiable Instruments Act, 1881',sh:'NI Act',st:'Definitions S.4 to 13, holder in due course, crossing, and S.138 to 148 cheque-bounce timelines. Very predictable questions.'},
+ torts:{n:'Law of Torts',sh:'Torts',st:'Asked in old MP ADPO Paper I (2008 to 2016) only; not in the current ADPO, MPCJ or MH syllabus. Revise only if time permits.'},
  mrca:{n:'Maharashtra Rent Control Act, 1999',sh:'MH Rent Control',st:'Asked only in MH JMFC (about 8 per paper). Exemptions in S.3, definitions in S.7, standard rent and increase, eviction grounds (S.15, 16), licensee (S.24), registration (S.55) and court jurisdiction (S.33).'},
  mpaca:{n:'MP Accommodation Control Act, 1961',sh:'MP Accommodation',st:'Asked only in MPCJ (about 5 per paper). S.12 eviction grounds, S.13 deposit of rent, Chapter III-A special landlords before Rent Controlling Authority.'},
  mplrc:{n:'MP Land Revenue Code, 1959',sh:'MP Land Revenue',st:'Asked only in MPCJ (about 5 per paper). Revenue officers, appeals and revision (S.44, 50), record of rights and mutation, bhumiswami rights, tribal land (S.165(6), 170B), S.248, S.250.'},
@@ -44,7 +46,7 @@ const EXAMS = {
   pat:'Prelim: 150 objective questions, 150 marks, 2 hours, no negative marking (last cycle). Mains 4 papers of 100 + interview 50.',
   date:'',dl:'Fresh notification expected; prelim likely early 2027'},
  adpo:{n:'MP Assistant District Prosecution Officer',sh:'MP ADPO',q:150,min:180,mark:3,neg:1,
-  w:{gk:35,comp:15,bns:22,bnss:22,bsa:14,const:8,spl:16,women:10,mpacts:8},
+  w:{gk:39,comp:11,const:4,bns:4,bnss:4,bsa:3,women:22,spl:47,mpacts:16},
   pat:'Written: Part A General Knowledge 50 questions (150 marks) + Part B Law 100 questions (300 marks); +3 / -1; 3 hours. Interview 50 marks.',
   date:'2027-04-18',dl:'Tentative exam 18 April 2027 (MPPSC calendar 2027); notification awaited'},
 };
@@ -127,9 +129,9 @@ function unitNotes(u) { const T = D.notes[u.s] || []; return u.notes ? T.filter(
 function studyList(u) {
  const P = unitQs(u, D.pyq), prac = unitQs(u, D.prac);
  const g = {};
- for (const q of P) { const o = g[q.t] = g[q.t] || { n: 0, papers: new Set(), refs: new Set(), ex: {} }; o.n++; o.papers.add((q.e === 'mh' ? 'MH ' : 'MPCJ ') + q.y); o.refs.add(q.r); o.ex[q.e] = (o.ex[q.e] || 0) + 1; }
+ for (const q of P) { const o = g[q.t] = g[q.t] || { n: 0, papers: new Set(), refs: new Set(), ex: {} }; o.n++; o.papers.add(EXS[q.e] + ' ' + q.y); o.refs.add(q.r); o.ex[q.e] = (o.ex[q.e] || 0) + 1; }
  const nPapers = new Set(D.pyq.filter(q => q.s === u.s).map(q => q.e + q.y)).size || 1;
- const rows = Object.entries(g).sort((a, b) => b[1].n - a[1].n).map(([t, o]) => ({ t, n: o.n, hot: o.papers.size >= 3 || o.papers.size >= nPapers / 3, refs: [...o.refs].slice(0, 5), why: 'Asked ' + o.n + ' time' + (o.n > 1 ? 's' : '') + ' (' + Object.entries(o.ex).map(([e, c]) => (e === 'mh' ? 'MH JMFC ' : 'MPCJ ') + c).join(', ') + '): ' + [...o.papers].sort().slice(-4).join(', ') }));
+ const rows = Object.entries(g).sort((a, b) => b[1].n - a[1].n).map(([t, o]) => ({ t, n: o.n, hot: o.papers.size >= 3 || o.papers.size >= nPapers / 3, refs: [...o.refs].slice(0, 5), why: 'Asked ' + o.n + ' time' + (o.n > 1 ? 's' : '') + ' (' + Object.entries(o.ex).map(([e, c]) => EXL[e] + ' ' + c).join(', ') + '): ' + [...o.papers].sort().slice(-4).join(', ') }));
  // Sections from the notes that the PYQs have not covered yet, with practice-bank weight.
  const secRows = [];
  for (const t of unitNotes(u)) for (const r of (t.chart && t.chart.rows) || []) {
@@ -215,12 +217,12 @@ function vToday() {
  const secTable = SL.secRows.length ? `<details ${SL.rows.length ? '' : 'open'}><summary>Sections to cover from the notes${SL.rows.length ? ' (not yet asked much, but in syllabus)' : ''}</summary><div class="scroll"><table class="stack"><thead><tr><th>Provision</th><th>Key point</th><th>Why</th></tr></thead><tbody>${SL.secRows.slice(0, 30).map(r => `<tr><td><b>${esc(r.prov)}</b></td><td class="small">${esc(r.gist)}${r.gist.length >= 170 ? '…' : ''}</td><td class="small">${r.hits ? r.hits + ' practice question' + (r.hits > 1 ? 's' : '') + ' test this' : 'Syllabus section; likely one-liner question'}</td></tr>`).join('')}</tbody></table></div></details>` : '';
  app.innerHTML = hero(u.title, `Your task today: revise this ${u.key.includes(':') ? 'act' : 'subject'} from the high-yield list, solve every past question on it from all exams, then practise exam-level questions. ${pyqs.length} PYQs and ${prac.length} practice questions today.`) + nav + `
  <div class="card" style="margin-top:14px"><div class="task ${S.tasks[B1.id] ? 'done' : ''}">${tick(B1)}<div><span class="time">Step 1 · ${hm(B1.at)} – ${hm(B1.at + B1.min)}</span><h2 class="tt" style="margin:.2em 0">What to study and why</h2>
-  <p class="small mute">${SL.rows.length ? 'Topics ranked by how many times they were asked in real MPCJ and MH JMFC papers. Revise "Hot" ones first: they appeared in several papers and are likely again.' : 'No past papers have questions on this yet, so the list comes from the syllabus sections in the notes, ranked by how many exam-level practice questions test them.'}</p></div>
+  <p class="small mute">${SL.rows.length ? 'Topics ranked by how many times they were asked in real MPCJ, MH JMFC and MP ADPO papers. Revise "Hot" ones first: they appeared in several papers and are likely again.' : 'No past papers have questions on this yet, so the list comes from the syllabus sections in the notes, ranked by how many exam-level practice questions test them.'}</p></div>
   <button class="btn alt" data-act="notesu:${esc(u.s)}:${esc((u.notes || []).join(','))}" data-task="${esc(B1.id)}">Open notes</button></div>
   ${studyTable}${secTable}
   <p class="small mute">Notes for today: ${notes.map(n => esc(n.title)).join('; ') || 'read the bare act'}.</p></div>
  <div class="card" style="margin-top:14px"><div class="task ${S.tasks[B2.id] ? 'done' : ''}">${tick(B2)}<div><span class="time">Step 2 · ${hm(B2.at)} – ${hm(B2.at + B2.min)}</span><h2 class="tt" style="margin:.2em 0">Solve the PYQs from all exams (${pyqs.length})</h2>
-  <p class="small mute">${pyqs.length ? `MPCJ: ${exCount('mpcj')} · MH JMFC: ${exCount('mh')}. Done ${pst.a} of ${pyqs.length}, accuracy ${pst.a ? pst.acc + '%' : '–'}. Read the explanation after each answer.` : 'No PYQs exist yet for this. Go straight to practice.'}</p></div>
+  <p class="small mute">${pyqs.length ? `MPCJ: ${exCount('mpcj')} · MH JMFC: ${exCount('mh')} · MP ADPO: ${exCount('adpo')}. Done ${pst.a} of ${pyqs.length}, accuracy ${pst.a ? pst.acc + '%' : '–'}. Read the explanation after each answer.` : 'No PYQs exist yet for this. Go straight to practice.'}</p></div>
   <button class="btn ${pyqDone ? 'alt' : ''}" data-act="upyq:${esc(u.key)}" data-task="${esc(B2.id)}" ${pyqs.length ? '' : 'disabled'}>${pst.a ? 'Continue' : 'Start'}</button></div></div>
  <div class="card" style="margin-top:14px"><div class="task ${S.tasks[B3.id] ? 'done' : ''}">${tick(B3)}<div><span class="time">Step 3 · ${hm(B3.at)} – ${hm(B3.at + B3.min)}</span><h2 class="tt" style="margin:.2em 0">Practice at real exam level (${prac.length})</h2>
   <p class="small mute">${pyqDone ? `New questions in the same style as the real papers (section recall, time limits, statements, case law). Done ${xst.a} of ${prac.length}, accuracy ${xst.a ? xst.acc + '%' : '–'}.` : 'Unlocks after you finish at least 80% of the PYQs in step 2.'}</p></div>
@@ -274,10 +276,10 @@ function vExam() {
  app.innerHTML = `<section class="hero"><div class="two" style="padding-top:18px"><div><p class="mute small" style="margin:0">Exam view</p><h1>${esc(E.n)}</h1><p class="mute">${esc(E.pat)}</p>
   <div class="row"><button class="btn alt" data-act="mock:${ex}">Start full mock</button><a class="btn alt" href="#analysis" style="text-decoration:none">Subject-wise question analysis</a><a class="btn alt" href="#updates" style="text-decoration:none">Dates and notifications</a></div></div>
   <div class="card"><div class="mute small">Countdown</div>${countdown(ex)}</div></div></section>
- <h2>Subjects in this exam, by marks</h2><p class="mute small">Weightage from the actual past papers (${ex === 'adpo' ? 'official syllabus split, as no ADPO papers were uploaded' : pyqOf(ex).length + ' PYQs'}). Open a subject to see its notes, PYQs, practice and patterns for this exam.</p>
+ <h2>Subjects in this exam, by marks</h2><p class="mute small">Weightage from the actual past papers (${ex === 'adpo' ? pyqOf(ex).length + ' PYQs; question counts follow the current pattern of the 2022 and 2026 papers' : pyqOf(ex).length + ' PYQs'}). Open a subject to see its notes, PYQs, practice and patterns for this exam.</p>
  <div class="grid">${Object.keys(E.w).sort((a, b) => E.w[b] - E.w[a]).map(s => subjCard(ex, s)).join('')}</div>
  <h2 style="margin-top:28px">Past papers</h2>
- ${years.length ? `<div class="row">${years.map(y => `<button class="btn alt" data-act="paper:${ex}:${esc(y)}">${esc(y)} paper</button>`).join('')}</div><p class="small mute">Each paper runs as a timed test with this exam's marking. MH JMFC 2022 and 2023 were uploaded only as answer keys or scans, so they are not in the bank yet.</p>` : '<p class="mute">No MP ADPO papers were uploaded, so ADPO mocks are built from the same subjects in MPCJ and MH papers plus the new-law practice bank. Upload ADPO papers to add them.</p>'}`;
+ ${years.length ? `<div class="row">${years.map(y => `<button class="btn alt" data-act="paper:${ex}:${esc(y)}">${esc(y)} paper</button>`).join('')}</div><p class="small mute">Each paper runs as a timed test with this exam's marking. MH JMFC 2022 and 2023 were uploaded only as answer keys or scans, so they are not in the bank yet. ADPO papers from 2008 to 2016 had two papers (Paper I civil, Paper II criminal) under the old syllabus; 2022 and 2026 follow the current single-paper pattern.</p>` : '<p class="mute">No MP ADPO papers were uploaded, so ADPO mocks are built from the same subjects in MPCJ and MH papers plus the new-law practice bank. Upload ADPO papers to add them.</p>'}`;
 }
 
 function vSubjects() {
@@ -303,7 +305,7 @@ function renderNotes(s) {
 function analysis(list, ex, s) {
  if (!list.length) return '<p class="mute">No PYQs for this scope. Use the practice tab and the notes; patterns from other exams are shown in "All exams" scope.</p>';
  const papers = [...new Set(list.map(q => q.e + ' ' + q.y))];
- const byY = {}; list.forEach(q => { const k = (q.e === 'mh' ? 'MH ' : 'MPCJ ') + q.y; byY[k] = (byY[k] || 0) + 1; });
+ const byY = {}; list.forEach(q => { const k = EXS[q.e] + ' ' + q.y; byY[k] = (byY[k] || 0) + 1; });
  const maxY = Math.max(...Object.values(byY));
  const tp = {}; list.forEach(q => { const k = q.t; (tp[k] = tp[k] || { n: 0, p: new Set(), qs: [] }).n++; tp[k].p.add(q.e + q.y); tp[k].qs.push(q); });
  const tops = Object.entries(tp).sort((a, b) => b[1].n - a[1].n);
@@ -317,7 +319,7 @@ function analysis(list, ex, s) {
  ${w ? `<p class="small" style="margin-top:10px">Expected in ${esc(EXAMS[ex].sh)}: about <b>${w}</b> questions. For 90% you can afford to miss at most ${Math.floor(w * 0.1)}.</p>` : ''}</div>
  <div class="card" style="margin-top:14px"><h3>Questions per paper</h3>${Object.entries(byY).sort().map(([k, v]) => `<div class="hbar"><span class="small">${esc(k)}</span><div class="bar"><i style="width:${pct(v, maxY)}%"></i></div><span class="small">${v}</span></div>`).join('')}</div></div></div>
  <div class="card" style="margin-top:14px"><h3>Exact question types to expect</h3><p class="small mute">The most repeated topics with real past stems. The next paper will ask the same point, often with the new BNS, BNSS or BSA section number.</p>
- ${tops.slice(0, 10).map(([k, v]) => `<details><summary>${esc(k)} · asked ${v.n} times in ${v.p.size} papers</summary><ul class="small">${v.qs.slice(0, 4).map(q => `<li>${esc(q.q)} <span class="mute">(${esc(q.r)}; ${q.e === 'mh' ? 'MH' : 'MPCJ'} ${esc(q.y)})</span> <b class="ok">Answer: ${esc(q.o[q.a])}</b></li>`).join('')}</ul></details>`).join('')}</div>`;
+ ${tops.slice(0, 10).map(([k, v]) => `<details><summary>${esc(k)} · asked ${v.n} times in ${v.p.size} papers</summary><ul class="small">${v.qs.slice(0, 4).map(q => `<li>${esc(q.q)} <span class="mute">(${esc(q.r)}; ${EXS[q.e]} ${esc(q.y)})</span> <b class="ok">Answer: ${esc(q.o[q.a])}</b></li>`).join('')}</ul></details>`).join('')}</div>`;
 }
 
 function factSheet(list, s) {
@@ -328,7 +330,7 @@ function factSheet(list, s) {
  (prac.length ? `<h3 style="margin-top:18px">New-law and practice facts</h3><ul class="small">${prac.map(q => `<li><b>${esc(q.r)}</b>: ${esc(q.q)} <b class="ok">→ ${esc(q.o[q.a])}</b>. ${esc(q.x)}</li>`).join('')}</ul>` : '');
 }
 
-const paperLabel = q => q.e === 'prac' ? 'Practice bank' : (q.e === 'mh' ? 'MH JMFC ' : 'MPCJ ') + q.y;
+const paperLabel = q => q.e === 'prac' ? 'Practice bank' : EXL[q.e] + ' ' + q.y;
 // Generic question browser. BR holds the active list, filters and re-render callback.
 let BR = null;
 const newF = () => ({ e: '', s: '', y: '', t: '', q: '', page: 0, show: false });
@@ -344,7 +346,7 @@ function qBrowser(list, f, rerender, opt) {
  const view = L.slice(f.page * per, f.page * per + per);
  const sel = (id, lbl, cur, opts) => `<select class="s" id="${id}" aria-label="${lbl}"><option value="">${lbl}</option>${opts.map(o => `<option value="${esc(o[0])}" ${cur === o[0] ? 'selected' : ''}>${esc(o[1])}</option>`).join('')}</select>`;
  return `<div class="row sticky">
- ${opt.exam ? sel('bfe', 'All exams', f.e, [['mh', 'MH JMFC PYQs'], ['mpcj', 'MPCJ PYQs'], ['prac', 'Practice bank']]) : ''}
+ ${opt.exam ? sel('bfe', 'All exams', f.e, [['mh', 'MH JMFC PYQs'], ['mpcj', 'MPCJ PYQs'], ['adpo', 'MP ADPO PYQs'], ['prac', 'Practice bank']]) : ''}
  ${opt.subj ? sel('bfs', 'All subjects', f.s, Object.keys(SUBJ).map(k => [k, SUBJ[k].sh])) : ''}
  ${sel('bfy', 'All papers', f.y, papers.map(x => [x, x]))}
  ${sel('bft', 'All topics', f.t, topics.map(x => [x, x]))}
@@ -373,7 +375,7 @@ function paperOrder(ex) {
  return Object.keys(EXAMS[ex].w).sort((a, b) => avg(a) - avg(b));
 }
 function pickReal(ex, s, n, used) {
- const tw = {}; const src = ex === 'adpo' ? [] : D.pyq.filter(q => q.s === s && (ex === 'all' || q.e === ex));
+ const tw = {}; const src = D.pyq.filter(q => q.s === s && (ex === 'all' || q.e === ex));
  src.forEach(q => tw[q.t] = (tw[q.t] || 0) + 1);
  const dflt = src.length ? 0.15 : 1;
  const by = {}; for (const q of poolOf(s)) { if (used.has(q.id)) continue; (by[q.t] = by[q.t] || []).push(q); }
@@ -399,7 +401,7 @@ function subjResults(s) {
  const pool = poolOf(s), st = stat(pool);
  const mocks = S.mocks.filter(m => m.s === s);
  const tp = {}, src = {};
- for (const q of pool) { const r = S.ans[q.id]; if (!r) continue; const o = tp[q.t] = tp[q.t] || { a: 0, c: 0 }; o.a++; if (r[3]) o.c++; const l = q.e === 'prac' ? 'Practice bank' : q.e === 'mh' ? 'MH JMFC PYQs' : 'MPCJ PYQs'; const p = src[l] = src[l] || { a: 0, c: 0 }; p.a++; if (r[3]) p.c++; }
+ for (const q of pool) { const r = S.ans[q.id]; if (!r) continue; const o = tp[q.t] = tp[q.t] || { a: 0, c: 0 }; o.a++; if (r[3]) o.c++; const l = q.e === 'prac' ? 'Practice bank' : EXL[q.e] + ' PYQs'; const p = src[l] = src[l] || { a: 0, c: 0 }; p.a++; if (r[3]) p.c++; }
  const tps = Object.entries(tp).sort((a, b) => a[1].c / a[1].a - b[1].c / b[1].a);
  return `<div class="grid"><div class="card"><div class="mute small">Accuracy</div><div class="big ${st.acc >= 90 ? 'ok' : ''}">${st.a ? st.acc + '%' : '–'}</div><div class="small mute">${st.a} of ${st.n} questions attempted</div></div>
  <div class="card"><div class="mute small">Subject mocks taken</div><div class="big">${mocks.length}</div><div class="small mute">${mocks.length ? 'Best ' + Math.max(...mocks.map(m => m.p)) + '%, last ' + mocks[mocks.length - 1].p + '%' : 'Take one in the Subject mock tab'}</div></div></div>
@@ -453,7 +455,7 @@ function vSubject(s) {
 
 let AF = newF();
 function vPyqs() {
- app.innerHTML = `<h1>All PYQs</h1><p class="mute">Every question in the bank: ${D.pyq.length} real past questions (MH JMFC and MPCJ) plus ${D.prac.length} practice-bank questions. Filter by exam, subject, paper and topic, then read with answers or practise them as a quiz.</p>` +
+ app.innerHTML = `<h1>All PYQs</h1><p class="mute">Every question in the bank: ${D.pyq.length} real past questions (MH JMFC, MPCJ and MP ADPO) plus ${D.prac.length} practice-bank questions. Filter by exam, subject, paper and topic, then read with answers or practise them as a quiz.</p>` +
   qBrowser(ALL, AF, vPyqs, { exam: true, subj: true });
  bindBrowser();
 }
@@ -463,17 +465,20 @@ function vAnalysis() {
  const cnt = (ex, s, y) => D.pyq.filter(q => q.e === ex && q.s === s && (!y || q.y === y)).length;
  const avg = (ex, s) => { const P = papers(ex); return P.length ? (cnt(ex, s) / P.length) : 0; };
  const subs = Object.keys(SUBJ);
+ const actTable = () => { const P = papers('adpo'), K = {}; D.pyq.filter(q => q.e === 'adpo' && q.k).forEach(q => { const o = K[q.k] = K[q.k] || { s: q.s, y: {} }; o.y[q.y] = (o.y[q.y] || 0) + 1; }); const rows = Object.entries(K).sort((a, b) => ((b[1].y['2026'] || 0) + (b[1].y['2022'] || 0)) - ((a[1].y['2026'] || 0) + (a[1].y['2022'] || 0)) || Object.values(b[1].y).reduce((x, y) => x + y, 0) - Object.values(a[1].y).reduce((x, y) => x + y, 0)); return `<div class="scroll"><table><thead><tr><th>Act</th>${P.map(y => `<th>${esc(y)}</th>`).join('')}<th>Total</th></tr></thead><tbody>${rows.map(([k, o]) => `<tr><td><a href="#s-${o.s}" data-scope="all">${esc(k)}</a></td>${P.map(y => `<td>${o.y[y] || ''}</td>`).join('')}<td><b>${Object.values(o.y).reduce((x, y) => x + y, 0)}</b></td></tr>`).join('')}</tbody></table></div>`; };
  const max = Math.max(...subs.map(s => Math.max(avg('mh', s) * 1.5, avg('mpcj', s), EXAMS.adpo.w[s] || 0)));
  const cell = (v, n) => `<td style="background:color-mix(in srgb, var(--acc) ${Math.round(Math.min(1, v / max) * 45)}%, transparent)">${v ? (Math.round(v * 10) / 10) + (n ? ` <span class="small mute">(${n})</span>` : '') : '–'}</td>`;
  const byYear = ex => { const P = papers(ex), ss = subs.filter(s => cnt(ex, s)); return `<div class="scroll"><table><thead><tr><th>Subject</th>${P.map(y => `<th>${esc(y)}</th>`).join('')}<th>Total</th></tr></thead><tbody>${ss.map(s => `<tr><td><a href="#s-${s}" data-scope="all">${esc(SUBJ[s].sh)}</a></td>${P.map(y => `<td>${cnt(ex, s, y) || ''}</td>`).join('')}<td><b>${cnt(ex, s)}</b></td></tr>`).join('')}<tr><th>Total</th>${P.map(y => `<th>${D.pyq.filter(q => q.e === ex && q.y === y).length}</th>`).join('')}<th>${D.pyq.filter(q => q.e === ex).length}</th></tr></tbody></table></div>`; };
  const trend = ex => { const P = papers(ex); if (P.length < 4) return ''; const last = P.slice(-3), old = P.slice(0, -3); const out = []; for (const s of subs) { const a = last.reduce((x, y) => x + cnt(ex, s, y) / D.pyq.filter(q => q.e === ex && q.y === y).length, 0) / 3, b = old.reduce((x, y) => x + cnt(ex, s, y) / D.pyq.filter(q => q.e === ex && q.y === y).length, 0) / old.length; if (Math.abs(a - b) >= 0.02 && (a || b)) out.push([s, a - b]); } out.sort((x, y) => y[1] - x[1]); return `<p class="small"><b>Rising in the last 3 papers:</b> ${out.filter(x => x[1] > 0).map(x => esc(SUBJ[x[0]].sh) + ' (+' + Math.round(x[1] * 100) + '% of paper)').join(', ') || 'none'}. <b>Falling:</b> ${out.filter(x => x[1] < 0).map(x => esc(SUBJ[x[0]].sh) + ' (' + Math.round(x[1] * 100) + '%)').join(', ') || 'none'}.</p>`; };
  app.innerHTML = `<h1>How many questions each subject gets, exam by exam</h1>
- <p class="mute">Average questions per paper from the real papers in the bank (${papers('mh').length} MH JMFC papers of 100 questions, ${papers('mpcj').length} MPCJ papers of 100 to 150 questions). ADPO uses the official 50 GK + 100 law split, as no ADPO papers are in the bank. Number in brackets: total PYQs.</p>
- <div class="card"><div class="scroll"><table class="stack"><thead><tr><th>Subject</th><th>MH JMFC (per paper)</th><th>MPCJ (per paper)</th><th>MP ADPO (expected)</th><th>Mock uses (MH / MPCJ / ADPO)</th></tr></thead><tbody>
- ${subs.map(s => `<tr><td><a href="#s-${s}" data-scope="all">${esc(SUBJ[s].sh)}</a></td>${cell(avg('mh', s), cnt('mh', s))}${cell(avg('mpcj', s), cnt('mpcj', s))}${cell(EXAMS.adpo.w[s] || 0)}<td>${EXAMS.mh.w[s] || '–'} / ${EXAMS.mpcj.w[s] || '–'} / ${EXAMS.adpo.w[s] || '–'}</td></tr>`).join('')}
+ <p class="mute">Average questions per paper from the real papers in the bank (${papers('mh').length} MH JMFC papers of 100 questions, ${papers('mpcj').length} MPCJ papers of 100 to 150 questions). MP ADPO: ${papers('adpo').length} papers in the bank; the per-paper column uses the 2022 and 2026 papers, which follow the current 50 GK + 100 law pattern. Number in brackets: total PYQs.</p>
+ <div class="card"><div class="scroll"><table class="stack"><thead><tr><th>Subject</th><th>MH JMFC (per paper)</th><th>MPCJ (per paper)</th><th>MP ADPO (per paper, 2022 and 2026)</th><th>Mock uses (MH / MPCJ / ADPO)</th></tr></thead><tbody>
+ ${subs.map(s => `<tr><td><a href="#s-${s}" data-scope="all">${esc(SUBJ[s].sh)}</a></td>${cell(avg('mh', s), cnt('mh', s))}${cell(avg('mpcj', s), cnt('mpcj', s))}${cell((cnt('adpo', s, '2022') + cnt('adpo', s, '2026')) / 2, cnt('adpo', s))}<td>${EXAMS.mh.w[s] || '–'} / ${EXAMS.mpcj.w[s] || '–'} / ${EXAMS.adpo.w[s] || '–'}</td></tr>`).join('')}
  </tbody></table></div></div>
  <h2 style="margin-top:24px">MH JMFC: questions per subject in each paper</h2>${trend('mh')}<div class="card">${byYear('mh')}</div>
  <h2 style="margin-top:24px">MPCJ: questions per subject in each paper</h2>${trend('mpcj')}<div class="card">${byYear('mpcj')}</div>
+ <h2 style="margin-top:24px">MP ADPO: questions per subject in each paper</h2><div class="card"><p class="small mute">2008 to 2016 had two papers (P-I civil, P-II criminal) under the old syllabus. 2022 and 2026 are the current single-paper pattern.</p>${byYear('adpo')}</div>
+ <h2 style="margin-top:24px">MP ADPO: questions per minor act in each paper</h2><div class="card"><p class="small mute">Sorted by how many questions the act got in 2022 and 2026 together.</p>${actTable()}</div>
  <h2 style="margin-top:24px">MP ADPO blueprint</h2><div class="card"><p>Part A (50 questions, 150 marks): MP history, geography, polity and economy, tribes, current affairs, ICT. Part B (100 questions, 300 marks): Unit 1 Constitution, BNS, BNSS, BSA, PC Act, NSA; Unit 2 MP State laws; Unit 3 women and child laws; Unit 4 preventive laws; Unit 5 miscellaneous acts. +3 for right, −1 for wrong.</p>
  <div class="scroll"><table class="stack"><thead><tr><th>Subject</th><th>Questions used in mocks</th><th>Marks</th></tr></thead><tbody>${Object.entries(EXAMS.adpo.w).map(([s, w]) => `<tr><td><a href="#s-${s}" data-scope="all">${esc(SUBJ[s].sh)}</a></td><td>${w}</td><td>${w * 3}</td></tr>`).join('')}</tbody></table></div></div>`;
 }
@@ -487,7 +492,7 @@ function vMocks() {
   <div class="card"><h3>Real-pattern full mock</h3><p class="small mute">${E.q} questions in ${E.min} minutes. Same subject order and subject-wise question count as the real ${esc(E.sh)} paper; topics picked in proportion to how often they come in past papers; unseen questions first. You see the blueprint before the timer starts.</p><button class="btn" data-act="mock:${ex}">Build my mock</button></div>
   <div class="card"><h3>Weak-area mock</h3><p class="small mute">50 questions weighted towards your lowest-accuracy subjects and past mistakes. 60 minutes.</p><button class="btn" data-act="weak:${ex}">Start</button></div>
   <div class="card"><h3>Subject mock</h3><p class="small mute">25 questions from one subject, 30 minutes. For 50 or 100 questions, open the subject's Subject mock tab.</p><select class="s" id="secs" aria-label="Subject">${Object.keys(E.w).map(s => `<option value="${s}">${esc(SUBJ[s].sh)}</option>`).join('')}</select> <button class="btn" id="secgo">Start</button></div>
-  <div class="card"><h3>Actual past paper</h3><p class="small mute">${years.length ? 'Sit a real paper with its original questions.' : 'No ADPO papers uploaded yet.'}</p>${years.length ? `<select class="s" id="papy" aria-label="Year">${years.map(y => `<option>${esc(y)}</option>`).join('')}</select> <button class="btn" id="papgo">Start</button>` : ''}</div>
+  <div class="card"><h3>Actual past paper</h3><p class="small mute">${years.length ? 'Sit a real paper with its original questions.' : 'No papers uploaded yet.'}</p>${years.length ? `<select class="s" id="papy" aria-label="Year">${years.map(y => `<option>${esc(y)}</option>`).join('')}</select> <button class="btn" id="papgo">Start</button>` : ''}</div>
  </div>
  <h2 style="margin-top:26px">Mock history</h2>
  ${H.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Test</th><th>Score</th><th>%</th><th>Right / wrong / skipped</th></tr></thead><tbody>${H.map(m => `<tr><td>${esc(new Date(m.at).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }))}</td><td>${esc(m.title)}</td><td>${m.score} / ${m.max}</td><td><b class="${m.p >= 90 ? 'ok' : 'no'}">${m.p}%</b></td><td>${m.c} / ${m.w} / ${m.sk}</td></tr>`).join('')}</tbody></table></div>` : '<p class="mute">No mocks yet. Your first full mock is on day ' + (planUnits(ex).length + 1) + ' of the plan, but you can take one any time.</p>'}`;
@@ -589,7 +594,7 @@ function vQuiz() {
  const learn = Z.mode === 'learn', revealed = learn && pick !== undefined;
  app.innerHTML = `<div class="row sticky" style="justify-content:space-between"><div><b>${esc(Z.title)}</b> <span class="mute small">· Question ${Z.i + 1} of ${Z.list.length}</span></div>
  <div class="row">${Z.limit ? `<span class="time" id="clk">${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}</span>` : ''}<button class="btn alt" id="qquit">${learn ? 'Finish' : 'Submit test'}</button></div></div>
- <div class="two"><div class="card"><div class="small mute">${esc(SUBJ[q.s] ? SUBJ[q.s].sh : '')} · ${esc(q.t)} · ${q.e === 'prac' ? 'Practice bank' : (q.e === 'mh' ? 'MH JMFC ' : 'MPCJ ') + esc(q.y)}</div>
+ <div class="two"><div class="card"><div class="small mute">${esc(SUBJ[q.s] ? SUBJ[q.s].sh : '')} · ${esc(q.t)} · ${q.e === 'prac' ? 'Practice bank' : EXL[q.e] + ' ' + esc(q.y)}</div>
  <div class="q">${esc(q.q)}</div>
  ${q.o.map((o, j) => { let c = ''; if (revealed) c = j === q.a ? 'ok' : (j === pick ? 'no' : ''); else if (pick === j) c = 'sel'; return `<button class="opt ${c}" data-opt="${j}" ${revealed ? 'disabled' : ''}>${'abcd'[j]}) ${esc(o)}</button>`; }).join('')}
  ${revealed ? `<p class="${pick === q.a ? 'ok' : 'no'}"><b>${pick === q.a ? 'Correct.' : 'Wrong. Correct answer: ' + 'abcd'[q.a] + ') ' + esc(q.o[q.a])}</b></p><p class="small mute">Reference: ${esc(q.r)}${q.x ? '. ' + esc(q.x) : ''}</p>` : ''}
