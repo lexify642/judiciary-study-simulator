@@ -102,58 +102,44 @@ const qtype = q => {
  return 'Definition / concept';
 };
 
-// ---------- plan ----------
-// Sessions are packed into days of S.hrs hours. Task ids are stable (exam|round|subject|n) so ticks survive a change of hours.
-const planSubjects = ex => Object.entries(EXAMS[ex].w).filter(([s, w]) => w >= 3).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+// ---------- plan: one subject (or one act) per day ----------
+const ACTS = {
+ women: [['W1', 'POCSO Act, 2012', /POCSO/i], ['W2', 'Juvenile Justice Act, 2015', /^JJ/i], ['W3', 'Domestic Violence Act, 2005', /^DV/i], ['W4', 'Dowry Prohibition Act, 1961 and Rules, 1985', /Dowry/i], ['W5', 'Prohibition of Child Marriage Act, 2006', /Child marriage/i], ['W6', 'POSH Act, 2013', /POSH/i], ['W7', 'PCPNDT Act, 1994', /PCPNDT/i], ['W8', 'Indecent Representation of Women Act and Young Persons Act', /Indecent|Young/i]],
+ spl: [['X1', 'Prevention of Corruption Act, 1988', /^PC Act/], ['X2', 'National Security Act, 1980', /^NSA/], ['X3', 'NDPS Act, 1985', /NDPS/], ['X4', 'SC/ST (Prevention of Atrocities) Act, 1989', /SC\/ST/], ['X5', 'Arms Act, 1959', /Arms/], ['X6', 'Motor Vehicles Act, 1988', /Motor/], ['X7', 'Information Technology Act, 2000', /^IT Act/], ['X8', 'Right to Information Act, 2005', /RTI/], ['X9', 'NIA Act, 2008', /NIA/], ['X10', 'Prevention of Damage to Public Property Act, 1984', /Public property/i], ['X11', 'Wild Life (Protection) Act, 1972', /Wild/], ['X12', 'BUDS Act, 2019', /BUDS/], ['X13', 'Food Safety and Standards Act, 2006', /Food/], ['X14', 'Probation of Offenders Act, 1958', /Probation/], ['X15', 'Explosives Act and Essential Commodities Act', /Explosive|Essential/], ['X16', 'Senior Citizens Act, 2007', /Senior/]],
+ mpacts: [['M1,M2,M3', 'MP Excise Act, MP Rajya Suraksha Adhiniyam, MP Lok Seva Guarantee Act', /Excise|Rajya|Lok Seva/], ['M4,M5,M6', 'MP Govansh Vadh Pratishedh, MP Vishesh Nyayalaya Adhiniyam, MP ESMA', /Govansh|Vishesh|ESMA/]],
+};
+const qkey = q => q.k || q.t;
+function planUnits(ex) {
+ const sub = s => ({ key: s, s, title: SUBJ[s].n });
+ const act = (s, a) => ({ key: s + ':' + a[0], s, title: a[1], notes: a[0].split(','), re: a[2] });
+ if (ex === 'adpo') return ['bns', 'bnss', 'bsa', 'const', 'gk'].map(sub).concat(ACTS.women.map(a => act('women', a)), ACTS.spl.map(a => act('spl', a)), ACTS.mpacts.map(a => act('mpacts', a)), [sub('comp')]);
+ return Object.entries(EXAMS[ex].w).filter(([s, w]) => w >= 3).sort((a, b) => b[1] - a[1]).map(x => sub(x[0]));
+}
+const planSubjects = ex => [...new Set(planUnits(ex).map(u => u.s))];
 const dayIndex = () => Math.floor((parseDay(todayStr()) - parseDay(S.start)) / 864e5) + 1;
-function subjSessions(ex, s, round) {
- const out = [], sub = SUBJ[s].sh, id = k => ex + '|' + round + '|' + s + '|' + k;
- if (round === 1) {
-  const T = D.notes[s] || [];
-  let chunk = [], mins = 0, k = 0;
-  const push = () => { if (chunk.length) { out.push({ id: id('n' + k++), s, min: Math.max(30, Math.round(mins / 5) * 5), title: 'Notes: ' + chunk.join('; '), act: 'notes:' + s }); chunk = []; mins = 0; } };
-  for (const t of T) { const m = Math.min(60, Math.max(20, ((t.chart && (t.chart.rows || t.chart.boxes) || []).length) * 4)); if (mins + m > 60) push(); chunk.push(t.title); mins += m; }
-  push();
-  if (!T.length) out.push({ id: id('n0'), s, min: 45, title: 'Bare act reading: ' + SUBJ[s].n, act: 'notes:' + s });
-  const n = D.pyq.filter(q => q.e === ex && q.s === s).length;
-  if (n) for (let a = 0, k2 = 0; a < n; a += 40, k2++) out.push({ id: id('p' + k2), s, min: Math.round(Math.min(40, n - a) * 1.5 / 5) * 5 || 15, title: 'Solve ' + EXAMS[ex].sh + ' PYQs of ' + sub + ' (' + (a + 1) + ' to ' + Math.min(n, a + 40) + ' of ' + n + ') and read explanations', act: 'pyq:' + ex + ':' + s });
-  else out.push({ id: id('p0'), s, min: 45, title: 'Solve ' + sub + ' PYQs from other exams', act: 'prac:' + s });
-  out.push({ id: id('x'), s, min: 30, title: 'Practice: 20 exam-style questions on ' + sub, act: 'prac:' + s });
-  out.push({ id: id('f'), s, min: 30, title: 'Revise the ' + sub + ' PYQ fact sheet', act: 'fact:' + s });
-  out.push({ id: id('t'), s, min: 30, title: sub + ' test: 25 questions in 30 minutes (target 90%)', act: 'test:' + s });
- } else {
-  out.push({ id: id('f'), s, min: 30, title: 'Revision: ' + sub + ' notes and fact sheet', act: 'fact:' + s });
-  out.push({ id: id('w'), s, min: 30, title: 'Redo wrong and unseen ' + sub + ' questions', act: 'q:' + s + ':30:wrongfirst' });
-  out.push({ id: id('t'), s, min: 30, title: sub + ' test: 25 questions (target 90%)', act: 'test:' + s });
- }
- return out;
+function dayUnit(ex, day) {
+ const U = planUnits(ex), cyc = U.length + 1, round = Math.floor((day - 1) / cyc) + 1, k = (day - 1) % cyc;
+ return k === U.length ? { mock: true, round, key: 'mock', title: 'Real-pattern mock and analysis', s: '' } : Object.assign({ round }, U[k]);
 }
-function buildPlan(ex, uptoDay) {
- const cap = Math.max(60, Math.round((S.hrs || 3) * 60)), subs = planSubjects(ex), days = [];
- let cur = [], used = 0, round = 1;
- const flush = () => { days.push(cur); cur = []; used = 0; };
- const add = x => { if (used && used + x.min > cap) flush(); cur.push(x); used += x.min; if (used >= cap) flush(); };
- while (days.length < uptoDay && round < 12) {
-  for (const s of subs) { for (const x of subjSessions(ex, s, round)) add(x); if (days.length >= uptoDay) break; }
-  if (days.length >= uptoDay) break;
-  if (used) flush();
-  add({ id: ex + '|' + round + '|mock', s: '', min: EXAMS[ex].min, title: 'Full real-pattern mock for ' + EXAMS[ex].sh + ' under exam timing', act: 'mock:' + ex });
-  add({ id: ex + '|' + round + '|ana', s: '', min: 45, title: 'Analyse the mock: every wrong and skipped question, then a weak-area quiz', act: 'progress' });
-  if (used) flush();
-  round++;
+const unitQs = (u, list) => list.filter(q => q.s === u.s && (!u.re || u.re.test(qkey(q))));
+function unitNotes(u) { const T = D.notes[u.s] || []; return u.notes ? T.filter(t => u.notes.includes(t.id)) : T; }
+// What to study and why: topics ranked by how often they were asked, with sections and papers.
+function studyList(u) {
+ const P = unitQs(u, D.pyq), prac = unitQs(u, D.prac);
+ const g = {};
+ for (const q of P) { const o = g[q.t] = g[q.t] || { n: 0, papers: new Set(), refs: new Set(), ex: {} }; o.n++; o.papers.add((q.e === 'mh' ? 'MH ' : 'MPCJ ') + q.y); o.refs.add(q.r); o.ex[q.e] = (o.ex[q.e] || 0) + 1; }
+ const nPapers = new Set(D.pyq.filter(q => q.s === u.s).map(q => q.e + q.y)).size || 1;
+ const rows = Object.entries(g).sort((a, b) => b[1].n - a[1].n).map(([t, o]) => ({ t, n: o.n, hot: o.papers.size >= 3 || o.papers.size >= nPapers / 3, refs: [...o.refs].slice(0, 5), why: 'Asked ' + o.n + ' time' + (o.n > 1 ? 's' : '') + ' (' + Object.entries(o.ex).map(([e, c]) => (e === 'mh' ? 'MH JMFC ' : 'MPCJ ') + c).join(', ') + '): ' + [...o.papers].sort().slice(-4).join(', ') }));
+ // Sections from the notes that the PYQs have not covered yet, with practice-bank weight.
+ const secRows = [];
+ for (const t of unitNotes(u)) for (const r of (t.chart && t.chart.rows) || []) {
+  const prov = String(r[0]).replace(/\*\*/g, ''); if (!/^(S\.|Ss\.|Art|O\.|Order|Rule|Chapter|Sections?|IRWA|YPHPA|ECA|Explosives|Explosives Act)/i.test(prov) && !/^S\./.test(prov)) continue;
+  const nums = (prov.match(/\d+[A-Z]?/g) || []).slice(0, 3);
+  const hits = prac.filter(q => nums.some(n => new RegExp('(^|[^0-9])' + n + '([^0-9]|$)').test(q.r))).length;
+  secRows.push({ prov, gist: String(r[1]).replace(/\*\*/g, '').slice(0, 170), hits, note: t.title });
  }
- return days;
-}
-function dayPlan(ex, day) {
- const days = buildPlan(ex, day + 1), T0 = days[day - 1] || [];
- let [h, m] = (S.t0 || '07:00').split(':').map(Number); let t = h * 60 + m;
- const tasks = [];
- T0.forEach((x, i) => { if (i && (S.hrs || 3) >= 3 && T0[i - 1].min >= 45) { tasks.push({ at: t, min: 10, title: 'Short break', brk: 1 }); t += 10; } tasks.push(Object.assign({ at: t }, x)); t += x.min; });
- const subs = [...new Set(T0.map(x => x.s).filter(Boolean))];
- const title = subs.length ? subs.map(s => SUBJ[s].sh).join(' + ') : (T0.length ? 'Mock and analysis' : 'Rest day');
- const back = days.slice(0, day - 1).flat().filter(x => !S.tasks[x.id]);
- const subjDays = s => days.filter(d => d.some(x => x.s === s)).length;
- return { title, subs, tasks, back, subjDays };
+ secRows.sort((a, b) => b.hits - a.hits);
+ return { rows, secRows, nP: P.length, nPrac: prac.length };
 }
 
 // ---------- focus ----------
@@ -171,7 +157,7 @@ function focusList(ex) {
 
 // ---------- rendering ----------
 const app = $('#app');
-let SCOPE = 'all', SUBTAB = 'notes', QZ = null;
+let NOTEONLY = null, SCOPE = 'all', SUBTAB = 'notes', QZ = null;
 function setNav(h) { document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h)); }
 function route() {
  let h = location.hash.slice(1) || 'today';
@@ -201,41 +187,76 @@ function countdown(ex) {
  return '<div class="big">' + (d > 0 ? d + ' days' : 'Exam passed') + '</div><div class="mute small">' + esc(E.dl) + '</div>';
 }
 
+let VIEWDAY = 0;
 function vToday() {
- const ex = S.exam, E = EXAMS[ex], day = Math.max(1, dayIndex()), P = dayPlan(ex, day);
- const real = P.tasks.filter(t => !t.brk), done = real.filter(t => S.tasks[t.id]).length;
- const f = focusList(ex).slice(0, 3);
- const total = buildPlan(ex, 400);
- const cycleEnd = total.findIndex(d => d.some(x => x.id === ex + '|1|mock')) + 1;
- const row = t => t.brk ? `<div class="task"><span></span><div class="mute"><span class="time">${hm(t.at)}</span> · Short break (10 min)</div><span></span></div>` :
-  `<div class="task ${S.tasks[t.id] ? 'done' : ''}"><input type="checkbox" data-tick="${esc(t.id)}" ${S.tasks[t.id] ? 'checked' : ''} aria-label="Mark done"><div>${t.at !== undefined ? `<span class="time">${hm(t.at)} – ${hm(t.at + t.min)}</span>` : `<span class="time">${t.min} min</span>`}<div class="tt">${esc(t.title)}</div></div><button class="btn alt" data-act="${esc(t.act)}" data-task="${esc(t.id)}">Start</button></div>`;
- app.innerHTML = `
- <section class="hero"><div class="two" style="padding-top:18px">
-  <div><p class="mute small" style="margin:0">${esc(E.n)} · Day ${day} of your plan · ${S.hrs} hours a day</p>
-   <h1>${esc(P.title)}</h1>
-   <p class="mute">${done} of ${real.length} sessions done today.${P.back.length ? ' ' + P.back.length + ' sessions are pending from earlier days (listed below the schedule).' : ''}</p>
-   <div class="bar" style="background:rgba(255,255,255,.2)"><i style="width:${pct(done, real.length)}%;background:#fff"></i></div></div>
-  <div class="card"><div class="mute small">Exam</div>${countdown(ex)}<p class="small mute" style="margin:.6em 0 0">${esc(E.pat)}</p></div>
- </div></section>
- <div class="two">
-  <div class="card"><div class="row" style="justify-content:space-between"><h2 style="margin:0">Today's sessions</h2>
-   <span class="row small"><label for="hrs">Hours a day</label><select class="s" id="hrs">${[1, 1.5, 2, 2.5, 3, 3.5, 4, 5, 6].map(h => `<option ${+S.hrs === h ? 'selected' : ''} value="${h}">${h}</option>`).join('')}</select>
-   <label for="t0">Start</label><input id="t0" type="time" value="${esc(S.t0)}"></span></div>
-   <div style="margin-top:8px">${P.tasks.length ? P.tasks.map(row).join('') : '<p class="mute">Nothing scheduled.</p>'}</div>
-   ${P.back.length ? `<details style="margin-top:10px"><summary>Pending from earlier days (${P.back.length})</summary>${P.back.slice(0, 15).map(row).join('')}</details>` : ''}
-  </div>
-  <div>
-   <div class="card"><h3>Where to focus</h3>${f.map(x => `<p style="margin:.5em 0"><a href="#s-${x.s}" data-scope="exam">${esc(SUBJ[x.s].sh)}</a> <span class="mute small">· about ${x.w} questions in the paper · ${esc(x.why)}</span></p>`).join('')}</div>
-   <div class="card" style="margin-top:14px"><h3>Your plan at ${S.hrs} hours a day</h3>
-    <p class="small mute">First full round of all subjects takes <b>${cycleEnd} days</b>, ending with a real-pattern mock. Then revision rounds repeat with tests. Change hours any time: finished sessions stay ticked.</p>
-    <label class="small" for="sd">Plan start date</label><br><input id="sd" type="date" value="${esc(S.start)}">
-    <details style="margin-top:10px"><summary>Days per subject</summary><ul class="small">${planSubjects(ex).map(s => `<li>${esc(SUBJ[s].sh)}: ${P.subjDays(s) > 0 ? '' : ''}${total.filter(d => d.some(x => x.s === s && x.id.split('|')[1] === '1')).length} day(s)</li>`).join('')}</ul></details>
-    <p class="small mute" id="sync">Progress is saved in this browser. Use backup in My progress to move it to another device.</p></div>
-  </div>
- </div>`;
+ const ex = S.exam, E = EXAMS[ex], today = Math.max(1, dayIndex()), day = VIEWDAY || today, u = dayUnit(ex, day);
+ const H = S.hrs || 3, M = Math.round(H * 60);
+ let [h0, m0] = (S.t0 || '07:00').split(':').map(Number); let t = h0 * 60 + m0;
+ const id = k => ex + '|' + u.round + '|' + u.key + '|' + k;
+ const blocks = [];
+ const blk = (k, share, title) => { const min = Math.max(10, Math.round(M * share / 5) * 5); blocks.push({ id: id(k), at: t, min, title }); t += min; };
+ const units = planUnits(ex), cyc = units.length + 1;
+ const nav = `<div class="row">${day > 1 ? `<button class="btn alt" id="dprev">← Day ${day - 1}</button>` : ''}<select class="s" id="djump" aria-label="Jump to day">${Array.from({ length: cyc }, (_, i) => { const d = (u.round - 1) * cyc + i + 1, x = dayUnit(ex, d); return `<option value="${d}" ${d === day ? 'selected' : ''}>Day ${d}: ${esc(x.title)}</option>`; }).join('')}</select><button class="btn alt" id="dnext">Day ${day + 1} →</button>${day !== today ? `<button class="btn" id="dtoday">Back to today (day ${today})</button>` : ''}</div>`;
+ const hero = (title, sub) => `<section class="hero"><div class="two" style="padding-top:18px"><div><p class="mute small" style="margin:0">${esc(E.n)} · Day ${day}${day === today ? ' (today)' : ''} · ${H} hours${u.round > 1 ? ' · Revision round ' + u.round : ''}</p><h1>${esc(title)}</h1><p class="mute">${sub}</p></div><div class="card"><div class="mute small">Exam</div>${countdown(ex)}<p class="small mute" style="margin:.6em 0 0">${esc(E.pat)}</p></div></div></section>`;
+ const tick = b => `<input type="checkbox" data-tick="${esc(b.id)}" ${S.tasks[b.id] ? 'checked' : ''} aria-label="Mark step done">`;
+ const settings = `<div class="card" style="margin-top:14px"><h3>Day settings</h3><div class="row small"><label for="hrs">Hours a day</label><select class="s" id="hrs">${[3, 3.5, 4].map(x => `<option ${+H === x ? 'selected' : ''} value="${x}">${x}</option>`).join('')}</select><label for="t0">Start</label><input id="t0" type="time" value="${esc(S.t0)}"><label for="sd">Day 1 was</label><input id="sd" type="date" value="${esc(S.start)}"></div><p class="small mute">One ${ex === 'adpo' ? 'subject or act' : 'subject'} per day, in this order. Full cycle: ${units.length} days + 1 mock day, then the same cycle again as revision rounds.</p></div>`;
+ if (u.mock) {
+  blk('m', E.min / M > 1 ? 1 : E.min / M, 'Real-pattern full mock under exam timing'); blk('a', 0.25, 'Analyse the mock and redo every wrong answer');
+  app.innerHTML = hero('Mock day', 'A full paper built like the real one, then analysis.') + nav + `<div class="card" style="margin-top:14px">${blocks.map((b, i) => `<div class="task ${S.tasks[b.id] ? 'done' : ''}">${tick(b)}<div><span class="time">${hm(b.at)} – ${hm(b.at + b.min)}</span><div class="tt">${esc(b.title)}</div></div><button class="btn alt" data-act="${i ? 'progress' : 'mock:' + ex}" data-task="${esc(b.id)}">Start</button></div>`).join('')}</div>` + settings;
+  return bindToday(day);
+ }
+ const SL = studyList(u), pyqs = unitQs(u, D.pyq), prac = unitQs(u, D.prac), notes = unitNotes(u);
+ const pst = stat(pyqs), xst = stat(prac);
+ const pyqDone = !pyqs.length || pst.a >= pyqs.length * 0.8;
+ blk('s', 0.4, 'Study'); blk('p', 0.3, 'PYQs'); blk('x', 0.22, 'Practice'); blk('r', 0.08, 'Review');
+ const [B1, B2, B3, B4] = blocks;
+ const exCount = e => pyqs.filter(q => q.e === e).length;
+ const studyTable = SL.rows.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Topic</th><th>Sections asked</th><th>Why study it</th></tr></thead><tbody>${SL.rows.slice(0, 20).map(r => `<tr><td><b>${esc(r.t)}</b>${r.hot ? ' <span class="chip">Hot</span>' : ''}</td><td>${r.refs.map(esc).join(', ')}</td><td class="small">${esc(r.why)}</td></tr>`).join('')}</tbody></table></div>${SL.rows.length > 20 ? `<p class="small mute">+ ${SL.rows.length - 20} more topics asked once each. See Question patterns in the subject page.</p>` : ''}` : '';
+ const secTable = SL.secRows.length ? `<details ${SL.rows.length ? '' : 'open'}><summary>Sections to cover from the notes${SL.rows.length ? ' (not yet asked much, but in syllabus)' : ''}</summary><div class="scroll"><table class="stack"><thead><tr><th>Provision</th><th>Key point</th><th>Why</th></tr></thead><tbody>${SL.secRows.slice(0, 30).map(r => `<tr><td><b>${esc(r.prov)}</b></td><td class="small">${esc(r.gist)}${r.gist.length >= 170 ? '…' : ''}</td><td class="small">${r.hits ? r.hits + ' practice question' + (r.hits > 1 ? 's' : '') + ' test this' : 'Syllabus section; likely one-liner question'}</td></tr>`).join('')}</tbody></table></div></details>` : '';
+ app.innerHTML = hero(u.title, `Your task today: revise this ${u.key.includes(':') ? 'act' : 'subject'} from the high-yield list, solve every past question on it from all exams, then practise exam-level questions. ${pyqs.length} PYQs and ${prac.length} practice questions today.`) + nav + `
+ <div class="card" style="margin-top:14px"><div class="task ${S.tasks[B1.id] ? 'done' : ''}">${tick(B1)}<div><span class="time">Step 1 · ${hm(B1.at)} – ${hm(B1.at + B1.min)}</span><h2 class="tt" style="margin:.2em 0">What to study and why</h2>
+  <p class="small mute">${SL.rows.length ? 'Topics ranked by how many times they were asked in real MPCJ and MH JMFC papers. Revise "Hot" ones first: they appeared in several papers and are likely again.' : 'No past papers have questions on this yet, so the list comes from the syllabus sections in the notes, ranked by how many exam-level practice questions test them.'}</p></div>
+  <button class="btn alt" data-act="notesu:${esc(u.s)}:${esc((u.notes || []).join(','))}" data-task="${esc(B1.id)}">Open notes</button></div>
+  ${studyTable}${secTable}
+  <p class="small mute">Notes for today: ${notes.map(n => esc(n.title)).join('; ') || 'read the bare act'}.</p></div>
+ <div class="card" style="margin-top:14px"><div class="task ${S.tasks[B2.id] ? 'done' : ''}">${tick(B2)}<div><span class="time">Step 2 · ${hm(B2.at)} – ${hm(B2.at + B2.min)}</span><h2 class="tt" style="margin:.2em 0">Solve the PYQs from all exams (${pyqs.length})</h2>
+  <p class="small mute">${pyqs.length ? `MPCJ: ${exCount('mpcj')} · MH JMFC: ${exCount('mh')}. Done ${pst.a} of ${pyqs.length}, accuracy ${pst.a ? pst.acc + '%' : '–'}. Read the explanation after each answer.` : 'No PYQs exist yet for this. Go straight to practice.'}</p></div>
+  <button class="btn ${pyqDone ? 'alt' : ''}" data-act="upyq:${esc(u.key)}" data-task="${esc(B2.id)}" ${pyqs.length ? '' : 'disabled'}>${pst.a ? 'Continue' : 'Start'}</button></div></div>
+ <div class="card" style="margin-top:14px"><div class="task ${S.tasks[B3.id] ? 'done' : ''}">${tick(B3)}<div><span class="time">Step 3 · ${hm(B3.at)} – ${hm(B3.at + B3.min)}</span><h2 class="tt" style="margin:.2em 0">Practice at real exam level (${prac.length})</h2>
+  <p class="small mute">${pyqDone ? `New questions in the same style as the real papers (section recall, time limits, statements, case law). Done ${xst.a} of ${prac.length}, accuracy ${xst.a ? xst.acc + '%' : '–'}.` : 'Unlocks after you finish at least 80% of the PYQs in step 2.'}</p></div>
+  <button class="btn" data-act="uprac:${esc(u.key)}" data-task="${esc(B3.id)}" ${pyqDone && prac.length ? '' : 'disabled'}>Start</button></div>
+  ${pyqDone ? `<div class="row" id="genrow" hidden><button class="btn acc" data-act="ugen:${esc(u.key)}">Generate 10 more exam-level questions</button><span class="small mute" id="genmsg">Claude writes fresh questions modelled on today's real PYQs.</span></div>` : (pyqs.length ? '<p class="small"><button class="btn alt" data-act="uprac:' + esc(u.key) + '">Open practice anyway</button></p>' : '')}</div>
+ <div class="card" style="margin-top:14px"><div class="task ${S.tasks[B4.id] ? 'done' : ''}">${tick(B4)}<div><span class="time">Step 4 · ${hm(B4.at)} – ${hm(B4.at + B4.min)}</span><h2 class="tt" style="margin:.2em 0">Review your mistakes</h2><p class="small mute">Redo every question you got wrong today until it is right.</p></div>
+  <button class="btn alt" data-act="uwrong:${esc(u.key)}" data-task="${esc(B4.id)}">Start</button></div></div>` + settings;
+ bindToday(day);
+ sampleReady().then(ok => { const g = $('#genrow'); if (ok && g) g.hidden = false; });
+}
+function bindToday(day) {
+ const go = d => { VIEWDAY = Math.max(1, d); vToday(); scrollTo(0, 0); };
+ const b = (id, f) => { const el = $('#' + id); if (el) el.addEventListener('click', f); };
+ b('dprev', () => go(day - 1)); b('dnext', () => go(day + 1)); b('dtoday', () => { VIEWDAY = 0; vToday(); });
+ const dj = $('#djump'); if (dj) dj.addEventListener('change', e => go(+e.target.value));
  $('#t0').addEventListener('change', e => { S.t0 = e.target.value || '07:00'; save(); vToday(); });
  $('#hrs').addEventListener('change', e => { S.hrs = +e.target.value; save(); vToday(); });
- $('#sd').addEventListener('change', e => { if (e.target.value) { S.start = e.target.value; save(); vToday(); } });
+ $('#sd').addEventListener('change', e => { if (e.target.value) { S.start = e.target.value; VIEWDAY = 0; save(); vToday(); } });
+}
+let SAMPLE = null, sampleP = null;
+function sampleReady() { if (!sampleP) sampleP = (async () => { try { const use = window.claude && window.claude.use; if (!use) return false; SAMPLE = await use('sample'); return !!SAMPLE; } catch (e) { return false; } })(); return sampleP; }
+const unitByKey = (ex, key) => planUnits(ex).find(u => u.key === key) || { key, s: key, title: SUBJ[key] ? SUBJ[key].n : key };
+async function genQuestions(u) {
+ const msg = $('#genmsg'); if (msg) msg.textContent = 'Writing questions…';
+ const ex = shuffle(unitQs(u, D.pyq)).slice(0, 6).concat(shuffle(unitQs(u, D.prac)).slice(0, 4));
+ const prompt = `You write MCQs for Indian judicial service and prosecution prelims (MP Civil Judge, Maharashtra JMFC, MP ADPO). Topic: ${u.title}. Use current law: BNS, BNSS and BSA 2023 section numbers for criminal law (in force 1 July 2024), and the Specific Relief Act as amended in 2018.
+Write 10 NEW questions at exactly the level and style of these real exam questions (do not copy them):
+${ex.map((q, i) => `${i + 1}. ${q.q} (a) ${q.o[0]} (b) ${q.o[1]} (c) ${q.o[2]} (d) ${q.o[3]} Answer: ${'abcd'[q.a]}`).join('\n')}
+Mix types: section/article recall, time limits and numbers, correct/incorrect statement, short fact situation, landmark case. Only facts you are certain of. Four options, one correct.
+Return JSON: {"questions":[{"topic":"...","ref":"section","q":"...","o":["a","b","c","d"],"a":0,"x":"one-line explanation"}]}`;
+ try {
+  const r = await SAMPLE.json(prompt, { modelTier: 'default' });
+  const L = ((r && r.questions) || []).filter(q => q && q.q && Array.isArray(q.o) && q.o.length === 4 && q.a >= 0 && q.a < 4).map((q, i) => ({ id: 'g-' + Date.now() + '-' + i, e: 'prac', y: 'Generated', s: u.s, k: '', t: String(q.topic || u.title), r: String(q.ref || ''), q: String(q.q), o: q.o.map(String), a: +q.a, x: String(q.x || '') + ' (AI-generated: verify against the bare act if unsure.)' }));
+  if (!L.length) throw 0;
+  startQuiz({ title: u.title + ': fresh practice', list: L, mode: 'learn' });
+ } catch (e) { if (msg) msg.textContent = e && e.code === 'rate_limited' ? 'Limit reached; try again later.' : 'Could not generate questions right now.'; }
 }
 
 function subjCard(ex, s) {
@@ -266,9 +287,10 @@ function vSubjects() {
 }
 
 function renderNotes(s) {
- const T = D.notes[s] || [];
+ let T = D.notes[s] || [], only = '';
+ if (NOTEONLY && NOTEONLY.s === s) { const f = T.filter(t => NOTEONLY.ids.includes(t.id)); if (f.length) { T = f; only = `<p class="small">Showing today's act only. <button class="btn alt" data-act="notesall">Show all ${esc(SUBJ[s].sh)} topics</button></p>`; } }
  if (!T.length) return '<p class="mute">No notes for this subject yet.</p>';
- return `<div class="row" style="margin-bottom:8px">${T.map((t, i) => `<a class="chip" href="#s-${s}" data-jump="n${i}">${esc(t.title)}</a>`).join('')}</div>` +
+ return only + `<div class="row" style="margin-bottom:8px">${T.map((t, i) => `<a class="chip" href="#s-${s}" data-jump="n${i}">${esc(t.title)}</a>`).join('')}</div>` +
  T.map((t, i) => {
   const c = t.chart || {}; let body = '';
   if (c.type === 'flow') body = '<table class="stack"><thead><tr><th>Point</th><th>Details</th></tr></thead><tbody>' + c.rows.map(r => `<tr><td><b>${md(r[0])}</b></td><td>${md(r[1])}</td></tr>`).join('') + '</tbody></table>';
@@ -468,7 +490,7 @@ function vMocks() {
   <div class="card"><h3>Actual past paper</h3><p class="small mute">${years.length ? 'Sit a real paper with its original questions.' : 'No ADPO papers uploaded yet.'}</p>${years.length ? `<select class="s" id="papy" aria-label="Year">${years.map(y => `<option>${esc(y)}</option>`).join('')}</select> <button class="btn" id="papgo">Start</button>` : ''}</div>
  </div>
  <h2 style="margin-top:26px">Mock history</h2>
- ${H.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Test</th><th>Score</th><th>%</th><th>Right / wrong / skipped</th></tr></thead><tbody>${H.map(m => `<tr><td>${esc(new Date(m.at).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }))}</td><td>${esc(m.title)}</td><td>${m.score} / ${m.max}</td><td><b class="${m.p >= 90 ? 'ok' : 'no'}">${m.p}%</b></td><td>${m.c} / ${m.w} / ${m.sk}</td></tr>`).join('')}</tbody></table></div>` : '<p class="mute">No mocks yet. Your first full mock is on day ' + (planSubjects(ex).length + 1) + ' of the plan, but you can take one any time.</p>'}`;
+ ${H.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Test</th><th>Score</th><th>%</th><th>Right / wrong / skipped</th></tr></thead><tbody>${H.map(m => `<tr><td>${esc(new Date(m.at).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }))}</td><td>${esc(m.title)}</td><td>${m.score} / ${m.max}</td><td><b class="${m.p >= 90 ? 'ok' : 'no'}">${m.p}%</b></td><td>${m.c} / ${m.w} / ${m.sk}</td></tr>`).join('')}</tbody></table></div>` : '<p class="mute">No mocks yet. Your first full mock is on day ' + (planUnits(ex).length + 1) + ' of the plan, but you can take one any time.</p>'}`;
  $('#secgo').addEventListener('click', () => startTest($('#secs').value));
  const pg = $('#papgo'); if (pg) pg.addEventListener('click', () => startPaper(ex, $('#papy').value));
 }
@@ -624,7 +646,7 @@ app.addEventListener('click', e => {
  if (!t) return;
  if (t.dataset.tab) { SUBTAB = t.dataset.tab; SF = newF(); vSubject(CUR); scrollTo(0, 0); return; }
  if (t.dataset.scopeSet) { SCOPE = t.dataset.scopeSet; SF = newF(); vSubject(CUR); return; }
- if (t.dataset.scope) { SCOPE = t.dataset.scope; SUBTAB = 'notes'; CUR = null; return; }
+ if (t.dataset.scope) { SCOPE = t.dataset.scope; SUBTAB = 'notes'; CUR = null; NOTEONLY = null; return; }
  if (t.dataset.pg) { if (BR) { BR.f.page += +t.dataset.pg; BR.rerender(); } scrollTo(0, 0); return; }
  if (t.dataset.jump) { e.preventDefault(); const el = document.getElementById(t.dataset.jump); if (el) el.scrollIntoView(); return; }
  const a = t.dataset.act, task = t.dataset.task, p = a.split(':');
@@ -641,6 +663,22 @@ app.addEventListener('click', e => {
  if (p[0] === 'weak') return startWeak(p[1], task);
  if (p[0] === 'paper') return startPaper(p[1], p.slice(2).join(':'), task);
  if (p[0] === 'wrong') { const L = shuffle(ALL.filter(q => EXAMS[p[1]].w[q.s] && S.ans[q.id] && !S.ans[q.id][3])).slice(0, 25); startQuiz({ title: 'Mistakes quiz', list: L, mode: 'learn', task }); return; }
+ const unitQuiz = (key, kind) => {
+  const u = unitByKey(S.exam, key), P = unitQs(u, D.pyq), R = unitQs(u, D.prac);
+  const order = L => { const sh = shuffle(L); return sh.filter(q => !S.ans[q.id]).concat(sh.filter(q => S.ans[q.id] && !S.ans[q.id][3]), sh.filter(q => S.ans[q.id] && S.ans[q.id][3])); };
+  let L, title;
+  if (kind === 'pyq') { L = order(P); title = u.title + ': PYQs from all exams'; }
+  else if (kind === 'prac') { L = order(R); title = u.title + ': exam-level practice'; }
+  else { L = shuffle(P.concat(R).filter(q => S.ans[q.id] && !S.ans[q.id][3])); title = u.title + ': my mistakes'; }
+  if (!L.length) { if (task) { S.tasks[task] = Date.now(); save(); vToday(); } return; }
+  startQuiz({ title, list: L, mode: 'learn', task });
+ };
+ if (p[0] === 'upyq') return unitQuiz(p.slice(1).join(':'), 'pyq');
+ if (p[0] === 'uprac') return unitQuiz(p.slice(1).join(':'), 'prac');
+ if (p[0] === 'uwrong') return unitQuiz(p.slice(1).join(':'), 'wrong');
+ if (p[0] === 'ugen') { if (SAMPLE) genQuestions(unitByKey(S.exam, p.slice(1).join(':'))); return; }
+ if (p[0] === 'notesu') { NOTEONLY = p[2] ? { s: p[1], ids: p[2].split(',') } : null; SCOPE = 'exam'; SUBTAB = 'notes'; if (location.hash === '#s-' + p[1]) vSubject(p[1]); else location.hash = 's-' + p[1]; return; }
+ if (a === 'notesall') { NOTEONLY = null; vSubject(CUR); return; }
  if (a === 'progress') { if (task) S.tasks[task] = Date.now(); save(); location.hash = 'progress'; return; }
 });
 app.addEventListener('change', e => {

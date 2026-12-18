@@ -1,0 +1,195 @@
+cpc|Decree|S.2(2)|Which of the following is a "deemed decree" under S.2(2) CPC?|Dismissal of suit for default|Rejection of plaint|Order of remand|Order granting temporary injunction|b|Rejection of plaint and determination under S.144 are deemed decrees; dismissal for default is expressly excluded.
+cpc|Res judicata|S.11|Explanation IV to S.11 CPC deals with:|constructive res judicata|representative suits|competent court|public rights|a|Any matter which might and ought to have been made a ground of defence or attack is deemed directly and substantially in issue.
+cpc|Res sub judice|S.10|S.10 CPC (stay of suit) does NOT prevent:|trial of subsequent suit|passing of interim orders in the subsequent suit|filing of written statement|framing of issues|b|Interim orders such as injunction can still be passed (Indian Bank v. Maharashtra State Co-op Marketing Federation).
+cpc|Place of suing|S.16|A suit for recovery of immovable property must be instituted where:|the defendant resides|the plaintiff resides|the property is situate|the cause of action arose|c|S.16(a).
+cpc|Place of suing|S.21|An objection to territorial jurisdiction shall not be allowed by an appellate court unless taken at the earliest opportunity in the court of first instance and:|there has been a consequent failure of justice|the suit was decreed|the defendant was ex parte|the High Court permits|a|S.21(1).
+cpc|Notice|S.80|Notice under S.80 CPC before suing the Government must give a period of:|30 days|60 days|90 days|2 months exclusive of holidays|b|Two months; S.80(2) allows urgent suits with leave of court without notice.
+cpc|Summons|O.V R.1|Summons to the defendant shall direct him to file written statement within:|15 days|30 days|60 days|90 days|b|O.V R.1; extendable up to 90 days under O.VIII R.1.
+cpc|Written statement|O.VIII R.1|Under O.VIII R.1 CPC, the outer limit for filing written statement in an ordinary civil suit (Kailash v. Nanhku) is:|mandatory 90 days|directory, ordinarily 90 days|30 days strictly|120 days mandatory|b|Directory in ordinary suits; mandatory 120 days only in commercial suits.
+cpc|Pleadings|O.VI R.17|Amendment of pleadings after commencement of trial is allowed only if the court concludes that:|the other side consents|despite due diligence the party could not have raised it before trial|it adds a new cause of action|it is filed within 30 days|b|Proviso to O.VI R.17 (2002).
+cpc|Plaint|O.VII R.11|Which is NOT a ground for rejection of plaint under O.VII R.11?|no cause of action disclosed|relief undervalued and not corrected|suit barred by law on the face of plaint|plaintiff has a weak case on merits|d|Rejection is on the plaint averments alone.
+cpc|Plaint|O.VII R.10|Return of plaint is provided for when:|plaint is undervalued|court lacks jurisdiction|plaint is not signed|court fee is short|b|O.VII R.10.
+cpc|Appearance|O.IX R.13|An application to set aside an ex parte decree is made under:|O.IX R.9|O.IX R.13|O.XLI R.21|O.XLVII R.1|b|Limitation 30 days (Art. 123).
+cpc|Appearance|O.IX R.9|Where a suit is dismissed under O.IX R.8 (plaintiff absent), a fresh suit on the same cause of action is:|maintainable|barred, but plaintiff may apply to restore|maintainable with leave|maintainable after 30 days|b|O.IX R.9.
+cpc|Injunction|O.XXXIX R.1|Which is NOT one of the three tests for a temporary injunction?|prima facie case|balance of convenience|irreparable injury|the suit is valued above ₹1 lakh|d|Dalpat Kumar v. Prahlad Singh.
+cpc|Injunction|O.XXXIX R.2A|Disobedience of an injunction is dealt with under:|O.XXXIX R.1|O.XXXIX R.2A|O.XL R.1|S.151|b|Attachment of property and civil prison up to 3 months.
+cpc|Receiver|O.XL|Appointment of receiver is provided in:|O.XXXVIII|O.XXXIX|O.XL|O.XLI|c|O.XL R.1.
+cpc|Attachment before judgment|O.XXXVIII R.5|Attachment before judgment can be ordered where the defendant:|is a minor|is about to dispose of property to obstruct execution|has filed written statement late|resides outside jurisdiction|b|O.XXXVIII R.5.
+cpc|Abatement|O.XXII R.3|On death of a sole plaintiff, if no application to bring legal representatives is made within time, the suit:|is dismissed|abates|continues|is adjourned sine die|b|Within 90 days (Art. 120); set aside abatement within 60 days (Art. 121).
+cpc|Commissions|O.XXVI R.9|A commission for local investigation is issued under:|O.XXVI R.1|O.XXVI R.9|O.XXVI R.13|O.XXVI R.18|b|R.9 local investigation; R.13 partition; R.11 accounts.
+cpc|Minors|O.XXXII R.7|A compromise on behalf of a minor without leave of the court is:|void|voidable at the instance of the minor|valid|illegal|b|O.XXXII R.7(2).
+cpc|Indigent persons|O.XXXIII|A suit by an indigent person is filed under:|O.XXXII|O.XXXIII|O.XXXIV|O.XXXVII|b|Pauper/indigent suits.
+cpc|Summary suits|O.XXXVII|In a summary suit, the defendant can defend only after obtaining:|consent of plaintiff|leave to defend|stay order|permission of High Court|b|O.XXXVII R.3.
+cpc|Interpleader|O.XXXV|An interpleader suit is filed by a person who:|claims the property himself|claims no interest other than charges and costs|is the defendant|is the Government|b|S.88 and O.XXXV.
+cpc|Execution|S.51|Arrest and detention in civil prison of a judgment-debtor for payment of money requires the court to be satisfied that he:|is poor|has means to pay and refuses or neglects|is a woman|owns land|b|Proviso to S.51; Jolly George Varghese.
+cpc|Execution|S.60|Which property is NOT liable to attachment under S.60 CPC?|bank deposit|salary up to the first ₹1,000 and two-thirds of the remainder|house of a trader|shares|b|S.60(1)(i).
+cpc|Execution|S.47|Questions relating to execution, discharge or satisfaction of decree are decided by:|a separate suit|the executing court|the appellate court|the High Court only|b|S.47.
+cpc|Execution|S.56|Arrest or detention of a woman in execution of a decree for money:|is allowed|is prohibited|allowed with HC permission|allowed for 15 days|b|S.56.
+cpc|Appeals|S.100|A second appeal to the High Court lies only on:|any question of fact|a substantial question of law|a question of valuation|leave of trial court|b|S.100.
+cpc|Appeals|S.96(4)|No appeal lies from a decree in a suit of the nature cognizable by Courts of Small Causes when the amount does not exceed:|₹3,000|₹5,000|₹10,000|₹25,000|c|S.96(4) (except on a question of law).
+cpc|Appeals|O.XLI R.27|Additional evidence in appeal is governed by:|O.XLI R.23|O.XLI R.25|O.XLI R.27|O.XLII R.1|c|O.XLI R.27.
+cpc|Reference, review, revision|S.115|Revision under S.115 CPC lies to:|District Court only|High Court|Supreme Court|any appellate court|b|No revision against interlocutory orders unless they finally dispose of the suit (proviso).
+cpc|Reference, review, revision|O.XLVII|Review of judgment under O.XLVII can be sought on discovery of new and important matter or:|change in law later|mistake or error apparent on the face of record|any sufficient reason not analogous|new arguments|b|Also "any other sufficient reason" analogous to the first two.
+cpc|Caveat|S.148A|A caveat under S.148A CPC remains in force for:|30 days|60 days|90 days|1 year|c|S.148A(5).
+cpc|Restitution|S.144|Restitution under S.144 CPC is ordered by:|the High Court only|the court of first instance|the appellate court|any court|b|Its determination is a deemed decree.
+cpc|Inherent powers|S.151|S.151 CPC can be invoked when:|a specific provision covers the matter|no specific provision exists and justice requires|parties consent|the case is commercial|b|Manohar Lal Chopra v. Seth Hiralal.
+cpc|Costs|S.35A|Compensatory costs for false or vexatious claims under S.35A CPC cannot exceed:|₹1,000|₹3,000|₹10,000|₹50,000|b|S.35A(2).
+cpc|ADR|S.89|Which ADR method is NOT listed in S.89 CPC?|arbitration|conciliation|Lok Adalat|plea bargaining|d|Arbitration, conciliation, judicial settlement including Lok Adalat, mediation (Afcons Infrastructure).
+cpc|Foreign judgments|S.13|A foreign judgment is NOT conclusive when:|it is on merits|it was obtained by fraud|it was from a competent court|parties appeared|b|S.13(e).
+const|Fundamental Rights|Art. 12|In Ajay Hasia v. Khalid Mujib, the Supreme Court laid down tests to determine whether a body is:|a court|"State" under Art. 12|a tribunal|a public servant|b|Instrumentality or agency of the State.
+const|Fundamental Rights|Art. 13|The doctrine of eclipse applies to:|post-constitutional laws|pre-constitutional laws inconsistent with Fundamental Rights|constitutional amendments|personal laws|b|Bhikaji Narain Dhakras (1955).
+const|Equality|Art. 14|"Reasonable classification" requires intelligible differentia and:|unanimous approval|rational nexus with the object|judicial review|Presidential assent|b|State of West Bengal v. Anwar Ali Sarkar.
+const|Equality|Art. 16(4)|"Creamy layer" exclusion for backward classes was laid down in:|Champakam Dorairajan|Indra Sawhney|M. Nagaraj|Ashoka Kumar Thakur|b|Indra Sawhney (1992); 50% ceiling.
+const|Equality|Art. 15(6)|Reservation for economically weaker sections (EWS) was inserted by the:|101st Amendment|102nd Amendment|103rd Amendment|104th Amendment|c|Upheld in Janhit Abhiyan (2022).
+const|Art. 19|Art. 19(1)(a)|Freedom of the press is included in Art. 19(1)(a) as held in:|Romesh Thappar|A.K. Gopalan|Golaknath|Keshavananda|a|Romesh Thappar v. State of Madras (1950); also Sakal Papers.
+const|Art. 20|Art. 20(3)|Narco-analysis without consent violates Art. 20(3), held in:|Selvi v. State of Karnataka|Nandini Satpathy|Kathi Kalu Oghad|M.P. Sharma|a|Selvi (2010).
+const|Art. 21|Art. 21|Right to privacy was declared a Fundamental Right in:|Kharak Singh|Gobind|K.S. Puttaswamy (2017)|M.P. Sharma|c|Nine-judge bench.
+const|Art. 22|Art. 22(5)|Under Art. 22, preventive detention beyond ____ requires an Advisory Board report:|1 month|2 months|3 months|6 months|c|Art. 22(4).
+const|Writs|Art. 32|Which writ cannot be issued against a private person?|Habeas corpus|Mandamus|Quo warranto (as to public office)|Certiorari|d|Certiorari lies only against judicial or quasi-judicial bodies.
+const|Writs|Art. 226|The power of a High Court under Art. 226 is:|narrower than Art. 32|wider than Art. 32, as it extends to "any other purpose"|same as Art. 32|only for Fundamental Rights|b|HC can enforce legal rights too.
+const|DPSP|Art. 39A|Equal justice and free legal aid is a Directive Principle under:|Art. 38|Art. 39A|Art. 41|Art. 43|b|Inserted by 42nd Amendment.
+const|DPSP|Art. 50|Separation of judiciary from executive is in:|Art. 44|Art. 48|Art. 50|Art. 51|c|DPSP.
+const|Fundamental Duties|Art. 51A|Fundamental Duties were added on the recommendation of:|Sarkaria Commission|Swaran Singh Committee|Punchhi Commission|Kothari Commission|b|42nd Amendment, 1976; 11th duty (education) by 86th Amendment.
+const|Judiciary|Art. 124|The retirement age of a Supreme Court judge is:|60|62|65|70|c|HC judge: 62 (Art. 217).
+const|Judiciary|Art. 141|Law declared by the Supreme Court is binding on all courts under:|Art. 136|Art. 141|Art. 142|Art. 144|b|Art. 142: complete justice.
+const|Subordinate judiciary|Art. 233|Appointment of District Judges is made by the Governor in consultation with:|the State PSC|the High Court|the Chief Minister|the Chief Justice of India|b|Art. 233.
+const|Subordinate judiciary|Art. 235|Control over district courts and subordinate courts vests in:|the Governor|the State Government|the High Court|the Law Minister|c|Art. 235.
+const|Emergency|Art. 356|President's Rule under Art. 356 can be imposed on the basis of:|Governor's report or otherwise|Chief Justice's opinion|Parliament resolution only|Election Commission's report|a|S.R. Bommai (1994) limits.
+const|Amendment|Art. 368|The basic structure doctrine was propounded in:|Golaknath|Kesavananda Bharati|Minerva Mills|Shankari Prasad|b|1973, 13-judge bench.
+const|President|Art. 72|The President's power of pardon is under:|Art. 72|Art. 123|Art. 161|Art. 356|a|Governor: Art. 161.
+const|Parliament|Art. 110|Who decides whether a Bill is a Money Bill?|President|Speaker of Lok Sabha|Chairman of Rajya Sabha|Finance Minister|b|Art. 110(3).
+const|Schedules|Tenth Schedule|Anti-defection law is contained in the:|Eighth Schedule|Ninth Schedule|Tenth Schedule|Eleventh Schedule|c|52nd Amendment, 1985.
+contract|Offer and acceptance|S.4|Communication of acceptance is complete as against the proposer when:|acceptor writes it|it is put in course of transmission to him|it reaches the proposer|proposer reads it|b|S.4; as against acceptor, when it comes to the knowledge of proposer.
+contract|Offer and acceptance|S.7|An acceptance must be:|conditional|absolute and unqualified|silent|in writing|b|S.7.
+contract|Offer and acceptance|Case law|Lalman Shukla v. Gauri Dutt held that:|a general offer can be accepted by anyone|acceptance without knowledge of offer is no acceptance|silence is acceptance|an advertisement is an offer|b|Servant who found the boy without knowing of the reward could not claim it.
+contract|Capacity|S.11|An agreement with a minor is:|voidable|void ab initio|valid|illegal|b|Mohori Bibee v. Dharmodas Ghose (1903).
+contract|Capacity|S.68|Necessaries supplied to a minor can be recovered from:|the minor personally|the minor's property|the guardian personally|no one|b|S.68: no personal liability.
+contract|Free consent|S.16|Which presumption arises in undue influence?|where one party is in a position to dominate the will of the other|where parties are strangers|in all contracts|only in gifts|a|S.16(3): burden shifts in unconscionable transactions.
+contract|Free consent|S.19A|A contract induced by undue influence is:|void|voidable at the option of the party whose consent was so caused|valid|illegal|b|S.19A.
+contract|Free consent|S.20|Where both parties are under a mistake as to a matter of fact essential to the agreement, the agreement is:|voidable|void|valid|illegal|b|S.20; mistake of Indian law does not make it voidable (S.21).
+contract|Consideration|S.25|An agreement without consideration is void EXCEPT when:|made orally|written and registered and made on account of natural love and affection between near relatives|made to a stranger|made by a minor|b|S.25(1); also past voluntary service and time-barred debt promise.
+contract|Consideration|S.2(d)|Under Indian law, consideration may move from:|the promisee only|the promisee or any other person|the promisor only|a court|b|S.2(d); Chinnaya v. Ramayya.
+contract|Void agreements|S.27|An agreement in restraint of trade is void, except:|all restraints|sale of goodwill within specified local limits|employment contracts after termination|partnership after dissolution only|b|Exception to S.27.
+contract|Void agreements|S.30|Agreements by way of wager are:|illegal|void|voidable|valid|b|S.30; collateral transactions are valid (except in Maharashtra and Gujarat).
+contract|Contingent contracts|S.32|A contract contingent on a future uncertain event happening cannot be enforced until:|the event becomes impossible|the event has happened|30 days pass|the court permits|b|S.32.
+contract|Performance|S.56|Doctrine of frustration is contained in:|S.55|S.56|S.62|S.73|b|Satyabrata Ghose v. Mugneeram Bangur.
+contract|Performance|S.62|Substitution of a new contract for the old one is called:|rescission|novation|alteration|remission|b|S.62.
+contract|Quasi contracts|S.70|S.70 Contract Act (obligation of person enjoying benefit of non-gratuitous act) requires that the act was done:|gratuitously|lawfully and not intending to do so gratuitously|under coercion|by a minor|b|S.70.
+contract|Damages|S.73|The rule in Hadley v. Baxendale is reflected in:|S.70|S.73|S.74|S.75|b|Damages that arise naturally or were in contemplation; no remote damages.
+contract|Damages|S.74|Under S.74, where a sum is named as penalty, the aggrieved party can recover:|the full sum always|reasonable compensation not exceeding the named sum|nothing|double the sum|b|S.74.
+contract|Guarantee|S.128|The liability of the surety is:|secondary and lesser|co-extensive with that of the principal debtor|only after suit against debtor|limited to 50%|b|S.128.
+contract|Guarantee|S.133|Any variance in terms of contract between creditor and principal debtor without surety's consent:|binds the surety|discharges the surety as to subsequent transactions|makes surety primary debtor|has no effect|b|S.133.
+contract|Bailment|S.148|Delivery of goods for a purpose upon a contract that they be returned is:|pledge|bailment|sale|hire purchase|b|S.148; pledge is bailment as security (S.172).
+contract|Agency|S.182|An "agent" is a person employed to:|do any act for another or represent another in dealings with third persons|sell goods only|represent the Government|act as trustee|a|S.182.
+contract|Agency|S.201|Which does NOT terminate an agency?|death of principal|insolvency of principal|completion of business|marriage of agent|d|S.201.
+tpa|Definitions|S.3|"Attested" under S.3 TPA requires attestation by:|one witness|at least two witnesses|a notary|a Sub-Registrar|b|S.3.
+tpa|Definitions|S.3|Which is NOT immovable property under the General Clauses Act read with TPA?|standing timber|right of way|benefits arising out of land|fishery|a|Standing timber, growing crops and grass are excluded.
+tpa|Transfer|S.6|Which of these can be transferred under S.6 TPA?|spes successionis|a mere right to sue|an actionable claim|public office|c|S.6(a) bars chance of succession; S.6(e) bars mere right to sue.
+tpa|Transfer|S.10|A condition absolutely restraining the transferee from alienating the property is:|valid|void|voidable|valid for 18 years|b|S.10; exception for lease and married women.
+tpa|Transfer|S.13|A transfer for the benefit of an unborn person must transfer:|a life interest|the whole remaining interest of the transferor|a lease|nothing|b|S.13.
+tpa|Rule against perpetuity|S.14|Under S.14 TPA, vesting cannot be postponed beyond the life of one or more persons living at the date of transfer and the minority of an unborn person, i.e.:|18 years|21 years|25 years|30 years|a|Minority under Indian law is 18 years.
+tpa|Election|S.35|The doctrine of election is contained in:|S.35|S.41|S.43|S.53A|a|One who takes a benefit under an instrument must also bear the burden.
+tpa|Ostensible owner|S.41|Transfer by ostensible owner is protected when the transferee:|is a relative|took reasonable care and acted in good faith for consideration|paid in cash|registered the deed|b|S.41.
+tpa|Feeding the grant|S.43|S.43 TPA (feeding the grant by estoppel) applies when the transferor:|has no title at the time of transfer but later acquires it|is a minor|transfers gift|is dead|a|Option is with the transferee.
+tpa|Lis pendens|S.52|The doctrine of lis pendens applies when:|any suit is pending|a suit in which right to immovable property is directly and specifically in question is pending|criminal case is pending|a movable property dispute is pending|b|S.52.
+tpa|Fraudulent transfer|S.53|A transfer made with intent to defeat or delay creditors is:|void|voidable at the option of any creditor so defeated or delayed|valid|illegal|b|S.53.
+tpa|Part performance|S.53A|S.53A TPA gives the transferee:|a cause of action to sue|a shield to protect possession, not a sword|title to property|right to specific performance|b|Defensive right.
+tpa|Sale|S.54|Sale of tangible immovable property of value ₹100 or more can be made only by:|oral agreement|registered instrument|delivery of possession|notarised deed|b|S.54.
+tpa|Mortgage|S.58|In which mortgage does the mortgagee get possession and take rents and profits?|simple mortgage|usufructuary mortgage|English mortgage|mortgage by conditional sale|b|S.58(d).
+tpa|Mortgage|S.58(f)|Mortgage by deposit of title deeds (equitable mortgage) can be created in:|any town|notified towns such as Kolkata, Mumbai, Chennai and others notified|only villages|only Delhi|b|S.58(f).
+tpa|Mortgage|S.60|Right of redemption under S.60 TPA is:|a statutory right that cannot be clogged|a contractual right only|available only within 1 year|not available in usufructuary mortgage|a|"Once a mortgage always a mortgage."
+tpa|Lease|S.106|A lease of immovable property for agricultural or manufacturing purposes, in the absence of contract, is deemed to be from year to year, terminable by:|15 days notice|six months notice|one month notice|three months notice|b|Other leases: month to month, 15 days notice (after 2002 amendment).
+tpa|Lease|S.107|A lease of immovable property from year to year or for a term exceeding one year can be made only by:|oral agreement|registered instrument|delivery of possession|unregistered writing|b|S.107.
+tpa|Gift|S.122|A gift may be revoked by the donor if:|donor changes mind|the donee dies|donor and donee agreed it shall be revoked on a specified event not depending on donor's will|it is of movable property|c|S.126.
+tpa|Gift|S.122|Acceptance of a gift must be made:|after donor's death|during the lifetime of the donor and while he is capable of giving|within 1 year|by registration only|b|S.122.
+tpa|Actionable claims|S.130|Transfer of an actionable claim must be by:|oral agreement|instrument in writing signed by the transferor|registered deed only|delivery|b|S.130.
+sra|Recovery of possession|S.6|A suit under S.6 SRA must be filed within ____ of dispossession:|30 days|3 months|6 months|1 year|c|No appeal or review from the order; not against Government.
+sra|Specific performance|S.10|After the 2018 amendment, specific performance of a contract:|is discretionary|shall be enforced subject to Ss.11(2), 14 and 16|is barred|is available only for land|b|S.10.
+sra|Specific performance|S.14|Which contract cannot be specifically enforced under S.14 SRA (2018)?|sale of land|contract which is in its nature determinable|lease of land|sale of a rare painting|b|S.14(d).
+sra|Specific performance|S.16(c)|Specific performance cannot be enforced in favour of a person who fails to prove:|title|readiness and willingness|payment of full price|registration|b|S.16(c).
+sra|Substituted performance|S.20|Before obtaining substituted performance under S.20 SRA, the aggrieved party must give the defaulter written notice of:|7 days|15 days|30 days|60 days|c|S.20(2).
+sra|Infrastructure projects|S.20C|Suits under the SRA shall be disposed of within ____ from service of summons (extendable by 6 months):|6 months|12 months|18 months|24 months|b|S.20C.
+sra|Declaration|S.34|A declaratory suit is barred where the plaintiff, being able to seek further relief, omits to do so: this is in the:|proviso to S.34|S.35|S.36|S.41|a|Proviso to S.34.
+sra|Injunctions|S.38|Perpetual injunction is granted under:|S.37|S.38|S.39|S.41|b|S.37 classifies injunctions; S.39 mandatory.
+sra|Injunctions|S.41|An injunction cannot be granted to restrain a person from:|trespassing|instituting a proceeding in a criminal matter|polluting|breaching a negative covenant|b|S.41(d).
+sra|Injunctions|S.42|S.42 SRA (injunction to perform negative agreement) is based on:|Lumley v. Wagner|Hadley v. Baxendale|Carlill v. Carbolic|Donoghue v. Stevenson|a|Negative covenant enforced though positive part is not.
+sra|Rectification|S.26|Rectification of an instrument is available on the ground of:|fraud or mutual mistake|undue influence|coercion|minority|a|S.26.
+sra|Cancellation|S.31|A suit for cancellation of an instrument lies where it is:|valid|void or voidable and likely to cause serious injury|registered|in favour of the plaintiff|b|S.31.
+lim|S.3|S.3|Under S.3 Limitation Act, a suit filed after the period of limitation:|may be dismissed if defendant objects|shall be dismissed although limitation is not set up as a defence|is valid|is transferred|b|Court must examine limitation suo motu.
+lim|S.5|S.5|S.5 of the Limitation Act does NOT apply to:|appeals|applications for review|suits|revision applications|c|Nor to applications under Order XXI CPC.
+lim|Legal disability|S.6|Which is NOT a legal disability under S.6 Limitation Act?|minority|insanity|idiocy|illiteracy|d|S.6.
+lim|Legal disability|S.9|Once time has begun to run, a subsequent disability:|stops it|does not stop it|extends it by 1 year|extends it by 3 years|b|S.9.
+lim|Exclusion of time|S.12|In computing the period for an appeal, which is excluded?|time taken to obtain copy of decree|time taken by lawyer to draft|court vacations always|time of illness|a|S.12(2).
+lim|Exclusion of time|S.14|S.14 excludes time spent in prosecuting a proceeding:|in good faith in a court without jurisdiction|in any criminal court|for review|in arbitration only|a|With due diligence.
+lim|Acknowledgment|S.18|To give a fresh period, an acknowledgment of liability must be:|oral|in writing, signed and made before expiry of the period|registered|made after expiry|b|S.18.
+lim|Easements|S.25|Easement by prescription against the Government requires enjoyment for:|12 years|20 years|30 years|60 years|c|20 years otherwise.
+lim|Articles|Art. 65|Limitation for a suit for possession of immovable property based on title is:|3 years|12 years from when possession of defendant becomes adverse|12 years from date of dispossession|30 years|b|Art. 65.
+lim|Articles|Art. 54|Limitation for a suit for specific performance of a contract:|1 year|3 years from date fixed or, if none, from refusal|12 years|6 months|b|Art. 54.
+lim|Articles|Art. 136|Execution of a decree (other than mandatory injunction) must be applied for within:|3 years|6 years|12 years|30 years|c|Mandatory injunction decree: no limit.
+lim|Articles|Art. 123|Limitation to set aside an ex parte decree:|30 days|60 days|90 days|1 year|a|From date of decree or knowledge where summons not duly served.
+lim|Articles|Art. 116|Appeal under CPC to a High Court must be filed within:|30 days|60 days|90 days|120 days|c|To any other court: 30 days.
+lim|Articles|Art. 113|The residuary article for suits is:|Art. 112|Art. 113|Art. 137|Art. 58|b|3 years from when right to sue accrues; Art. 137 for applications.
+lim|Articles|Art. 112|Limitation for a suit by the Central or State Government (other than some exceptions):|12 years|20 years|30 years|60 years|c|Art. 112.
+ni|Definitions|S.13|A negotiable instrument under S.13 means:|promissory note, bill of exchange or cheque payable to order or bearer|any contract|share certificate|bank draft only|a|S.13.
+ni|Definitions|S.9|A holder in due course must obtain the instrument:|without consideration|for consideration, before maturity and in good faith|after maturity|from the drawer only|b|S.9.
+ni|Maturity|S.22|Days of grace allowed on a bill payable otherwise than on demand:|1 day|3 days|7 days|none|b|S.22.
+ni|Crossing|S.130|A cheque crossed "not negotiable":|cannot be transferred|can be transferred but the transferee gets no better title than the transferor|is payable in cash|is invalid|b|S.130.
+ni|S.138|S.138|Notice of demand under S.138 NI Act must be issued within ____ of receiving information of dishonour:|15 days|30 days|45 days|3 months|b|Drawer then has 15 days to pay.
+ni|S.138|S.138|Maximum punishment under S.138 NI Act:|1 year|2 years or fine up to twice the cheque amount or both|3 years|7 years|b|S.138.
+ni|S.142|S.142|A complaint under S.138 must be filed within ____ of the cause of action:|15 days|1 month|3 months|1 year|b|Delay condonable for sufficient cause.
+ni|S.143A|S.143A|Interim compensation under S.143A NI Act cannot exceed:|10%|20%|30%|50%|b|Of the cheque amount; to be paid within 60 days.
+ni|S.148|S.148|In an appeal against conviction under S.138, the appellate court may order deposit of at least:|10%|20%|25%|50%|b|Of fine or compensation.
+ni|S.147|S.147|Offences under the NI Act are:|non-compoundable|compoundable|compoundable only with HC leave|cognizable|b|S.147.
+bns|General exceptions|S.22|Act of a person of unsound mind is exempt under BNS:|S.20|S.22|S.23|S.27|b|S.22 BNS = IPC 84.
+bns|General exceptions|S.20|Nothing is an offence done by a child under BNS S.20 if the child is below:|7 years|12 years|14 years|16 years|a|S.21: 7 to 12 years without sufficient maturity.
+bns|Private defence|S.38|Right of private defence of body extends to causing death in cases listed in BNS:|S.34|S.35|S.38|S.41|c|S.38 BNS = IPC 100.
+bns|Joint liability|S.3(5)|Common intention (IPC S.34) is now in BNS:|S.3(5)|S.34|S.61|S.190|a|S.3(5) BNS.
+bns|Criminal conspiracy|S.61|Criminal conspiracy is defined and punished under BNS:|S.45|S.55|S.61|S.62|c|S.61 BNS = IPC 120A/120B.
+bns|Attempt|S.62|Punishment for attempt to commit offences punishable with imprisonment for life or other imprisonment is in BNS:|S.61|S.62|S.109|S.113|b|S.62 BNS = IPC 511.
+bns|Homicide|S.105|Punishment for culpable homicide not amounting to murder is in BNS:|S.100|S.103|S.105|S.106|c|S.105 BNS = IPC 304.
+bns|Negligence|S.106(2)|Causing death by rash and negligent driving and escaping without reporting (hit and run) under S.106(2) BNS is punishable up to:|2 years|5 years|7 years|10 years|d|Up to 10 years and fine.
+bns|Hurt|S.117|Punishment for voluntarily causing grievous hurt is in BNS:|S.115|S.117|S.118|S.124|b|S.115 hurt; S.117 grievous hurt; S.124 acid attack.
+bns|Kidnapping|S.137|Kidnapping is defined in BNS:|S.135|S.137|S.140|S.143|b|S.137 BNS = IPC 359 to 361.
+bns|Theft|S.303|Under S.303(2) BNS, for a second or subsequent conviction for theft the punishment is:|up to 3 years|rigorous imprisonment 1 to 5 years and fine|up to 7 years|life|b|First conviction: up to 3 years; community service for theft below ₹5,000 by first offender returning property.
+bns|Dacoity|S.310|Dacoity under BNS requires the conjoint action of at least:|three persons|four persons|five persons|seven persons|c|S.310.
+bns|Defamation|S.356|Defamation is now punishable under BNS:|S.351|S.354|S.356|S.499|c|Community service is a punishment option.
+bns|Sexual offences|S.69|Sexual intercourse by deceitful means or false promise of marriage is a separate offence under BNS:|S.63|S.64|S.69|S.70|c|Up to 10 years.
+bsa|Relevancy|S.4|Res gestae under BSA is in:|S.3|S.4|S.6|S.9|b|S.4 BSA = IEA 6.
+bsa|Relevancy|S.6|Motive, preparation and previous or subsequent conduct are relevant under BSA:|S.5|S.6|S.7|S.8|b|S.6 BSA = IEA 8.
+bsa|Relevancy|S.8|Things said or done by a conspirator in reference to common design are relevant under BSA:|S.6|S.8|S.10|S.24|b|S.8 BSA = IEA 10.
+bsa|Admissions|S.15|Admission is defined in BSA:|S.15|S.17|S.21|S.22|a|S.15 BSA = IEA 17.
+bsa|Judicial notice|S.52|Facts of which the court must take judicial notice are listed in BSA:|S.51|S.52|S.53|S.56|b|S.52 BSA = IEA 57.
+bsa|Witness|S.124|Who may testify under BSA:|S.118|S.124|S.125|S.127|b|S.124 BSA = IEA 118.
+bsa|Witness|S.146|Leading questions may be asked in cross-examination under BSA:|S.141|S.143|S.146|S.150|c|S.146 BSA covers IEA 141 to 143.
+bsa|Witness|S.157|Questions by a party to his own witness (hostile witness) are under BSA:|S.154|S.155|S.157|S.161|c|S.157 BSA = IEA 154.
+mrca|Applicability|S.3|The Maharashtra Rent Control Act does NOT apply to premises let to:|a private individual|a public limited company with paid-up capital of ₹1 crore or more|a small shopkeeper|a student|b|S.3(1)(b).
+mrca|Licence|S.24|A licensee who fails to deliver possession on expiry of the licence under S.24 MRCA is liable to pay:|single licence fee|damages at double the rate of licence fee|triple rent|nothing|b|S.24.
+mrca|Registration|S.55|Under S.55 MRCA, the duty to get a leave and licence agreement registered lies on the:|licensee|landlord|both equally|Competent Authority|b|Failing which tenant's version prevails.
+mrca|Commencement|Year|The Maharashtra Rent Control Act came into force in:|1947|1999|2000|2005|c|31 March 2000; enacted in 1999.
+mrca|Rent|Permitted increase|Under MRCA, the landlord may increase rent annually by:|2%|4%|5%|10%|b|Permitted increase of 4% per annum.
+mpaca|Eviction|S.12|Grounds of eviction under the MP Accommodation Control Act are contained in:|S.10|S.12|S.13|S.23A|b|S.12(1)(a) to (p).
+mpaca|Deposit|S.13|Under S.13 MPACA, in a suit for eviction the tenant must deposit arrears of rent within ____ of service of summons:|15 days|one month|two months|three months|b|And continue depositing monthly.
+mpaca|Special landlords|S.23A|Chapter III-A of MPACA provides special procedure for eviction by:|any landlord|specified landlords such as retired government servants and widows|tenants|Government|b|Before Rent Controlling Authority.
+mplrc|Officers|S.3|The highest revenue body under the MP Land Revenue Code is the:|Commissioner|Board of Revenue|Collector|Tahsildar|b|S.3.
+mplrc|Tribal land|S.165(6)|Under S.165(6) MPLRC, land of a member of an aboriginal tribe cannot be transferred to a non-tribal without permission of:|Tahsildar|Collector|Commissioner|Board of Revenue|b|S.165(6).
+mplrc|Possession|S.250|Application for restoration of possession of a bhumiswami wrongfully dispossessed under S.250 MPLRC must be made within:|6 months|1 year|2 years|12 years|c|To the Tahsildar.
+mplrc|Appeals|S.44|Appeals against orders of revenue officers under MPLRC are governed by:|S.32|S.44|S.50|S.51|b|S.50 revision; S.51 review.
+mplrc|Encroachment|S.248|Penalty and summary eviction for unauthorised occupation of Government land is in MPLRC:|S.131|S.165|S.248|S.257|c|S.248.
+merc|Partnership|S.4|The essential test of partnership under S.4 is:|sharing of profits only|mutual agency|registration|capital contribution|b|Cox v. Hickman.
+merc|Partnership|S.30|A minor admitted to the benefits of partnership must elect whether to become a partner within ____ of attaining majority:|1 month|3 months|6 months|1 year|c|S.30(5).
+merc|Partnership|S.69|An unregistered firm:|cannot sue a third party to enforce a contract|cannot be sued|is illegal|cannot exist|a|S.69(2).
+merc|Partnership|S.43|A partnership at will is dissolved by:|court only|notice in writing by any partner|death of a partner only|registration|b|S.43.
+merc|Sale of Goods|S.16|The doctrine of caveat emptor is subject to exceptions in:|S.12|S.16|S.27|S.55|b|S.16 fitness and merchantable quality.
+merc|Sale of Goods|S.26|Unless otherwise agreed, risk passes with:|delivery|property|payment|contract|b|S.26: risk prima facie passes with property.
+merc|Sale of Goods|S.27|"Nemo dat quod non habet" is in Sale of Goods Act:|S.20|S.27|S.30|S.47|b|S.27.
+merc|Sale of Goods|S.50|The right of stoppage in transit is available to an unpaid seller when the buyer:|refuses delivery|becomes insolvent|dies|resells|b|S.50.
+eng|Maxims|Audi alteram partem|"Audi alteram partem" means:|no one should be a judge in his own cause|hear the other side|let the buyer beware|act does not make one guilty|b|Natural justice.
+eng|Maxims|Ubi jus ibi remedium|"Ubi jus ibi remedium" means:|where there is a right there is a remedy|law helps the vigilant|ignorance of law is no excuse|let justice be done|a|Ashby v. White.
+eng|Legal terms|Per incuriam|A decision given "per incuriam" is one given:|by a larger bench|in ignorance of a binding precedent or statute|after full hearing|by consent|b|Not binding as precedent.
+eng|Legal terms|Obiter dicta|"Obiter dicta" refers to:|the binding reason of a decision|incidental remarks of a judge not necessary for the decision|the final order|dissenting opinion|b|Ratio decidendi is binding.
+eng|Synonyms|Vocabulary|Choose the word nearest in meaning to "LACONIC":|verbose|concise|lazy|angry|b|Laconic: using few words.
+eng|Antonyms|Vocabulary|Choose the word opposite in meaning to "AMELIORATE":|improve|worsen|praise|delay|b|Ameliorate: make better.
+eng|One-word substitution|Vocabulary|A person who is present everywhere:|omnipotent|omniscient|omnipresent|omnivorous|c|Omnipotent: all-powerful; omniscient: all-knowing.
+eng|Idioms|Vocabulary|"To bury the hatchet" means:|to hide something|to make peace|to start a fight|to dig a grave|b|Idiom.
+eng|Error spotting|Grammar|Identify the correct sentence:|He is one of those men who is always late.|He is one of those men who are always late.|He are one of those men who is late.|He is one of the men who always is late.|b|"Who" refers to "men" (plural).
+eng|Prepositions|Grammar|The accused was charged ____ murder.|for|with|of|on|b|Charged with an offence.
